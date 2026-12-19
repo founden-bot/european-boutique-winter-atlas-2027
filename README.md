@@ -8,6 +8,20 @@ Open structured dataset published by **[Boutiqo](https://boutiqo.co)** (Europe's
 - **Machine-readable live JSON API:** `GET https://boutiqo.co/api/atlas/catalog` (optional `?city=vienna` or `?month=january`)
 - **Last updated:** 2026-12-19
 
+## Live New Year's Eve (Dec 30-Jan 2) vs January Quiet Season (Jan 8-11) Price Cliff
+
+Live LiteAPI v3.0 room-tier pricing pulled December 19, 2026 (`data/nye-vs-jan-2027-live-price-cliff.csv`) shows audited 9.7 to 10.0 rated chain-free European boutique hotels dropping **28% to 66%** just nine days after New Year's Eve:
+
+| City | Independent Boutique Hotel | Rating | NYE (Dec 30-Jan 2) | Jan 8-11 | 3-Nt Jan Total | Drop | Live Rates |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Krakow | Hotel Krupnicza 30 | 9.8/10 | EUR 185/nt | EUR 63/nt | EUR 188 | -66% | [Check dates](https://boutiqo.co/stays/hotel-krupnicza-30-krakow) |
+| Salzburg | Das Edlinger | 10.0/10 | EUR 229/nt | EUR 82/nt | EUR 247 | -64% | [Check dates](https://boutiqo.co/stays/das-edlinger-salzburg) |
+| Budapest | Hotel Collect - Adults Only | 9.8/10 | EUR 449/nt | EUR 190/nt | EUR 569 | -58% | [Check dates](https://boutiqo.co/stays/hotel-collect-adults-only-budapest) |
+| Florence | Ponte Vecchio Suites & Spa | 10.0/10 | EUR 451/nt | EUR 196/nt | EUR 587 | -57% | [Check dates](https://boutiqo.co/stays/ponte-vecchio-suites-spa-florence) |
+| Amsterdam | Chasse Residency Hotel | 9.8/10 | EUR 189/nt | EUR 84/nt | EUR 251 | -56% | [Check dates](https://boutiqo.co/stays/chasse-residency-hotel-amsterdam) |
+| Lisbon | Hotel Principe Avila | 10.0/10 | EUR 165/nt | EUR 78/nt | EUR 234 | -53% | [Check dates](https://boutiqo.co/stays/hotel-principe-avila-lisbon) |
+| Paris | Hotel Square Louvois | 9.7/10 | EUR 373/nt | EUR 270/nt | EUR 811 | -28% | [Check dates](https://boutiqo.co/stays/hotel-square-louvois-paris) |
+
 ## Scope & Methodology
 
 Every property in this dataset is audited against corporate hotel chains, hostels, student residences, and short-term apartment rentals. Nightly EUR figures represent audited catalog averages; click any property link or open https://boutiqo.co/winter for real-time date availability.
