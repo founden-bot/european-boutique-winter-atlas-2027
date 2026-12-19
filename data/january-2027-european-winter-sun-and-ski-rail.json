@@ -1,0 +1,1060 @@
+{
+  "dataset": "Boutiqo January 2027 European Boutique Hotel Winter-Sun, Alpine Ski-Rail & Post-NYE Price Cliff Dataset",
+  "publisher": "Boutiqo",
+  "website": "https://boutiqo.co",
+  "winterIndexUrl": "https://boutiqo.co/winter",
+  "mcpEndpoint": "https://boutiqo.co/api/mcp",
+  "openApiSpec": "https://boutiqo.co/openapi.json",
+  "scope": "100% Europe-only strictly chain-free independent boutique hotels",
+  "generatedAt": "2026-12-19",
+  "januarySweetSpot": {
+    "brand": "Boutiqo",
+    "scope": "Europe-only independent boutique hotels (zero chains)",
+    "month": {
+      "slug": "january",
+      "name": "January",
+      "season": "Quiet Winter",
+      "url": "https://boutiqo.co/seasons/january",
+      "summary": "January delivers Europe's sharpest independent boutique hotel value of the year, pairing mild Mediterranean winter sun in southern Iberia and Sicily with empty museum rooms, winter opera seasons, and quiet historic quarters in Paris, Vienna, Prague, and Rome.",
+      "rateSignal": "20% to 35% below peak spring/autumn nightly rates",
+      "planningNote": "Lowest nightly rates outside New Year week; prioritize south-facing rooms in Lisbon, Seville, and Malaga or hearth-and-spa townhouses in central Europe."
+    },
+    "cityCount": 18,
+    "cities": [
+      {
+        "slug": "paris",
+        "name": "Paris",
+        "country": "France",
+        "url": "https://boutiqo.co/cities/paris",
+        "hotelCount": 93,
+        "typicalBoutiqueAdrEur": "280 to 690",
+        "quietestQuarter": "Saint-Germain-des-Pres",
+        "primaryAirportIata": "CDG",
+        "airportTaxiMin": 40,
+        "bestMonths": "April to June, September to October"
+      },
+      {
+        "slug": "london",
+        "name": "London",
+        "country": "United Kingdom",
+        "url": "https://boutiqo.co/cities/london",
+        "hotelCount": 91,
+        "typicalBoutiqueAdrEur": "260 to 520",
+        "quietestQuarter": "Marylebone",
+        "primaryAirportIata": "LHR",
+        "airportTaxiMin": 45,
+        "bestMonths": "May to September, December festive season"
+      },
+      {
+        "slug": "rome",
+        "name": "Rome",
+        "country": "Italy",
+        "url": "https://boutiqo.co/cities/rome",
+        "hotelCount": 92,
+        "typicalBoutiqueAdrEur": "290 to 560",
+        "quietestQuarter": "Campo Marzio & Popolo",
+        "primaryAirportIata": "FCO",
+        "airportTaxiMin": 40,
+        "bestMonths": "April to June, late September to November"
+      },
+      {
+        "slug": "barcelona",
+        "name": "Barcelona",
+        "country": "Spain",
+        "url": "https://boutiqo.co/cities/barcelona",
+        "hotelCount": 86,
+        "typicalBoutiqueAdrEur": "250 to 440",
+        "quietestQuarter": "Vila de Gracia",
+        "primaryAirportIata": "BCN",
+        "airportTaxiMin": 25,
+        "bestMonths": "April to June, September to November"
+      },
+      {
+        "slug": "lisbon",
+        "name": "Lisbon",
+        "country": "Portugal",
+        "url": "https://boutiqo.co/cities/lisbon",
+        "hotelCount": 89,
+        "typicalBoutiqueAdrEur": "245 to 580",
+        "quietestQuarter": "Avenida da Liberdade & Torel",
+        "primaryAirportIata": "LIS",
+        "airportTaxiMin": 18,
+        "bestMonths": "March to June, September to November"
+      },
+      {
+        "slug": "madrid",
+        "name": "Madrid",
+        "country": "Spain",
+        "url": "https://boutiqo.co/cities/madrid",
+        "hotelCount": 44,
+        "typicalBoutiqueAdrEur": "260 to 590",
+        "quietestQuarter": "Salamanca",
+        "primaryAirportIata": "MAD",
+        "airportTaxiMin": 24,
+        "bestMonths": "March to June, September to November"
+      },
+      {
+        "slug": "florence",
+        "name": "Florence",
+        "country": "Italy",
+        "url": "https://boutiqo.co/cities/florence",
+        "hotelCount": 85,
+        "typicalBoutiqueAdrEur": "285 to 680",
+        "quietestQuarter": "San Marco & Accademia",
+        "primaryAirportIata": "FLR",
+        "airportTaxiMin": 18,
+        "bestMonths": "April to June, September to October"
+      },
+      {
+        "slug": "venice",
+        "name": "Venice",
+        "country": "Italy",
+        "url": "https://boutiqo.co/cities/venice",
+        "hotelCount": 89,
+        "typicalBoutiqueAdrEur": "310 to 820",
+        "quietestQuarter": "Dorsoduro",
+        "primaryAirportIata": "VCE",
+        "airportTaxiMin": 22,
+        "bestMonths": "April to May, September to November (Biennale)"
+      },
+      {
+        "slug": "vienna",
+        "name": "Vienna",
+        "country": "Austria",
+        "url": "https://boutiqo.co/cities/vienna",
+        "hotelCount": 88,
+        "typicalBoutiqueAdrEur": "215 to 490",
+        "quietestQuarter": "Innere Stadt (1st)",
+        "primaryAirportIata": "VIE",
+        "airportTaxiMin": 24,
+        "bestMonths": "April to June, September to December (Christmas markets)"
+      },
+      {
+        "slug": "prague",
+        "name": "Prague",
+        "country": "Czechia",
+        "url": "https://boutiqo.co/cities/prague",
+        "hotelCount": 84,
+        "typicalBoutiqueAdrEur": "185 to 420",
+        "quietestQuarter": "Mala Strana",
+        "primaryAirportIata": "PRG",
+        "airportTaxiMin": 26,
+        "bestMonths": "April to June, September to October, December"
+      },
+      {
+        "slug": "athens",
+        "name": "Athens",
+        "country": "Greece",
+        "url": "https://boutiqo.co/cities/athens",
+        "hotelCount": 83,
+        "typicalBoutiqueAdrEur": "180 to 440",
+        "quietestQuarter": "Kolonaki & Lycabettus",
+        "primaryAirportIata": "ATH",
+        "airportTaxiMin": 36,
+        "bestMonths": "April to June, September to November"
+      },
+      {
+        "slug": "budapest",
+        "name": "Budapest",
+        "country": "Hungary",
+        "url": "https://boutiqo.co/cities/budapest",
+        "hotelCount": 79,
+        "typicalBoutiqueAdrEur": "160 to 390",
+        "quietestQuarter": "Buda Castle & Vizivaros (District I)",
+        "primaryAirportIata": "BUD",
+        "airportTaxiMin": 28,
+        "bestMonths": "April to June, September to November"
+      },
+      {
+        "slug": "seville",
+        "name": "Seville",
+        "country": "Spain",
+        "url": "https://boutiqo.co/cities/seville",
+        "hotelCount": 53,
+        "typicalBoutiqueAdrEur": "185 to 450",
+        "quietestQuarter": "Santa Cruz",
+        "primaryAirportIata": "SVQ",
+        "airportTaxiMin": 20,
+        "bestMonths": "March to May, October to November"
+      },
+      {
+        "slug": "amsterdam",
+        "name": "Amsterdam",
+        "country": "Netherlands",
+        "url": "https://boutiqo.co/cities/amsterdam",
+        "hotelCount": 90,
+        "typicalBoutiqueAdrEur": "270 to 650",
+        "quietestQuarter": "Canal Ring (Grachtengordel)",
+        "primaryAirportIata": "AMS",
+        "airportTaxiMin": 22,
+        "bestMonths": "April to June, September to October"
+      },
+      {
+        "slug": "salzburg",
+        "name": "Salzburg",
+        "country": "Austria",
+        "url": "https://boutiqo.co/cities/salzburg",
+        "hotelCount": 54,
+        "typicalBoutiqueAdrEur": "210 to 520",
+        "quietestQuarter": "Altstadt (Left Bank)",
+        "primaryAirportIata": "SZG",
+        "airportTaxiMin": 14,
+        "bestMonths": "May to September, December"
+      },
+      {
+        "slug": "palermo",
+        "name": "Palermo",
+        "country": "Italy",
+        "url": "https://boutiqo.co/cities/palermo",
+        "hotelCount": 50,
+        "typicalBoutiqueAdrEur": "160 to 390",
+        "quietestQuarter": "Politeama & Liberta",
+        "primaryAirportIata": "PMO",
+        "airportTaxiMin": 35,
+        "bestMonths": "April to June, September to November"
+      },
+      {
+        "slug": "malaga",
+        "name": "Malaga",
+        "country": "Spain",
+        "url": "https://boutiqo.co/cities/malaga",
+        "hotelCount": 24,
+        "typicalBoutiqueAdrEur": "180 to 420",
+        "quietestQuarter": "Soho & Ensanche Centro",
+        "primaryAirportIata": "AGP",
+        "airportTaxiMin": 18,
+        "bestMonths": "March to June, September to November"
+      },
+      {
+        "slug": "reykjavik",
+        "name": "Reykjavik",
+        "country": "Iceland",
+        "url": "https://boutiqo.co/cities/reykjavik",
+        "hotelCount": 19,
+        "typicalBoutiqueAdrEur": "250 to 560",
+        "quietestQuarter": "Vesturbaer & Old Harbour",
+        "primaryAirportIata": "KEF",
+        "airportTaxiMin": 45,
+        "bestMonths": "June to August (midnight sun), October to March (Northern Lights)"
+      }
+    ]
+  },
+  "winterClustersIndex": {
+    "indexUrl": "https://boutiqo.co/winter",
+    "costIndexGuideUrl": "https://boutiqo.co/blog/how-much-do-boutique-hotels-cost-in-europe-2027-60-city-rate-index",
+    "cluster": "all",
+    "citiesCount": 30,
+    "cities": [
+      {
+        "city": "Vienna",
+        "country": "Austria",
+        "slug": "vienna",
+        "staysCount": 88,
+        "avgNightlyEur": 357,
+        "threeNightEstEur": 1071,
+        "cityUrl": "https://boutiqo.co/cities/vienna",
+        "topStays": [
+          {
+            "name": "Hotel Sans Souci, Vienna",
+            "slug": "hotel-sans-souci-vienna-vienna",
+            "neighborhood": "Neubau (7th)",
+            "typicalNightlyEur": 460,
+            "guestRating": 9.8,
+            "url": "https://boutiqo.co/stays/hotel-sans-souci-vienna-vienna"
+          },
+          {
+            "name": "Hotel Kaiserhof Wien",
+            "slug": "hotel-kaiserhof-wien-vienna",
+            "neighborhood": "Wieden (4th)",
+            "typicalNightlyEur": 350,
+            "guestRating": 9.3,
+            "url": "https://boutiqo.co/stays/hotel-kaiserhof-wien-vienna"
+          }
+        ]
+      },
+      {
+        "city": "Prague",
+        "country": "Czechia",
+        "slug": "prague",
+        "staysCount": 84,
+        "avgNightlyEur": 323,
+        "threeNightEstEur": 969,
+        "cityUrl": "https://boutiqo.co/cities/prague",
+        "topStays": [
+          {
+            "name": "Unitas Hotel",
+            "slug": "unitas-hotel-prague",
+            "neighborhood": "Stare Mesto (Old Town)",
+            "typicalNightlyEur": 320,
+            "guestRating": 9.8,
+            "url": "https://boutiqo.co/stays/unitas-hotel-prague"
+          },
+          {
+            "name": "Hotel Golden Crown",
+            "slug": "hotel-golden-crown-prague",
+            "neighborhood": "Nove Mesto",
+            "typicalNightlyEur": 320,
+            "guestRating": 9.4,
+            "url": "https://boutiqo.co/stays/hotel-golden-crown-prague"
+          }
+        ]
+      },
+      {
+        "city": "Paris",
+        "country": "France",
+        "slug": "paris",
+        "staysCount": 93,
+        "avgNightlyEur": 488,
+        "threeNightEstEur": 1464,
+        "cityUrl": "https://boutiqo.co/cities/paris",
+        "topStays": [
+          {
+            "name": "Drawing H\u00f4tel",
+            "slug": "drawing-hotel-paris",
+            "neighborhood": "Palais-Royal & Louvre",
+            "typicalNightlyEur": 510,
+            "guestRating": 9,
+            "url": "https://boutiqo.co/stays/drawing-hotel-paris"
+          },
+          {
+            "name": "H\u00f4tel Napoleon Paris",
+            "slug": "hotel-napoleon-paris-paris",
+            "neighborhood": "South Pigalle (SoPi)",
+            "typicalNightlyEur": 525,
+            "guestRating": 8.7,
+            "url": "https://boutiqo.co/stays/hotel-napoleon-paris-paris"
+          }
+        ]
+      },
+      {
+        "city": "London",
+        "country": "United Kingdom",
+        "slug": "london",
+        "staysCount": 91,
+        "avgNightlyEur": 409,
+        "threeNightEstEur": 1227,
+        "cityUrl": "https://boutiqo.co/cities/london",
+        "topStays": [
+          {
+            "name": "London Bridge Hotel",
+            "slug": "london-bridge-hotel-london",
+            "neighborhood": "Clerkenwell",
+            "typicalNightlyEur": 375,
+            "guestRating": 9,
+            "url": "https://boutiqo.co/stays/london-bridge-hotel-london"
+          },
+          {
+            "name": "Courthouse Hotel London",
+            "slug": "courthouse-hotel-london-london",
+            "neighborhood": "Soho & Covent Garden",
+            "typicalNightlyEur": 415,
+            "guestRating": 8,
+            "url": "https://boutiqo.co/stays/courthouse-hotel-london-london"
+          }
+        ]
+      },
+      {
+        "city": "Edinburgh",
+        "country": "United Kingdom",
+        "slug": "edinburgh",
+        "staysCount": 44,
+        "avgNightlyEur": 375,
+        "threeNightEstEur": 1125,
+        "cityUrl": "https://boutiqo.co/cities/edinburgh",
+        "topStays": [
+          {
+            "name": "The Pavilion at Lamb's House",
+            "slug": "the-pavilion-at-lamb-s-house-edinburgh",
+            "neighborhood": "Leith & The Shore",
+            "typicalNightlyEur": 330,
+            "guestRating": 9.2,
+            "url": "https://boutiqo.co/stays/the-pavilion-at-lamb-s-house-edinburgh"
+          },
+          {
+            "name": "Fingal - A Luxury Floating Hotel",
+            "slug": "fingal-a-luxury-floating-hotel-edinburgh",
+            "neighborhood": "Leith & The Shore",
+            "typicalNightlyEur": 435,
+            "guestRating": 9.8,
+            "url": "https://boutiqo.co/stays/fingal-a-luxury-floating-hotel-edinburgh"
+          }
+        ]
+      },
+      {
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "slug": "amsterdam",
+        "staysCount": 90,
+        "avgNightlyEur": 440,
+        "threeNightEstEur": 1320,
+        "cityUrl": "https://boutiqo.co/cities/amsterdam",
+        "topStays": [
+          {
+            "name": "Munnik's Hof",
+            "slug": "munnik-s-hof-amsterdam",
+            "neighborhood": "Nine Streets & Centrum",
+            "typicalNightlyEur": 440,
+            "guestRating": 9.6,
+            "url": "https://boutiqo.co/stays/munnik-s-hof-amsterdam"
+          },
+          {
+            "name": "The New Lake Boathouse",
+            "slug": "the-new-lake-boathouse-amsterdam",
+            "neighborhood": "Oud-Zuid & Museum Quarter",
+            "typicalNightlyEur": 440,
+            "guestRating": 9.6,
+            "url": "https://boutiqo.co/stays/the-new-lake-boathouse-amsterdam"
+          }
+        ]
+      },
+      {
+        "city": "Bruges",
+        "country": "Belgium",
+        "slug": "bruges",
+        "staysCount": 38,
+        "avgNightlyEur": 343,
+        "threeNightEstEur": 1029,
+        "cityUrl": "https://boutiqo.co/cities/bruges",
+        "topStays": [
+          {
+            "name": "Dukes' Academie Brugge - by Dukes' Hotel Collection",
+            "slug": "dukes-academie-brugge-by-dukes-hotel-collection-bruges",
+            "neighborhood": "Minnewater & Begijnhof",
+            "typicalNightlyEur": 360,
+            "guestRating": 8.9,
+            "url": "https://boutiqo.co/stays/dukes-academie-brugge-by-dukes-hotel-collection-bruges"
+          },
+          {
+            "name": "Hotel Van Cleef",
+            "slug": "hotel-van-cleef-bruges",
+            "neighborhood": "Sint-Anna Quarter",
+            "typicalNightlyEur": 365,
+            "guestRating": 9.8,
+            "url": "https://boutiqo.co/stays/hotel-van-cleef-bruges"
+          }
+        ]
+      },
+      {
+        "city": "Salzburg",
+        "country": "Austria",
+        "slug": "salzburg",
+        "staysCount": 54,
+        "avgNightlyEur": 357,
+        "threeNightEstEur": 1071,
+        "cityUrl": "https://boutiqo.co/cities/salzburg",
+        "topStays": [
+          {
+            "name": "Garten - Hotel Sallerhof",
+            "slug": "garten-hotel-sallerhof-salzburg",
+            "neighborhood": "Nonntal",
+            "typicalNightlyEur": 330,
+            "guestRating": 9.2,
+            "url": "https://boutiqo.co/stays/garten-hotel-sallerhof-salzburg"
+          },
+          {
+            "name": "Hotel Villa Carlton - Adults Only",
+            "slug": "hotel-villa-carlton-adults-only-salzburg",
+            "neighborhood": "Neustadt & Mirabell (Right Bank)",
+            "typicalNightlyEur": 350,
+            "guestRating": 8.7,
+            "url": "https://boutiqo.co/stays/hotel-villa-carlton-adults-only-salzburg"
+          }
+        ]
+      },
+      {
+        "city": "Zurich",
+        "country": "Switzerland",
+        "slug": "zurich",
+        "staysCount": 33,
+        "avgNightlyEur": 543,
+        "threeNightEstEur": 1629,
+        "cityUrl": "https://boutiqo.co/cities/zurich",
+        "topStays": [
+          {
+            "name": "Boutique Hotel Helmhaus Z\u00fcrich",
+            "slug": "boutique-hotel-helmhaus-zurich-zurich",
+            "neighborhood": "Altstadt (Kreis 1)",
+            "typicalNightlyEur": 565,
+            "guestRating": 9.2,
+            "url": "https://boutiqo.co/stays/boutique-hotel-helmhaus-zurich-zurich"
+          },
+          {
+            "name": "La R\u00e9serve Eden au Lac Zurich",
+            "slug": "la-reserve-eden-au-lac-zurich-zurich",
+            "neighborhood": "Seefeld",
+            "typicalNightlyEur": 630,
+            "guestRating": 9.1,
+            "url": "https://boutiqo.co/stays/la-reserve-eden-au-lac-zurich-zurich"
+          }
+        ]
+      },
+      {
+        "city": "Munich",
+        "country": "Germany",
+        "slug": "munich",
+        "staysCount": 83,
+        "avgNightlyEur": 366,
+        "threeNightEstEur": 1098,
+        "cityUrl": "https://boutiqo.co/cities/munich",
+        "topStays": [
+          {
+            "name": "Eden Hotel Wolff",
+            "slug": "eden-hotel-wolff-munich",
+            "neighborhood": "Maxvorstadt",
+            "typicalNightlyEur": 360,
+            "guestRating": 8.5,
+            "url": "https://boutiqo.co/stays/eden-hotel-wolff-munich"
+          },
+          {
+            "name": "Cocoon M\u00fcnchen Sendlinger Tor",
+            "slug": "cocoon-munchen-sendlinger-tor-munich",
+            "neighborhood": "Glockenbachviertel",
+            "typicalNightlyEur": 325,
+            "guestRating": 8.5,
+            "url": "https://boutiqo.co/stays/cocoon-munchen-sendlinger-tor-munich"
+          }
+        ]
+      },
+      {
+        "city": "Geneva",
+        "country": "Switzerland",
+        "slug": "geneva",
+        "staysCount": 22,
+        "avgNightlyEur": 658,
+        "threeNightEstEur": 1974,
+        "cityUrl": "https://boutiqo.co/cities/geneva",
+        "topStays": [
+          {
+            "name": "Hotel Montbrillant",
+            "slug": "hotel-montbrillant-geneva",
+            "neighborhood": "Vieille Ville (Old Town)",
+            "typicalNightlyEur": 635,
+            "guestRating": 10,
+            "url": "https://boutiqo.co/stays/hotel-montbrillant-geneva"
+          },
+          {
+            "name": "H\u00f4tel Les Armures",
+            "slug": "hotel-les-armures-geneva",
+            "neighborhood": "Vieille Ville (Old Town)",
+            "typicalNightlyEur": 745,
+            "guestRating": 9.4,
+            "url": "https://boutiqo.co/stays/hotel-les-armures-geneva"
+          }
+        ]
+      },
+      {
+        "city": "Basel",
+        "country": "Switzerland",
+        "slug": "basel",
+        "staysCount": 17,
+        "avgNightlyEur": 403,
+        "threeNightEstEur": 1209,
+        "cityUrl": "https://boutiqo.co/cities/basel",
+        "topStays": [
+          {
+            "name": "Hotel D - Basel - Boutique Hotel",
+            "slug": "hotel-d-basel-boutique-hotel-basel",
+            "neighborhood": "Altstadt Grossbasel",
+            "typicalNightlyEur": 420,
+            "guestRating": 8.5,
+            "url": "https://boutiqo.co/stays/hotel-d-basel-boutique-hotel-basel"
+          },
+          {
+            "name": "Hotel Victoria",
+            "slug": "hotel-victoria-basel",
+            "neighborhood": "St. Alban",
+            "typicalNightlyEur": 385,
+            "guestRating": 8.8,
+            "url": "https://boutiqo.co/stays/hotel-victoria-basel"
+          }
+        ]
+      },
+      {
+        "city": "Milan",
+        "country": "Italy",
+        "slug": "milan",
+        "staysCount": 91,
+        "avgNightlyEur": 542,
+        "threeNightEstEur": 1626,
+        "cityUrl": "https://boutiqo.co/cities/milan",
+        "topStays": [
+          {
+            "name": "Hotel Berna",
+            "slug": "hotel-berna-milan",
+            "neighborhood": "Porta Venezia",
+            "typicalNightlyEur": 520,
+            "guestRating": 9.2,
+            "url": "https://boutiqo.co/stays/hotel-berna-milan"
+          },
+          {
+            "name": "Art Hotel Navigli",
+            "slug": "art-hotel-navigli-milan",
+            "neighborhood": "Navigli & Tortona",
+            "typicalNightlyEur": 455,
+            "guestRating": 8.6,
+            "url": "https://boutiqo.co/stays/art-hotel-navigli-milan"
+          }
+        ]
+      },
+      {
+        "city": "Lyon",
+        "country": "France",
+        "slug": "lyon",
+        "staysCount": 28,
+        "avgNightlyEur": 313,
+        "threeNightEstEur": 939,
+        "cityUrl": "https://boutiqo.co/cities/lyon",
+        "topStays": [
+          {
+            "name": "H\u00f4tel Alexandra",
+            "slug": "hotel-alexandra-lyon",
+            "neighborhood": "Presqu'ile",
+            "typicalNightlyEur": 285,
+            "guestRating": 8.5,
+            "url": "https://boutiqo.co/stays/hotel-alexandra-lyon"
+          },
+          {
+            "name": "Villa Florentine, A Beauvallon Hotel & Spa",
+            "slug": "villa-florentine-a-beauvallon-hotel-spa-lyon",
+            "neighborhood": "Vieux Lyon",
+            "typicalNightlyEur": 370,
+            "guestRating": 9.4,
+            "url": "https://boutiqo.co/stays/villa-florentine-a-beauvallon-hotel-spa-lyon"
+          }
+        ]
+      },
+      {
+        "city": "Verona",
+        "country": "Italy",
+        "slug": "verona",
+        "staysCount": 18,
+        "avgNightlyEur": 348,
+        "threeNightEstEur": 1044,
+        "cityUrl": "https://boutiqo.co/cities/verona",
+        "topStays": [
+          {
+            "name": "Hotel San Marco Fitness Pool & Spa",
+            "slug": "hotel-san-marco-fitness-pool-spa-verona",
+            "neighborhood": "San Zeno",
+            "typicalNightlyEur": 265,
+            "guestRating": 8.1,
+            "url": "https://boutiqo.co/stays/hotel-san-marco-fitness-pool-spa-verona"
+          },
+          {
+            "name": "VISTA Verona",
+            "slug": "vista-verona-verona",
+            "neighborhood": "Citta Antica",
+            "typicalNightlyEur": 435,
+            "guestRating": 9.6,
+            "url": "https://boutiqo.co/stays/vista-verona-verona"
+          }
+        ]
+      },
+      {
+        "city": "Budapest",
+        "country": "Hungary",
+        "slug": "budapest",
+        "staysCount": 79,
+        "avgNightlyEur": 279,
+        "threeNightEstEur": 837,
+        "cityUrl": "https://boutiqo.co/cities/budapest",
+        "topStays": [
+          {
+            "name": "Mera Hotel",
+            "slug": "mera-hotel-budapest",
+            "neighborhood": "Terezvaros & Andrassy (District VI)",
+            "typicalNightlyEur": 290,
+            "guestRating": 9.4,
+            "url": "https://boutiqo.co/stays/mera-hotel-budapest"
+          },
+          {
+            "name": "Rumor Rooms",
+            "slug": "rumor-rooms-budapest",
+            "neighborhood": "Terezvaros & Andrassy (District VI)",
+            "typicalNightlyEur": 280,
+            "guestRating": 9.1,
+            "url": "https://boutiqo.co/stays/rumor-rooms-budapest"
+          }
+        ]
+      },
+      {
+        "city": "Krakow",
+        "country": "Poland",
+        "slug": "krakow",
+        "staysCount": 54,
+        "avgNightlyEur": 261,
+        "threeNightEstEur": 783,
+        "cityUrl": "https://boutiqo.co/cities/krakow",
+        "topStays": [
+          {
+            "name": "1891 Garni Hotel",
+            "slug": "1891-garni-hotel-krakow",
+            "neighborhood": "Kazimierz",
+            "typicalNightlyEur": 235,
+            "guestRating": 9.5,
+            "url": "https://boutiqo.co/stays/1891-garni-hotel-krakow"
+          },
+          {
+            "name": "Hotel Stary",
+            "slug": "hotel-stary-krakow",
+            "neighborhood": "Stare Miasto (Old Town)",
+            "typicalNightlyEur": 300,
+            "guestRating": 9.2,
+            "url": "https://boutiqo.co/stays/hotel-stary-krakow"
+          }
+        ]
+      },
+      {
+        "city": "Ljubljana",
+        "country": "Slovenia",
+        "slug": "ljubljana",
+        "staysCount": 28,
+        "avgNightlyEur": 275,
+        "threeNightEstEur": 825,
+        "cityUrl": "https://boutiqo.co/cities/ljubljana",
+        "topStays": [
+          {
+            "name": "Janez Rooms",
+            "slug": "janez-rooms-ljubljana",
+            "neighborhood": "Old Town & Center",
+            "typicalNightlyEur": 265,
+            "guestRating": 8.8,
+            "url": "https://boutiqo.co/stays/janez-rooms-ljubljana"
+          },
+          {
+            "name": "ATIK ROOMS",
+            "slug": "atik-rooms-ljubljana",
+            "neighborhood": "Old Town & Center",
+            "typicalNightlyEur": 260,
+            "guestRating": 8.5,
+            "url": "https://boutiqo.co/stays/atik-rooms-ljubljana"
+          }
+        ]
+      },
+      {
+        "city": "Tallinn",
+        "country": "Estonia",
+        "slug": "tallinn",
+        "staysCount": 22,
+        "avgNightlyEur": 247,
+        "threeNightEstEur": 741,
+        "cityUrl": "https://boutiqo.co/cities/tallinn",
+        "topStays": [
+          {
+            "name": "Vomikay Villa",
+            "slug": "vomikay-villa-tallinn",
+            "neighborhood": "Rotermann & Sudalinn",
+            "typicalNightlyEur": 245,
+            "guestRating": 9.8,
+            "url": "https://boutiqo.co/stays/vomikay-villa-tallinn"
+          },
+          {
+            "name": "My City Hotel",
+            "slug": "my-city-hotel-tallinn",
+            "neighborhood": "Vanalinn (Old Town)",
+            "typicalNightlyEur": 260,
+            "guestRating": 9,
+            "url": "https://boutiqo.co/stays/my-city-hotel-tallinn"
+          }
+        ]
+      },
+      {
+        "city": "Porto",
+        "country": "Portugal",
+        "slug": "porto",
+        "staysCount": 57,
+        "avgNightlyEur": 307,
+        "threeNightEstEur": 921,
+        "cityUrl": "https://boutiqo.co/cities/porto",
+        "topStays": [
+          {
+            "name": "Casa do Barqueiro - Porto",
+            "slug": "casa-do-barqueiro-porto-porto",
+            "neighborhood": "Cedofeita & Arts District",
+            "typicalNightlyEur": 290,
+            "guestRating": 9,
+            "url": "https://boutiqo.co/stays/casa-do-barqueiro-porto-porto"
+          },
+          {
+            "name": "Dorma Essenzia Porto",
+            "slug": "dorma-essenzia-porto-porto",
+            "neighborhood": "Cedofeita & Arts District",
+            "typicalNightlyEur": 290,
+            "guestRating": 8.9,
+            "url": "https://boutiqo.co/stays/dorma-essenzia-porto-porto"
+          }
+        ]
+      },
+      {
+        "city": "Bologna",
+        "country": "Italy",
+        "slug": "bologna",
+        "staysCount": 35,
+        "avgNightlyEur": 288,
+        "threeNightEstEur": 864,
+        "cityUrl": "https://boutiqo.co/cities/bologna",
+        "topStays": [
+          {
+            "name": "Royal Hotel Carlton",
+            "slug": "royal-hotel-carlton-bologna",
+            "neighborhood": "Via del Pratello & Porto",
+            "typicalNightlyEur": 280,
+            "guestRating": 8.8,
+            "url": "https://boutiqo.co/stays/royal-hotel-carlton-bologna"
+          },
+          {
+            "name": "The Sydney Hotel",
+            "slug": "the-sydney-hotel-bologna",
+            "neighborhood": "University Quarter & Irnerio",
+            "typicalNightlyEur": 275,
+            "guestRating": 8.5,
+            "url": "https://boutiqo.co/stays/the-sydney-hotel-bologna"
+          }
+        ]
+      },
+      {
+        "city": "Reykjavik",
+        "country": "Iceland",
+        "slug": "reykjavik",
+        "staysCount": 19,
+        "avgNightlyEur": 406,
+        "threeNightEstEur": 1218,
+        "cityUrl": "https://boutiqo.co/cities/reykjavik",
+        "topStays": [
+          {
+            "name": "Reykjavik Marina - Berjaya Iceland Hotels",
+            "slug": "reykjavik-marina-berjaya-iceland-hotels-reykjavik",
+            "neighborhood": "Vesturbaer & Old Harbour",
+            "typicalNightlyEur": 375,
+            "guestRating": 8.6,
+            "url": "https://boutiqo.co/stays/reykjavik-marina-berjaya-iceland-hotels-reykjavik"
+          },
+          {
+            "name": "Hotel Reykjavik Centrum",
+            "slug": "hotel-reykjavik-centrum-reykjavik",
+            "neighborhood": "Midborg (101 Old Centre)",
+            "typicalNightlyEur": 430,
+            "guestRating": 9.4,
+            "url": "https://boutiqo.co/stays/hotel-reykjavik-centrum-reykjavik"
+          }
+        ]
+      },
+      {
+        "city": "Stockholm",
+        "country": "Sweden",
+        "slug": "stockholm",
+        "staysCount": 34,
+        "avgNightlyEur": 371,
+        "threeNightEstEur": 1113,
+        "cityUrl": "https://boutiqo.co/cities/stockholm",
+        "topStays": [
+          {
+            "name": "At Six",
+            "slug": "at-six-stockholm",
+            "neighborhood": "Norrmalm & Blasieholmen",
+            "typicalNightlyEur": 455,
+            "guestRating": 8.8,
+            "url": "https://boutiqo.co/stays/at-six-stockholm"
+          },
+          {
+            "name": "Blique by Nobis, Stockholm, a Member of Design Hotels",
+            "slug": "blique-by-nobis-stockholm-a-member-of-design-hotels-stockholm",
+            "neighborhood": "Vasastan",
+            "typicalNightlyEur": 330,
+            "guestRating": 8.7,
+            "url": "https://boutiqo.co/stays/blique-by-nobis-stockholm-a-member-of-design-hotels-stockholm"
+          }
+        ]
+      },
+      {
+        "city": "Copenhagen",
+        "country": "Denmark",
+        "slug": "copenhagen",
+        "staysCount": 33,
+        "avgNightlyEur": 443,
+        "threeNightEstEur": 1329,
+        "cityUrl": "https://boutiqo.co/cities/copenhagen",
+        "topStays": [
+          {
+            "name": "Hotel Kong Arthur",
+            "slug": "hotel-kong-arthur-copenhagen",
+            "neighborhood": "Indre By",
+            "typicalNightlyEur": 450,
+            "guestRating": 8.9,
+            "url": "https://boutiqo.co/stays/hotel-kong-arthur-copenhagen"
+          },
+          {
+            "name": "Hotel Bella Grande",
+            "slug": "hotel-bella-grande-copenhagen",
+            "neighborhood": "Indre By",
+            "typicalNightlyEur": 435,
+            "guestRating": 8.5,
+            "url": "https://boutiqo.co/stays/hotel-bella-grande-copenhagen"
+          }
+        ]
+      },
+      {
+        "city": "Helsinki",
+        "country": "Finland",
+        "slug": "helsinki",
+        "staysCount": 18,
+        "avgNightlyEur": 348,
+        "threeNightEstEur": 1044,
+        "cityUrl": "https://boutiqo.co/cities/helsinki",
+        "topStays": [
+          {
+            "name": "Hobo Helsinki",
+            "slug": "hobo-helsinki-helsinki",
+            "neighborhood": "Kruununhaka & Katajanokka",
+            "typicalNightlyEur": 340,
+            "guestRating": 9.1,
+            "url": "https://boutiqo.co/stays/hobo-helsinki-helsinki"
+          },
+          {
+            "name": "Hotel K\u00e4mp",
+            "slug": "hotel-kamp-helsinki",
+            "neighborhood": "Kruununhaka & Katajanokka",
+            "typicalNightlyEur": 410,
+            "guestRating": 9.1,
+            "url": "https://boutiqo.co/stays/hotel-kamp-helsinki"
+          }
+        ]
+      },
+      {
+        "city": "Oslo",
+        "country": "Norway",
+        "slug": "oslo",
+        "staysCount": 16,
+        "avgNightlyEur": 358,
+        "threeNightEstEur": 1074,
+        "cityUrl": "https://boutiqo.co/cities/oslo",
+        "topStays": [
+          {
+            "name": "Frogner House - Bogstadveien",
+            "slug": "frogner-house-bogstadveien-oslo",
+            "neighborhood": "Frogner & Majorstuen",
+            "typicalNightlyEur": 345,
+            "guestRating": 8.5,
+            "url": "https://boutiqo.co/stays/frogner-house-bogstadveien-oslo"
+          },
+          {
+            "name": "Hotel Filip",
+            "slug": "hotel-filip-oslo",
+            "neighborhood": "Frogner & Majorstuen",
+            "typicalNightlyEur": 345,
+            "guestRating": 8.4,
+            "url": "https://boutiqo.co/stays/hotel-filip-oslo"
+          }
+        ]
+      },
+      {
+        "city": "Lisbon",
+        "country": "Portugal",
+        "slug": "lisbon",
+        "staysCount": 89,
+        "avgNightlyEur": 438,
+        "threeNightEstEur": 1314,
+        "cityUrl": "https://boutiqo.co/cities/lisbon",
+        "topStays": [
+          {
+            "name": "Golden Lisbon Hotel",
+            "slug": "golden-lisbon-hotel-lisbon",
+            "neighborhood": "Chiado & Baixa",
+            "typicalNightlyEur": 370,
+            "guestRating": 8.4,
+            "url": "https://boutiqo.co/stays/golden-lisbon-hotel-lisbon"
+          },
+          {
+            "name": "MASA Hotel & Spa Campo Grande Collection",
+            "slug": "masa-hotel-spa-campo-grande-collection-lisbon",
+            "neighborhood": "Avenida da Liberdade & Torel",
+            "typicalNightlyEur": 380,
+            "guestRating": 8.5,
+            "url": "https://boutiqo.co/stays/masa-hotel-spa-campo-grande-collection-lisbon"
+          }
+        ]
+      },
+      {
+        "city": "Seville",
+        "country": "Spain",
+        "slug": "seville",
+        "staysCount": 53,
+        "avgNightlyEur": 348,
+        "threeNightEstEur": 1044,
+        "cityUrl": "https://boutiqo.co/cities/seville",
+        "topStays": [
+          {
+            "name": "Casa Guadalupe",
+            "slug": "casa-guadalupe-seville",
+            "neighborhood": "Santa Cruz",
+            "typicalNightlyEur": 335,
+            "guestRating": 9.7,
+            "url": "https://boutiqo.co/stays/casa-guadalupe-seville"
+          },
+          {
+            "name": "Hotel Fernando III",
+            "slug": "hotel-fernando-iii-seville",
+            "neighborhood": "Santa Cruz",
+            "typicalNightlyEur": 320,
+            "guestRating": 9.4,
+            "url": "https://boutiqo.co/stays/hotel-fernando-iii-seville"
+          }
+        ]
+      },
+      {
+        "city": "Malaga",
+        "country": "Spain",
+        "slug": "malaga",
+        "staysCount": 24,
+        "avgNightlyEur": 285,
+        "threeNightEstEur": 855,
+        "cityUrl": "https://boutiqo.co/cities/malaga",
+        "topStays": [
+          {
+            "name": "Hotel Guadalmedina",
+            "slug": "hotel-guadalmedina-malaga",
+            "neighborhood": "Soho & Ensanche Centro",
+            "typicalNightlyEur": 285,
+            "guestRating": 8.6,
+            "url": "https://boutiqo.co/stays/hotel-guadalmedina-malaga"
+          },
+          {
+            "name": "Anahita Boutique Hotel",
+            "slug": "anahita-boutique-hotel-malaga",
+            "neighborhood": "Centro Historico",
+            "typicalNightlyEur": 265,
+            "guestRating": 8.2,
+            "url": "https://boutiqo.co/stays/anahita-boutique-hotel-malaga"
+          }
+        ]
+      },
+      {
+        "city": "Nice",
+        "country": "France",
+        "slug": "nice",
+        "staysCount": 42,
+        "avgNightlyEur": 422,
+        "threeNightEstEur": 1266,
+        "cityUrl": "https://boutiqo.co/cities/nice",
+        "topStays": [
+          {
+            "name": "b11 H\u00f4tel",
+            "slug": "b11-hotel-nice",
+            "neighborhood": "Carre d'Or & Promenade",
+            "typicalNightlyEur": 450,
+            "guestRating": 9,
+            "url": "https://boutiqo.co/stays/b11-hotel-nice"
+          },
+          {
+            "name": "H\u00f4tel Petit Palais",
+            "slug": "hotel-petit-palais-nice",
+            "neighborhood": "Vieux Nice",
+            "typicalNightlyEur": 420,
+            "guestRating": 9.2,
+            "url": "https://boutiqo.co/stays/hotel-petit-palais-nice"
+          }
+        ]
+      }
+    ]
+  }
+}
