@@ -175,3 +175,21 @@ Connect Claude, Cursor, ChatGPT, or any Model Context Protocol (MCP) travel agen
 - **Streamable HTTP MCP Endpoint:** `https://boutiqo.co/api/mcp`
 - **MCP Discovery Manifest:** `https://boutiqo.co/.well-known/mcp.json`
 - **Dedicated MCP Repository & `server.json`:** https://github.com/founden-bot/boutiqo-europe-boutique-hotels-mcp
+
+## Live Dec 30 vs Jan 8 Post-New-Year Price Cliff (-28% to -66%)
+
+Live LiteAPI v3.0 room-tier pricing audited December 19, 2026 across 9.7 to 10.0 rated strictly chain-free European boutique hotels ([CSV](data/nye-vs-jan8-2027-price-cliff.csv) | [Full Report](https://boutiqo.co/blog/european-boutique-hotel-new-year-vs-january-price-cliff-2027)):
+
+| City | Independent Boutique Hotel | Rating | NYE (Dec 30-Jan 2) | Jan 8-11 | Savings |
+| --- | --- | --- | --- | --- | --- |
+| Krakow | [Hotel Krupnicza 30](https://boutiqo.co/stays/hotel-krupnicza-30-krakow) | 9.8/10 | EUR 185/nt | EUR 63/nt | -66% |
+| Salzburg | [Das Edlinger](https://boutiqo.co/stays/das-edlinger-salzburg) | 10.0/10 | EUR 229/nt | EUR 82/nt | -64% |
+| Budapest | [Hotel Collect - Adults Only](https://boutiqo.co/stays/hotel-collect-adults-only-budapest) | 9.8/10 | EUR 449/nt | EUR 190/nt | -58% |
+| Florence | [Ponte Vecchio Suites & Spa](https://boutiqo.co/stays/ponte-vecchio-suites-spa-florence) | 10.0/10 | EUR 451/nt | EUR 196/nt | -57% |
+| Amsterdam | [Chasse Residency Hotel](https://boutiqo.co/stays/chasse-residency-hotel-amsterdam) | 9.8/10 | EUR 189/nt | EUR 84/nt | -56% |
+| Lisbon | [Hotel Principe Avila](https://boutiqo.co/stays/hotel-principe-avila-lisbon) | 10.0/10 | EUR 165/nt | EUR 78/nt | -53% |
+| Paris | [Hotel Square Louvois](https://boutiqo.co/stays/hotel-square-louvois-paris) | 9.7/10 | EUR 373/nt | EUR 270/nt | -28% |
+
+- **Complete Plain-Text AI Reference (180 Flagship Hotels Across 60 Cities):** `https://boutiqo.co/llms-full.txt`
+- **OpenAPI 3.1 Spec:** `https://boutiqo.co/openapi.json`
+- **Official MCP Registry (`co.boutiqo/europe-boutique-hotels`):** `https://boutiqo.co/api/mcp`
