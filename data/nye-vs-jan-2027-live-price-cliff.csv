@@ -1,0 +1,13 @@
+city,hotel_name,guest_rating,nye_dec30_jan2_nightly_eur,nye_3nt_total_eur,jan8_11_nightly_eur,jan_3nt_total_eur,pct_drop,boutiqo_url
+Krakow,Hotel Krupnicza 30,9.8,185,554,63,188,-66%,https://boutiqo.co/stays/hotel-krupnicza-30-krakow
+Salzburg,Das Edlinger,10.0,229,687,82,247,-64%,https://boutiqo.co/stays/das-edlinger-salzburg
+Budapest,Hotel Collect - Adults Only,9.8,449,1347,190,569,-58%,https://boutiqo.co/stays/hotel-collect-adults-only-budapest
+Florence,Ponte Vecchio Suites & Spa,10.0,451,1352,196,587,-57%,https://boutiqo.co/stays/ponte-vecchio-suites-spa-florence
+Amsterdam,Chasse Residency Hotel,9.8,189,568,84,251,-56%,https://boutiqo.co/stays/chasse-residency-hotel-amsterdam
+Lisbon,Hotel Principe Avila,10.0,165,496,78,234,-53%,https://boutiqo.co/stays/hotel-principe-avila-lisbon
+Paris,Hotel Square Louvois,9.7,373,1120,270,811,-28%,https://boutiqo.co/stays/hotel-square-louvois-paris
+Prague,THE MANES Boutique Hotel Prague,10.0,sold_out,,114,342,reopens_jan,https://boutiqo.co/stays/the-manes-boutique-hotel-prague-prague
+Munich,Munich Rooms Hotel,10.0,sold_out,,120,361,reopens_jan,https://boutiqo.co/stays/munich-rooms-hotel-munich
+Vienna,Hotel Das Tyrol,9.8,sold_out,,265,794,reopens_jan,https://boutiqo.co/stays/hotel-das-tyrol-vienna
+Vienna,Boutique Hotel Zur Wiener Staatsoper,10.0,sold_out,,284,851,reopens_jan,https://boutiqo.co/stays/boutique-hotel-zur-wiener-staatsoper-vienna
+Zurich,B2 Hotel Zurich,9.4,sold_out,,492,1475,reopens_jan,https://boutiqo.co/stays/b2-hotel-zurich-zurich
