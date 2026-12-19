@@ -153,3 +153,11 @@ Full audited breakdown across all 60 European cities ([interactive report & wint
 | 58 | Sorrento | Italy | 54 | EUR 480 | EUR 620 | EUR 1860 | [Guide](https://boutiqo.co/cities/sorrento) |
 | 59 | Geneva | Switzerland | 22 | EUR 495 | EUR 622 | EUR 1866 | [Guide](https://boutiqo.co/cities/geneva) |
 | 60 | Santorini | Greece | 55 | EUR 520 | EUR 656 | EUR 1968 | [Guide](https://boutiqo.co/cities/santorini) |
+
+## Connect AI Assistants via Remote MCP (Zero Auth)
+
+Connect Claude, Cursor, ChatGPT, or any Model Context Protocol (MCP) travel agent directly to Boutiqo's live 2,897-hotel European catalog and 28-city winter rate index:
+
+- **Streamable HTTP MCP Endpoint:** `https://boutiqo.co/api/mcp`
+- **MCP Discovery Manifest:** `https://boutiqo.co/.well-known/mcp.json`
+- **Dedicated MCP Repository & `server.json`:** https://github.com/founden-bot/boutiqo-europe-boutique-hotels-mcp
