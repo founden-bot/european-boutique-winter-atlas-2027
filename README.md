@@ -3,6 +3,9 @@
 Open structured dataset published by **[Boutiqo](https://boutiqo.co)** (Europe's chain-free independent boutique hotel atlas covering 60 European cities, 300 municipal quarters, and 2,897 verified independent stays).
 
 - **Live interactive rate index & multi-partner booking hub:** https://boutiqo.co/winter
+- **Live 31 December New Year's Eve Room Availability (20 European cities, refreshed every 3h):** https://boutiqo.co/winter/new-years-eve
+- **Connect Boutiqo in ChatGPT, Claude & MCP Clients (5 read-only tools, zero auth):** https://boutiqo.co/ai-assistants (`https://boutiqo.co/api/mcp`)
+- **January 2027 Winter-Sun & Ski-Rail JSON Dataset:** [`data/january-2027-european-winter-sun-and-ski-rail.json`](data/january-2027-european-winter-sun-and-ski-rail.json) | **Dec 30 vs Jan 8 Price Cliff CSV:** [`price-cliff-nye-vs-jan8-2027.csv`](price-cliff-nye-vs-jan8-2027.csv)
 - **Monthly European seasonal calendars:** [December & New Year's Eve](https://boutiqo.co/seasons/december) | [January Quiet Season](https://boutiqo.co/seasons/january) | [February Carnival & Winter Sun](https://boutiqo.co/seasons/february)
 - **Flagship seasonal playbooks:** [Christmas & New Year's Eve Guide](https://boutiqo.co/blog/best-boutique-hotels-in-europe-for-christmas-and-new-years-eve) | [Alpine Ski-Gateway Cities & Mountain Trains](https://boutiqo.co/blog/best-boutique-hotels-in-europe-for-winter-ski-gateway-cities-and-alpine-trains) | [January Quiet Season & Winter Sun](https://boutiqo.co/blog/best-boutique-hotels-in-europe-for-new-years-and-january-quiet-season)
 - **Machine-readable live JSON API:** `GET https://boutiqo.co/api/atlas/catalog` (optional `?city=vienna` or `?month=january`)
