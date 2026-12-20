@@ -1,37 +1,29 @@
 # European Winter, New Year & Ski-Gateway Boutique Hotel Index (2026-2027)
 
-Open structured dataset published by **[Boutiqo](https://boutiqo.co)** (Europe's chain-free independent boutique hotel atlas covering 60 European cities, 300 municipal quarters, and 2,897 verified independent stays).
+A winter trip planning dataset published by [Boutiqo](https://boutiqo.co). It covers European boutique hotels across 60 cities.
 
-- **Live interactive rate index & multi-partner booking hub:** https://boutiqo.co/winter
-- **Live 31 December New Year's Eve Room Availability (20 European cities, refreshed every 3h):** https://boutiqo.co/winter/new-years-eve
+- [Compare winter stays](https://boutiqo.co/winter)
+- [Check 31 December stays in 20 European cities](https://boutiqo.co/winter/new-years-eve)
 - **Connect Boutiqo in ChatGPT, Claude & MCP Clients (5 read-only tools, zero auth):** https://boutiqo.co/ai-assistants (`https://boutiqo.co/api/mcp`)
-- **January 2027 Winter-Sun & Ski-Rail JSON Dataset:** [`data/january-2027-european-winter-sun-and-ski-rail.json`](data/january-2027-european-winter-sun-and-ski-rail.json) | **Dec 30 vs Jan 8 Price Cliff CSV:** [`price-cliff-nye-vs-jan8-2027.csv`](price-cliff-nye-vs-jan8-2027.csv)
+- **January 2027 Winter-Sun & Ski-Rail JSON Dataset:** [`data/january-2027-european-winter-sun-and-ski-rail.json`](data/january-2027-european-winter-sun-and-ski-rail.json)
 - **Monthly European seasonal calendars:** [December & New Year's Eve](https://boutiqo.co/seasons/december) | [January Quiet Season](https://boutiqo.co/seasons/january) | [February Carnival & Winter Sun](https://boutiqo.co/seasons/february)
 - **Flagship seasonal playbooks:** [Christmas & New Year's Eve Guide](https://boutiqo.co/blog/best-boutique-hotels-in-europe-for-christmas-and-new-years-eve) | [Alpine Ski-Gateway Cities & Mountain Trains](https://boutiqo.co/blog/best-boutique-hotels-in-europe-for-winter-ski-gateway-cities-and-alpine-trains) | [January Quiet Season & Winter Sun](https://boutiqo.co/blog/best-boutique-hotels-in-europe-for-new-years-and-january-quiet-season)
 - **Machine-readable live JSON API:** `GET https://boutiqo.co/api/atlas/catalog` (optional `?city=vienna` or `?month=january`)
-- **Last updated:** 2026-12-19
+- **Last updated** 20 December 2026
 
-## Live New Year's Eve (Dec 30-Jan 2) vs January Quiet Season (Jan 8-11) Price Cliff
+## Correction, 20 December 2026
 
-Live LiteAPI v3.0 room-tier pricing pulled December 19, 2026 (`data/nye-vs-jan-2027-live-price-cliff.csv`) shows audited 9.7 to 10.0 rated chain-free European boutique hotels dropping **28% to 66%** just nine days after New Year's Eve:
+We withdrew our comparison of 30 December to 2 January and 8 to 11 January. The earlier prices and availability came from a test environment. Please discard downloaded copies of that comparison. The three CSVs now retain the hotels and links with the affected figures left blank.
 
-| City | Independent Boutique Hotel | Rating | NYE (Dec 30-Jan 2) | Jan 8-11 | 3-Nt Jan Total | Drop | Live Rates |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Krakow | Hotel Krupnicza 30 | 9.8/10 | EUR 185/nt | EUR 63/nt | EUR 188 | -66% | [Check dates](https://boutiqo.co/stays/hotel-krupnicza-30-krakow) |
-| Salzburg | Das Edlinger | 10.0/10 | EUR 229/nt | EUR 82/nt | EUR 247 | -64% | [Check dates](https://boutiqo.co/stays/das-edlinger-salzburg) |
-| Budapest | Hotel Collect - Adults Only | 9.8/10 | EUR 449/nt | EUR 190/nt | EUR 569 | -58% | [Check dates](https://boutiqo.co/stays/hotel-collect-adults-only-budapest) |
-| Florence | Ponte Vecchio Suites & Spa | 10.0/10 | EUR 451/nt | EUR 196/nt | EUR 587 | -57% | [Check dates](https://boutiqo.co/stays/ponte-vecchio-suites-spa-florence) |
-| Amsterdam | Chasse Residency Hotel | 9.8/10 | EUR 189/nt | EUR 84/nt | EUR 251 | -56% | [Check dates](https://boutiqo.co/stays/chasse-residency-hotel-amsterdam) |
-| Lisbon | Hotel Principe Avila | 10.0/10 | EUR 165/nt | EUR 78/nt | EUR 234 | -53% | [Check dates](https://boutiqo.co/stays/hotel-principe-avila-lisbon) |
-| Paris | Hotel Square Louvois | 9.7/10 | EUR 373/nt | EUR 270/nt | EUR 811 | -28% | [Check dates](https://boutiqo.co/stays/hotel-square-louvois-paris) |
+Use the [winter guide](https://boutiqo.co/blog/european-boutique-hotel-new-year-vs-january-price-cliff-2027) to choose dates and open the booking site for current prices, cancellation terms and availability. Room counts inferred from room categories have also been withdrawn from the winter dataset.
 
 ## Scope & Methodology
 
-Every property in this dataset is audited against corporate hotel chains, hostels, student residences, and short-term apartment rentals. Nightly EUR figures represent audited catalog averages; click any property link or open https://boutiqo.co/winter for real-time date availability.
+The EUR figures are planning estimates, including models based on city, rating and location. Multi-night estimates simply multiply the nightly figure. Only the booking site can confirm a price for a particular stay.
 
-## 60 Audited Chain-Free European Winter Boutique Hotels (28 Cities)
+## 60 winter hotels in 28 European cities
 
-| City | Category | Independent Boutique Hotel | Quarter | Rating | Nightly | 3-Nt NYE Est. | Live Rates & Map |
+| City | Category | Independent Boutique Hotel | Quarter | Rating | Nightly | 3-Nt Est. | Check dates |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Vienna | Festive & NYE | Boutique Hotel Zur Wiener Staatsoper | Innere Stadt (1st) | 10.0/10 | EUR 405 | EUR 1215 | [View stay](https://boutiqo.co/stays/boutique-hotel-zur-wiener-staatsoper-vienna) |
 | Vienna | Festive & NYE | Hotel Das Tyrol | Neubau (7th) | 9.8/10 | EUR 380 | EUR 1140 | [View stay](https://boutiqo.co/stays/hotel-das-tyrol-vienna) |
@@ -106,7 +98,7 @@ Data compiled from [Boutiqo](https://boutiqo.co/methodology). Free to cite with 
 
 ## 60-City European Boutique Hotel Cost Index (2027)
 
-Full audited breakdown across all 60 European cities ([interactive report & winter savings guide](https://boutiqo.co/blog/how-much-do-boutique-hotels-cost-in-europe-2027-60-city-rate-index)), also available in `data/europe-60-city-boutique-rates-2027.csv` and `data/europe-60-city-boutique-rates-2027.json`.
+Planning estimates across all 60 European cities ([interactive report & winter guide](https://boutiqo.co/blog/how-much-do-boutique-hotels-cost-in-europe-2027-60-city-rate-index)), also available in `data/europe-60-city-boutique-rates-2027.csv` and `data/europe-60-city-boutique-rates-2027.json`.
 
 | Rank | City | Country | Stays | Entry / Nt | Avg / Nt | 3-Nt Est. | City Atlas |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -178,20 +170,6 @@ Connect Claude, Cursor, ChatGPT, or any Model Context Protocol (MCP) travel agen
 - **Streamable HTTP MCP Endpoint:** `https://boutiqo.co/api/mcp`
 - **MCP Discovery Manifest:** `https://boutiqo.co/.well-known/mcp.json`
 - **Dedicated MCP Repository & `server.json`:** https://github.com/founden-bot/boutiqo-europe-boutique-hotels-mcp
-
-## Live Dec 30 vs Jan 8 Post-New-Year Price Cliff (-28% to -66%)
-
-Live LiteAPI v3.0 room-tier pricing audited December 19, 2026 across 9.7 to 10.0 rated strictly chain-free European boutique hotels ([CSV](data/nye-vs-jan8-2027-price-cliff.csv) | [Full Report](https://boutiqo.co/blog/european-boutique-hotel-new-year-vs-january-price-cliff-2027)):
-
-| City | Independent Boutique Hotel | Rating | NYE (Dec 30-Jan 2) | Jan 8-11 | Savings |
-| --- | --- | --- | --- | --- | --- |
-| Krakow | [Hotel Krupnicza 30](https://boutiqo.co/stays/hotel-krupnicza-30-krakow) | 9.8/10 | EUR 185/nt | EUR 63/nt | -66% |
-| Salzburg | [Das Edlinger](https://boutiqo.co/stays/das-edlinger-salzburg) | 10.0/10 | EUR 229/nt | EUR 82/nt | -64% |
-| Budapest | [Hotel Collect - Adults Only](https://boutiqo.co/stays/hotel-collect-adults-only-budapest) | 9.8/10 | EUR 449/nt | EUR 190/nt | -58% |
-| Florence | [Ponte Vecchio Suites & Spa](https://boutiqo.co/stays/ponte-vecchio-suites-spa-florence) | 10.0/10 | EUR 451/nt | EUR 196/nt | -57% |
-| Amsterdam | [Chasse Residency Hotel](https://boutiqo.co/stays/chasse-residency-hotel-amsterdam) | 9.8/10 | EUR 189/nt | EUR 84/nt | -56% |
-| Lisbon | [Hotel Principe Avila](https://boutiqo.co/stays/hotel-principe-avila-lisbon) | 10.0/10 | EUR 165/nt | EUR 78/nt | -53% |
-| Paris | [Hotel Square Louvois](https://boutiqo.co/stays/hotel-square-louvois-paris) | 9.7/10 | EUR 373/nt | EUR 270/nt | -28% |
 
 - **Complete Plain-Text AI Reference (180 Flagship Hotels Across 60 Cities):** `https://boutiqo.co/llms-full.txt`
 - **OpenAPI 3.1 Spec:** `https://boutiqo.co/openapi.json`

@@ -1,22 +1,22 @@
 {
-  "dataset": "Boutiqo January 2027 European Boutique Hotel Winter-Sun, Alpine Ski-Rail & Post-NYE Price Cliff Dataset",
+  "dataset": "Boutiqo January 2027 European winter sun and ski rail guide",
   "publisher": "Boutiqo",
   "website": "https://boutiqo.co",
   "winterIndexUrl": "https://boutiqo.co/winter",
   "mcpEndpoint": "https://boutiqo.co/api/mcp",
   "openApiSpec": "https://boutiqo.co/openapi.json",
-  "scope": "100% Europe-only strictly chain-free independent boutique hotels",
+  "scope": "Boutique hotels in Europe",
   "generatedAt": "2026-12-19",
   "januarySweetSpot": {
     "brand": "Boutiqo",
-    "scope": "Europe-only independent boutique hotels (zero chains)",
+    "scope": "Boutique hotels in Europe",
     "month": {
       "slug": "january",
       "name": "January",
       "season": "Quiet Winter",
       "url": "https://boutiqo.co/seasons/january",
       "summary": "January delivers Europe's sharpest independent boutique hotel value of the year, pairing mild Mediterranean winter sun in southern Iberia and Sicily with empty museum rooms, winter opera seasons, and quiet historic quarters in Paris, Vienna, Prague, and Rome.",
-      "rateSignal": "20% to 35% below peak spring/autumn nightly rates",
+      "rateSignal": "Check current prices for your dates.",
       "planningNote": "Lowest nightly rates outside New Year week; prioritize south-facing rooms in Lisbon, Seville, and Malaga or hearth-and-spa townhouses in central Europe."
     },
     "cityCount": 18,
@@ -309,7 +309,7 @@
         "cityUrl": "https://boutiqo.co/cities/paris",
         "topStays": [
           {
-            "name": "Drawing H\u00f4tel",
+            "name": "Drawing Hôtel",
             "slug": "drawing-hotel-paris",
             "neighborhood": "Palais-Royal & Louvre",
             "typicalNightlyEur": 510,
@@ -317,7 +317,7 @@
             "url": "https://boutiqo.co/stays/drawing-hotel-paris"
           },
           {
-            "name": "H\u00f4tel Napoleon Paris",
+            "name": "Hôtel Napoleon Paris",
             "slug": "hotel-napoleon-paris-paris",
             "neighborhood": "South Pigalle (SoPi)",
             "typicalNightlyEur": 525,
@@ -471,7 +471,7 @@
         "cityUrl": "https://boutiqo.co/cities/zurich",
         "topStays": [
           {
-            "name": "Boutique Hotel Helmhaus Z\u00fcrich",
+            "name": "Boutique Hotel Helmhaus Zürich",
             "slug": "boutique-hotel-helmhaus-zurich-zurich",
             "neighborhood": "Altstadt (Kreis 1)",
             "typicalNightlyEur": 565,
@@ -479,7 +479,7 @@
             "url": "https://boutiqo.co/stays/boutique-hotel-helmhaus-zurich-zurich"
           },
           {
-            "name": "La R\u00e9serve Eden au Lac Zurich",
+            "name": "La Réserve Eden au Lac Zurich",
             "slug": "la-reserve-eden-au-lac-zurich-zurich",
             "neighborhood": "Seefeld",
             "typicalNightlyEur": 630,
@@ -506,7 +506,7 @@
             "url": "https://boutiqo.co/stays/eden-hotel-wolff-munich"
           },
           {
-            "name": "Cocoon M\u00fcnchen Sendlinger Tor",
+            "name": "Cocoon München Sendlinger Tor",
             "slug": "cocoon-munchen-sendlinger-tor-munich",
             "neighborhood": "Glockenbachviertel",
             "typicalNightlyEur": 325,
@@ -533,7 +533,7 @@
             "url": "https://boutiqo.co/stays/hotel-montbrillant-geneva"
           },
           {
-            "name": "H\u00f4tel Les Armures",
+            "name": "Hôtel Les Armures",
             "slug": "hotel-les-armures-geneva",
             "neighborhood": "Vieille Ville (Old Town)",
             "typicalNightlyEur": 745,
@@ -606,7 +606,7 @@
         "cityUrl": "https://boutiqo.co/cities/lyon",
         "topStays": [
           {
-            "name": "H\u00f4tel Alexandra",
+            "name": "Hôtel Alexandra",
             "slug": "hotel-alexandra-lyon",
             "neighborhood": "Presqu'ile",
             "typicalNightlyEur": 285,
@@ -911,7 +911,7 @@
             "url": "https://boutiqo.co/stays/hobo-helsinki-helsinki"
           },
           {
-            "name": "Hotel K\u00e4mp",
+            "name": "Hotel Kämp",
             "slug": "hotel-kamp-helsinki",
             "neighborhood": "Kruununhaka & Katajanokka",
             "typicalNightlyEur": 410,
@@ -1038,7 +1038,7 @@
         "cityUrl": "https://boutiqo.co/cities/nice",
         "topStays": [
           {
-            "name": "b11 H\u00f4tel",
+            "name": "b11 Hôtel",
             "slug": "b11-hotel-nice",
             "neighborhood": "Carre d'Or & Promenade",
             "typicalNightlyEur": 450,
@@ -1046,7 +1046,7 @@
             "url": "https://boutiqo.co/stays/b11-hotel-nice"
           },
           {
-            "name": "H\u00f4tel Petit Palais",
+            "name": "Hôtel Petit Palais",
             "slug": "hotel-petit-palais-nice",
             "neighborhood": "Vieux Nice",
             "typicalNightlyEur": 420,
@@ -1056,5 +1056,6 @@
         ]
       }
     ]
-  }
+  },
+  "pricing": "Planning estimates only. Confirm totals on the booking site for your dates."
 }

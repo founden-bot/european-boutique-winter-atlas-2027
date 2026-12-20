@@ -1,61 +1,61 @@
 city,country,category,hotel_name,quarter,guest_rating,keys_count,typical_nightly_eur,weekend_2nt_est_eur,new_year_3nt_est_eur,winter_break_4nt_est_eur,stay_url,city_url
-Vienna,Austria,Festive & NYE,Boutique Hotel Zur Wiener Staatsoper,Innere Stadt (1st),10.0,32,405,810,1215,1620,https://boutiqo.co/stays/boutique-hotel-zur-wiener-staatsoper-vienna,https://boutiqo.co/cities/vienna
-Vienna,Austria,Festive & NYE,Hotel Das Tyrol,Neubau (7th),9.8,32,380,760,1140,1520,https://boutiqo.co/stays/hotel-das-tyrol-vienna,https://boutiqo.co/cities/vienna
-Vienna,Austria,Festive & NYE,"Hotel Sans Souci, Vienna",Neubau (7th),9.8,56,460,920,1380,1840,https://boutiqo.co/stays/hotel-sans-souci-vienna-vienna,https://boutiqo.co/cities/vienna
-Salzburg,Austria,Alpine Ski Rail,Das Edlinger,Mulln & Monchsberg,10.0,80,360,720,1080,1440,https://boutiqo.co/stays/das-edlinger-salzburg,https://boutiqo.co/cities/salzburg
-Salzburg,Austria,Alpine Ski Rail,Hotel Schloss Mönchstein,Altstadt (Left Bank),9.9,95,505,1010,1515,2020,https://boutiqo.co/stays/hotel-schloss-monchstein-salzburg,https://boutiqo.co/cities/salzburg
-Salzburg,Austria,Alpine Ski Rail,Townhouse Weisses Kreuz Boutiquehotel,Altstadt (Left Bank),9.9,32,425,850,1275,1700,https://boutiqo.co/stays/townhouse-weisses-kreuz-boutiquehotel-salzburg,https://boutiqo.co/cities/salzburg
-Zurich,Switzerland,Alpine Ski Rail,B2 Hotel Zürich,Enge,9.4,40,515,1030,1545,2060,https://boutiqo.co/stays/b2-hotel-zurich-zurich,https://boutiqo.co/cities/zurich
-Zurich,Switzerland,Alpine Ski Rail,EMA House Hotel Suites,Zurich West (Kreis 5),9.4,72,500,1000,1500,2000,https://boutiqo.co/stays/ema-house-hotel-suites-zurich,https://boutiqo.co/cities/zurich
-Zurich,Switzerland,Alpine Ski Rail,Signau House & Garden Boutique Hotel Zürich,Seefeld,9.4,32,530,1060,1590,2120,https://boutiqo.co/stays/signau-house-garden-boutique-hotel-zurich-zurich,https://boutiqo.co/cities/zurich
-Geneva,Switzerland,Alpine Ski Rail,Hotel Montbrillant,Vieille Ville (Old Town),10.0,56,635,1270,1905,2540,https://boutiqo.co/stays/hotel-montbrillant-geneva,https://boutiqo.co/cities/geneva
-Geneva,Switzerland,Alpine Ski Rail,The Woodward - Auberge Collection,Paquis & Right-Bank Quays,9.6,95,750,1500,2250,3000,https://boutiqo.co/stays/the-woodward-auberge-collection-geneva,https://boutiqo.co/cities/geneva
-Geneva,Switzerland,Alpine Ski Rail,Hotel D Geneva,Paquis & Right-Bank Quays,9.4,48,610,1220,1830,2440,https://boutiqo.co/stays/hotel-d-geneva-geneva,https://boutiqo.co/cities/geneva
-Munich,Germany,Alpine Ski Rail,"Boutique Hotel Münchner Kindl- House of Hütter, Small Luxury Hotels of the World",Altstadt & Lehel,10.0,40,455,910,1365,1820,https://boutiqo.co/stays/boutique-hotel-munchner-kindl-house-of-hutter-small-luxury-hotels-of-the-world-munich,https://boutiqo.co/cities/munich
-Munich,Germany,Alpine Ski Rail,Munich Rooms Hotel,Schwabing,10.0,32,395,790,1185,1580,https://boutiqo.co/stays/munich-rooms-hotel-munich,https://boutiqo.co/cities/munich
-Munich,Germany,Alpine Ski Rail,BEYOND by Geisel,Altstadt & Lehel,9.6,95,545,1090,1635,2180,https://boutiqo.co/stays/beyond-by-geisel-munich,https://boutiqo.co/cities/munich
-Basel,Switzerland,Alpine Ski Rail,GAIA Hotel Basel - the sustainable hotel,St. Alban,9.7,40,425,850,1275,1700,https://boutiqo.co/stays/gaia-hotel-basel-the-sustainable-hotel-basel,https://boutiqo.co/cities/basel
-Basel,Switzerland,Alpine Ski Rail,Boutique & Design Hotel Volkshaus Basel,Kleinbasel & Rhine,9.4,48,440,880,1320,1760,https://boutiqo.co/stays/boutique-design-hotel-volkshaus-basel-basel,https://boutiqo.co/cities/basel
-Basel,Switzerland,Alpine Ski Rail,Nomad Design & Lifestyle Hotel - Member of Design Hotels,Vorstadte & Spalen,9.4,56,415,830,1245,1660,https://boutiqo.co/stays/nomad-design-lifestyle-hotel-member-of-design-hotels-basel,https://boutiqo.co/cities/basel
-Prague,Czechia,Festive & NYE,THE MANES Boutique Hotel Prague,Nove Mesto,10.0,40,325,650,975,1300,https://boutiqo.co/stays/the-manes-boutique-hotel-prague-prague,https://boutiqo.co/cities/prague
-Prague,Czechia,Festive & NYE,Aria Hotel Prague,Mala Strana,9.8,88,405,810,1215,1620,https://boutiqo.co/stays/aria-hotel-prague-prague,https://boutiqo.co/cities/prague
-Prague,Czechia,Festive & NYE,BoHo Prague Hotel - Small Luxury Hotels,Nove Mesto,9.8,95,330,660,990,1320,https://boutiqo.co/stays/boho-prague-hotel-small-luxury-hotels-prague,https://boutiqo.co/cities/prague
-Budapest,Hungary,Festive & NYE,Aria Hotel Budapest by Library Hotel Collection,Belvaros & Lipotvaros (District V),9.8,95,380,760,1140,1520,https://boutiqo.co/stays/aria-hotel-budapest-by-library-hotel-collection-budapest,https://boutiqo.co/cities/budapest
-Budapest,Hungary,Festive & NYE,Cortile Hotel - Adults Only,Terezvaros & Andrassy (District VI),9.8,48,300,600,900,1200,https://boutiqo.co/stays/cortile-hotel-adults-only-budapest,https://boutiqo.co/cities/budapest
-Budapest,Hungary,Festive & NYE,Hotel Collect - Adults Only,Belvaros & Lipotvaros (District V),9.8,56,315,630,945,1260,https://boutiqo.co/stays/hotel-collect-adults-only-budapest,https://boutiqo.co/cities/budapest
-Edinburgh,United Kingdom,Festive & NYE,Fingal - A Luxury Floating Hotel,Leith & The Shore,9.8,32,435,870,1305,1740,https://boutiqo.co/stays/fingal-a-luxury-floating-hotel-edinburgh,https://boutiqo.co/cities/edinburgh
-Edinburgh,United Kingdom,Festive & NYE,The Raeburn,Stockbridge,9.8,16,385,770,1155,1540,https://boutiqo.co/stays/the-raeburn-edinburgh,https://boutiqo.co/cities/edinburgh
-Edinburgh,United Kingdom,Festive & NYE,100 Princes Street,Stockbridge,9.7,30,495,990,1485,1980,https://boutiqo.co/stays/100-princes-street-edinburgh,https://boutiqo.co/cities/edinburgh
-Paris,France,Festive & NYE,Hotel Square Louvois,Palais-Royal & Louvre,9.7,56,555,1110,1665,2220,https://boutiqo.co/stays/hotel-square-louvois-paris,https://boutiqo.co/cities/paris
-Paris,France,Festive & NYE,Hôtel des Arts Montmartre,South Pigalle (SoPi),9.6,48,480,960,1440,1920,https://boutiqo.co/stays/hotel-des-arts-montmartre-paris,https://boutiqo.co/cities/paris
-Paris,France,Festive & NYE,Hotel Louis II,Saint-Germain-des-Pres,9.6,95,535,1070,1605,2140,https://boutiqo.co/stays/hotel-louis-ii-paris,https://boutiqo.co/cities/paris
-London,United Kingdom,Festive & NYE,"Covent Garden Hotel, Firmdale Hotels",Soho & Covent Garden,10.0,95,485,970,1455,1940,https://boutiqo.co/stays/covent-garden-hotel-firmdale-hotels-london,https://boutiqo.co/cities/london
-London,United Kingdom,Festive & NYE,One Aldwych,Soho & Covent Garden,10.0,64,480,960,1440,1920,https://boutiqo.co/stays/one-aldwych-london,https://boutiqo.co/cities/london
-London,United Kingdom,Festive & NYE,Haymarket Hotel,Soho & Covent Garden,9.6,72,470,940,1410,1880,https://boutiqo.co/stays/haymarket-hotel-london,https://boutiqo.co/cities/london
-Amsterdam,Netherlands,Festive & NYE,Ambassade Hotel,Canal Ring (Grachtengordel),9.8,56,535,1070,1605,2140,https://boutiqo.co/stays/ambassade-hotel-amsterdam,https://boutiqo.co/cities/amsterdam
-Amsterdam,Netherlands,Festive & NYE,Chasse Residency Hotel,De Pijp,9.8,95,440,880,1320,1760,https://boutiqo.co/stays/chasse-residency-hotel-amsterdam,https://boutiqo.co/cities/amsterdam
-Amsterdam,Netherlands,Festive & NYE,Pillows Grand Boutique Hotel Maurits at the Park - Small Luxury Hotels,De Pijp,9.8,95,555,1110,1665,2220,https://boutiqo.co/stays/pillows-grand-boutique-hotel-maurits-at-the-park-small-luxury-hotels-amsterdam,https://boutiqo.co/cities/amsterdam
-Bruges,Belgium,Festive & NYE,Hotel Van Cleef,Sint-Anna Quarter,9.8,56,365,730,1095,1460,https://boutiqo.co/stays/hotel-van-cleef-bruges,https://boutiqo.co/cities/bruges
-Bruges,Belgium,Festive & NYE,Boutique Hotel Sablon by CW Hotel Collection,Markt & Burg,9.6,88,360,720,1080,1440,https://boutiqo.co/stays/boutique-hotel-sablon-by-cw-hotel-collection-bruges,https://boutiqo.co/cities/bruges
-Bruges,Belgium,Festive & NYE,Boutique Hotel 't Fraeyhuis,Minnewater & Begijnhof,9.6,40,385,770,1155,1540,https://boutiqo.co/stays/boutique-hotel-t-fraeyhuis-bruges,https://boutiqo.co/cities/bruges
-Krakow,Poland,Winter Value,Balthazar Design Hotel,Stare Miasto (Old Town),9.8,40,310,620,930,1240,https://boutiqo.co/stays/balthazar-design-hotel-krakow,https://boutiqo.co/cities/krakow
-Krakow,Poland,Winter Value,Hotel Krupnicza 30,Stare Miasto (Old Town),9.8,48,255,510,765,1020,https://boutiqo.co/stays/hotel-krupnicza-30-krakow,https://boutiqo.co/cities/krakow
-Ljubljana,Slovenia,Alpine Ski Rail,Zlata Ladjica Boutique Hotel,Old Town & Center,10.0,95,355,710,1065,1420,https://boutiqo.co/stays/zlata-ladjica-boutique-hotel-ljubljana,https://boutiqo.co/cities/ljubljana
-Ljubljana,Slovenia,Alpine Ski Rail,April1550 Boutique Hotel,Old Town & Center,9.9,64,295,590,885,1180,https://boutiqo.co/stays/april1550-boutique-hotel-ljubljana,https://boutiqo.co/cities/ljubljana
-Ljubljana,Slovenia,Alpine Ski Rail,"AS Boutique Hotel, superior",Old Town & Center,9.8,64,300,600,900,1200,https://boutiqo.co/stays/as-boutique-hotel-superior-ljubljana,https://boutiqo.co/cities/ljubljana
-Florence,Italy,Winter Value,Ponte Vecchio Suites & Spa,Oltrarno & Santo Spirito,10.0,95,490,980,1470,1960,https://boutiqo.co/stays/ponte-vecchio-suites-spa-florence,https://boutiqo.co/cities/florence
-Florence,Italy,Winter Value,The Moon Boutique Hotel & Spa,Santa Maria Novella & Borgo Ognissanti,10.0,56,520,1040,1560,2080,https://boutiqo.co/stays/the-moon-boutique-hotel-spa-florence,https://boutiqo.co/cities/florence
-Venice,Italy,Winter Value,Ca' Bonfadini Historic Experience,Cannaregio,10.0,95,710,1420,2130,2840,https://boutiqo.co/stays/ca-bonfadini-historic-experience-venice,https://boutiqo.co/cities/venice
-Venice,Italy,Winter Value,Eight Venezia,Castello & Biennale,10.0,56,740,1480,2220,2960,https://boutiqo.co/stays/eight-venezia-venice,https://boutiqo.co/cities/venice
-Rome,Italy,Winter Value,Casa Monti Roma,Rione Monti,9.8,36,460,920,1380,1840,https://boutiqo.co/stays/casa-monti-roma-rome,https://boutiqo.co/cities/rome
-Rome,Italy,Winter Value,Palazzo Nainer,Campo Marzio & Popolo,9.6,80,465,930,1395,1860,https://boutiqo.co/stays/palazzo-nainer-rome,https://boutiqo.co/cities/rome
-Reykjavik,Iceland,Nordic & Sauna,Tower Suites Reykjavík,Laugardalur,9.8,40,415,830,1245,1660,https://boutiqo.co/stays/tower-suites-reykjavik-reykjavik,https://boutiqo.co/cities/reykjavik
-Reykjavik,Iceland,Nordic & Sauna,Exeter Hotel,Vesturbaer & Old Harbour,9.4,95,410,820,1230,1640,https://boutiqo.co/stays/exeter-hotel-reykjavik,https://boutiqo.co/cities/reykjavik
-Stockholm,Sweden,Nordic & Sauna,"Bank Hotel, a Member of Small Luxury Hotels",Norrmalm & Blasieholmen,9.8,95,490,980,1470,1960,https://boutiqo.co/stays/bank-hotel-a-member-of-small-luxury-hotels-stockholm,https://boutiqo.co/cities/stockholm
-Stockholm,Sweden,Nordic & Sauna,Hotel Rival,Sodermalm,9.4,32,355,710,1065,1420,https://boutiqo.co/stays/hotel-rival-stockholm,https://boutiqo.co/cities/stockholm
-Copenhagen,Denmark,Nordic & Sauna,Nimb Hotel,Indre By,9.6,38,690,1380,2070,2760,https://boutiqo.co/stays/nimb-hotel-copenhagen,https://boutiqo.co/cities/copenhagen
-Copenhagen,Denmark,Nordic & Sauna,Boutique Hotel Hans,Norrebro,9.1,64,390,780,1170,1560,https://boutiqo.co/stays/boutique-hotel-hans-copenhagen,https://boutiqo.co/cities/copenhagen
-Helsinki,Finland,Nordic & Sauna,Lapland Hotels Bulevardi,Kamppi & Kluuvi,9.8,95,400,800,1200,1600,https://boutiqo.co/stays/lapland-hotels-bulevardi-helsinki,https://boutiqo.co/cities/helsinki
-Helsinki,Finland,Nordic & Sauna,Hotel Fabian,Ullanlinna & Kaivopuisto,9.4,48,320,640,960,1280,https://boutiqo.co/stays/hotel-fabian-helsinki,https://boutiqo.co/cities/helsinki
-Oslo,Norway,Nordic & Sauna,Camillas Hus,Frogner & Majorstuen,9.8,24,400,800,1200,1600,https://boutiqo.co/stays/camillas-hus-oslo,https://boutiqo.co/cities/oslo
-Oslo,Norway,Nordic & Sauna,Hallingstua,St. Hanshaugen,9.2,12,325,650,975,1300,https://boutiqo.co/stays/hallingstua-oslo,https://boutiqo.co/cities/oslo
+Vienna,Austria,Festive & NYE,Boutique Hotel Zur Wiener Staatsoper,Innere Stadt (1st),10.0,,405,810,,1620,https://boutiqo.co/stays/boutique-hotel-zur-wiener-staatsoper-vienna,https://boutiqo.co/cities/vienna
+Vienna,Austria,Festive & NYE,Hotel Das Tyrol,Neubau (7th),9.8,,380,760,,1520,https://boutiqo.co/stays/hotel-das-tyrol-vienna,https://boutiqo.co/cities/vienna
+Vienna,Austria,Festive & NYE,"Hotel Sans Souci, Vienna",Neubau (7th),9.8,,460,920,,1840,https://boutiqo.co/stays/hotel-sans-souci-vienna-vienna,https://boutiqo.co/cities/vienna
+Salzburg,Austria,Alpine Ski Rail,Das Edlinger,Mulln & Monchsberg,10.0,,360,720,,1440,https://boutiqo.co/stays/das-edlinger-salzburg,https://boutiqo.co/cities/salzburg
+Salzburg,Austria,Alpine Ski Rail,Hotel Schloss Mönchstein,Altstadt (Left Bank),9.9,,505,1010,,2020,https://boutiqo.co/stays/hotel-schloss-monchstein-salzburg,https://boutiqo.co/cities/salzburg
+Salzburg,Austria,Alpine Ski Rail,Townhouse Weisses Kreuz Boutiquehotel,Altstadt (Left Bank),9.9,,425,850,,1700,https://boutiqo.co/stays/townhouse-weisses-kreuz-boutiquehotel-salzburg,https://boutiqo.co/cities/salzburg
+Zurich,Switzerland,Alpine Ski Rail,B2 Hotel Zürich,Enge,9.4,,515,1030,,2060,https://boutiqo.co/stays/b2-hotel-zurich-zurich,https://boutiqo.co/cities/zurich
+Zurich,Switzerland,Alpine Ski Rail,EMA House Hotel Suites,Zurich West (Kreis 5),9.4,,500,1000,,2000,https://boutiqo.co/stays/ema-house-hotel-suites-zurich,https://boutiqo.co/cities/zurich
+Zurich,Switzerland,Alpine Ski Rail,Signau House & Garden Boutique Hotel Zürich,Seefeld,9.4,,530,1060,,2120,https://boutiqo.co/stays/signau-house-garden-boutique-hotel-zurich-zurich,https://boutiqo.co/cities/zurich
+Geneva,Switzerland,Alpine Ski Rail,Hotel Montbrillant,Vieille Ville (Old Town),10.0,,635,1270,,2540,https://boutiqo.co/stays/hotel-montbrillant-geneva,https://boutiqo.co/cities/geneva
+Geneva,Switzerland,Alpine Ski Rail,The Woodward - Auberge Collection,Paquis & Right-Bank Quays,9.6,,750,1500,,3000,https://boutiqo.co/stays/the-woodward-auberge-collection-geneva,https://boutiqo.co/cities/geneva
+Geneva,Switzerland,Alpine Ski Rail,Hotel D Geneva,Paquis & Right-Bank Quays,9.4,,610,1220,,2440,https://boutiqo.co/stays/hotel-d-geneva-geneva,https://boutiqo.co/cities/geneva
+Munich,Germany,Alpine Ski Rail,"Boutique Hotel Münchner Kindl- House of Hütter, Small Luxury Hotels of the World",Altstadt & Lehel,10.0,,455,910,,1820,https://boutiqo.co/stays/boutique-hotel-munchner-kindl-house-of-hutter-small-luxury-hotels-of-the-world-munich,https://boutiqo.co/cities/munich
+Munich,Germany,Alpine Ski Rail,Munich Rooms Hotel,Schwabing,10.0,,395,790,,1580,https://boutiqo.co/stays/munich-rooms-hotel-munich,https://boutiqo.co/cities/munich
+Munich,Germany,Alpine Ski Rail,BEYOND by Geisel,Altstadt & Lehel,9.6,,545,1090,,2180,https://boutiqo.co/stays/beyond-by-geisel-munich,https://boutiqo.co/cities/munich
+Basel,Switzerland,Alpine Ski Rail,GAIA Hotel Basel - the sustainable hotel,St. Alban,9.7,,425,850,,1700,https://boutiqo.co/stays/gaia-hotel-basel-the-sustainable-hotel-basel,https://boutiqo.co/cities/basel
+Basel,Switzerland,Alpine Ski Rail,Boutique & Design Hotel Volkshaus Basel,Kleinbasel & Rhine,9.4,,440,880,,1760,https://boutiqo.co/stays/boutique-design-hotel-volkshaus-basel-basel,https://boutiqo.co/cities/basel
+Basel,Switzerland,Alpine Ski Rail,Nomad Design & Lifestyle Hotel - Member of Design Hotels,Vorstadte & Spalen,9.4,,415,830,,1660,https://boutiqo.co/stays/nomad-design-lifestyle-hotel-member-of-design-hotels-basel,https://boutiqo.co/cities/basel
+Prague,Czechia,Festive & NYE,THE MANES Boutique Hotel Prague,Nove Mesto,10.0,,325,650,,1300,https://boutiqo.co/stays/the-manes-boutique-hotel-prague-prague,https://boutiqo.co/cities/prague
+Prague,Czechia,Festive & NYE,Aria Hotel Prague,Mala Strana,9.8,,405,810,,1620,https://boutiqo.co/stays/aria-hotel-prague-prague,https://boutiqo.co/cities/prague
+Prague,Czechia,Festive & NYE,BoHo Prague Hotel - Small Luxury Hotels,Nove Mesto,9.8,,330,660,,1320,https://boutiqo.co/stays/boho-prague-hotel-small-luxury-hotels-prague,https://boutiqo.co/cities/prague
+Budapest,Hungary,Festive & NYE,Aria Hotel Budapest by Library Hotel Collection,Belvaros & Lipotvaros (District V),9.8,,380,760,,1520,https://boutiqo.co/stays/aria-hotel-budapest-by-library-hotel-collection-budapest,https://boutiqo.co/cities/budapest
+Budapest,Hungary,Festive & NYE,Cortile Hotel - Adults Only,Terezvaros & Andrassy (District VI),9.8,,300,600,,1200,https://boutiqo.co/stays/cortile-hotel-adults-only-budapest,https://boutiqo.co/cities/budapest
+Budapest,Hungary,Festive & NYE,Hotel Collect - Adults Only,Belvaros & Lipotvaros (District V),9.8,,315,630,,1260,https://boutiqo.co/stays/hotel-collect-adults-only-budapest,https://boutiqo.co/cities/budapest
+Edinburgh,United Kingdom,Festive & NYE,Fingal - A Luxury Floating Hotel,Leith & The Shore,9.8,,435,870,,1740,https://boutiqo.co/stays/fingal-a-luxury-floating-hotel-edinburgh,https://boutiqo.co/cities/edinburgh
+Edinburgh,United Kingdom,Festive & NYE,The Raeburn,Stockbridge,9.8,,385,770,,1540,https://boutiqo.co/stays/the-raeburn-edinburgh,https://boutiqo.co/cities/edinburgh
+Edinburgh,United Kingdom,Festive & NYE,100 Princes Street,Stockbridge,9.7,30,495,990,,1980,https://boutiqo.co/stays/100-princes-street-edinburgh,https://boutiqo.co/cities/edinburgh
+Paris,France,Festive & NYE,Hotel Square Louvois,Palais-Royal & Louvre,9.7,,555,1110,,2220,https://boutiqo.co/stays/hotel-square-louvois-paris,https://boutiqo.co/cities/paris
+Paris,France,Festive & NYE,Hôtel des Arts Montmartre,South Pigalle (SoPi),9.6,,480,960,,1920,https://boutiqo.co/stays/hotel-des-arts-montmartre-paris,https://boutiqo.co/cities/paris
+Paris,France,Festive & NYE,Hotel Louis II,Saint-Germain-des-Pres,9.6,,535,1070,,2140,https://boutiqo.co/stays/hotel-louis-ii-paris,https://boutiqo.co/cities/paris
+London,United Kingdom,Festive & NYE,"Covent Garden Hotel, Firmdale Hotels",Soho & Covent Garden,10.0,,485,970,,1940,https://boutiqo.co/stays/covent-garden-hotel-firmdale-hotels-london,https://boutiqo.co/cities/london
+London,United Kingdom,Festive & NYE,One Aldwych,Soho & Covent Garden,10.0,,480,960,,1920,https://boutiqo.co/stays/one-aldwych-london,https://boutiqo.co/cities/london
+London,United Kingdom,Festive & NYE,Haymarket Hotel,Soho & Covent Garden,9.6,,470,940,,1880,https://boutiqo.co/stays/haymarket-hotel-london,https://boutiqo.co/cities/london
+Amsterdam,Netherlands,Festive & NYE,Ambassade Hotel,Canal Ring (Grachtengordel),9.8,,535,1070,,2140,https://boutiqo.co/stays/ambassade-hotel-amsterdam,https://boutiqo.co/cities/amsterdam
+Amsterdam,Netherlands,Festive & NYE,Chasse Residency Hotel,De Pijp,9.8,,440,880,,1760,https://boutiqo.co/stays/chasse-residency-hotel-amsterdam,https://boutiqo.co/cities/amsterdam
+Amsterdam,Netherlands,Festive & NYE,Pillows Grand Boutique Hotel Maurits at the Park - Small Luxury Hotels,De Pijp,9.8,,555,1110,,2220,https://boutiqo.co/stays/pillows-grand-boutique-hotel-maurits-at-the-park-small-luxury-hotels-amsterdam,https://boutiqo.co/cities/amsterdam
+Bruges,Belgium,Festive & NYE,Hotel Van Cleef,Sint-Anna Quarter,9.8,,365,730,,1460,https://boutiqo.co/stays/hotel-van-cleef-bruges,https://boutiqo.co/cities/bruges
+Bruges,Belgium,Festive & NYE,Boutique Hotel Sablon by CW Hotel Collection,Markt & Burg,9.6,,360,720,,1440,https://boutiqo.co/stays/boutique-hotel-sablon-by-cw-hotel-collection-bruges,https://boutiqo.co/cities/bruges
+Bruges,Belgium,Festive & NYE,Boutique Hotel 't Fraeyhuis,Minnewater & Begijnhof,9.6,,385,770,,1540,https://boutiqo.co/stays/boutique-hotel-t-fraeyhuis-bruges,https://boutiqo.co/cities/bruges
+Krakow,Poland,Winter Value,Balthazar Design Hotel,Stare Miasto (Old Town),9.8,,310,620,,1240,https://boutiqo.co/stays/balthazar-design-hotel-krakow,https://boutiqo.co/cities/krakow
+Krakow,Poland,Winter Value,Hotel Krupnicza 30,Stare Miasto (Old Town),9.8,,255,510,,1020,https://boutiqo.co/stays/hotel-krupnicza-30-krakow,https://boutiqo.co/cities/krakow
+Ljubljana,Slovenia,Alpine Ski Rail,Zlata Ladjica Boutique Hotel,Old Town & Center,10.0,,355,710,,1420,https://boutiqo.co/stays/zlata-ladjica-boutique-hotel-ljubljana,https://boutiqo.co/cities/ljubljana
+Ljubljana,Slovenia,Alpine Ski Rail,April1550 Boutique Hotel,Old Town & Center,9.9,,295,590,,1180,https://boutiqo.co/stays/april1550-boutique-hotel-ljubljana,https://boutiqo.co/cities/ljubljana
+Ljubljana,Slovenia,Alpine Ski Rail,"AS Boutique Hotel, superior",Old Town & Center,9.8,,300,600,,1200,https://boutiqo.co/stays/as-boutique-hotel-superior-ljubljana,https://boutiqo.co/cities/ljubljana
+Florence,Italy,Winter Value,Ponte Vecchio Suites & Spa,Oltrarno & Santo Spirito,10.0,,490,980,,1960,https://boutiqo.co/stays/ponte-vecchio-suites-spa-florence,https://boutiqo.co/cities/florence
+Florence,Italy,Winter Value,The Moon Boutique Hotel & Spa,Santa Maria Novella & Borgo Ognissanti,10.0,,520,1040,,2080,https://boutiqo.co/stays/the-moon-boutique-hotel-spa-florence,https://boutiqo.co/cities/florence
+Venice,Italy,Winter Value,Ca' Bonfadini Historic Experience,Cannaregio,10.0,,710,1420,,2840,https://boutiqo.co/stays/ca-bonfadini-historic-experience-venice,https://boutiqo.co/cities/venice
+Venice,Italy,Winter Value,Eight Venezia,Castello & Biennale,10.0,,740,1480,,2960,https://boutiqo.co/stays/eight-venezia-venice,https://boutiqo.co/cities/venice
+Rome,Italy,Winter Value,Casa Monti Roma,Rione Monti,9.8,36,460,920,,1840,https://boutiqo.co/stays/casa-monti-roma-rome,https://boutiqo.co/cities/rome
+Rome,Italy,Winter Value,Palazzo Nainer,Campo Marzio & Popolo,9.6,,465,930,,1860,https://boutiqo.co/stays/palazzo-nainer-rome,https://boutiqo.co/cities/rome
+Reykjavik,Iceland,Nordic & Sauna,Tower Suites Reykjavík,Laugardalur,9.8,,415,830,,1660,https://boutiqo.co/stays/tower-suites-reykjavik-reykjavik,https://boutiqo.co/cities/reykjavik
+Reykjavik,Iceland,Nordic & Sauna,Exeter Hotel,Vesturbaer & Old Harbour,9.4,,410,820,,1640,https://boutiqo.co/stays/exeter-hotel-reykjavik,https://boutiqo.co/cities/reykjavik
+Stockholm,Sweden,Nordic & Sauna,"Bank Hotel, a Member of Small Luxury Hotels",Norrmalm & Blasieholmen,9.8,,490,980,,1960,https://boutiqo.co/stays/bank-hotel-a-member-of-small-luxury-hotels-stockholm,https://boutiqo.co/cities/stockholm
+Stockholm,Sweden,Nordic & Sauna,Hotel Rival,Sodermalm,9.4,,355,710,,1420,https://boutiqo.co/stays/hotel-rival-stockholm,https://boutiqo.co/cities/stockholm
+Copenhagen,Denmark,Nordic & Sauna,Nimb Hotel,Indre By,9.6,38,690,1380,,2760,https://boutiqo.co/stays/nimb-hotel-copenhagen,https://boutiqo.co/cities/copenhagen
+Copenhagen,Denmark,Nordic & Sauna,Boutique Hotel Hans,Norrebro,9.1,,390,780,,1560,https://boutiqo.co/stays/boutique-hotel-hans-copenhagen,https://boutiqo.co/cities/copenhagen
+Helsinki,Finland,Nordic & Sauna,Lapland Hotels Bulevardi,Kamppi & Kluuvi,9.8,,400,800,,1600,https://boutiqo.co/stays/lapland-hotels-bulevardi-helsinki,https://boutiqo.co/cities/helsinki
+Helsinki,Finland,Nordic & Sauna,Hotel Fabian,Ullanlinna & Kaivopuisto,9.4,,320,640,,1280,https://boutiqo.co/stays/hotel-fabian-helsinki,https://boutiqo.co/cities/helsinki
+Oslo,Norway,Nordic & Sauna,Camillas Hus,Frogner & Majorstuen,9.8,,400,800,,1600,https://boutiqo.co/stays/camillas-hus-oslo,https://boutiqo.co/cities/oslo
+Oslo,Norway,Nordic & Sauna,Hallingstua,St. Hanshaugen,9.2,,325,650,,1300,https://boutiqo.co/stays/hallingstua-oslo,https://boutiqo.co/cities/oslo

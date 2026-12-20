@@ -1,13 +1,13 @@
 city,country,hotel_name,slug,guest_rating,nye_dec30_jan2_nightly_eur,nye_3nt_total_eur,jan8_jan11_nightly_eur,jan8_3nt_total_eur,drop_percent,status,booking_dossier_url
-Krakow,Poland,Hotel Krupnicza 30,hotel-krupnicza-30-krakow,9.8,185,554,63,188,66,available_both,https://boutiqo.co/stays/hotel-krupnicza-30-krakow
-Salzburg,Austria,Das Edlinger,das-edlinger-salzburg,10.0,229,687,82,247,64,available_both,https://boutiqo.co/stays/das-edlinger-salzburg
-Budapest,Hungary,Hotel Collect - Adults Only,hotel-collect-adults-only-budapest,9.8,449,1347,190,569,58,available_both,https://boutiqo.co/stays/hotel-collect-adults-only-budapest
-Florence,Italy,Ponte Vecchio Suites & Spa,ponte-vecchio-suites-spa-florence,10.0,451,1352,196,587,57,available_both,https://boutiqo.co/stays/ponte-vecchio-suites-spa-florence
-Amsterdam,Netherlands,Chasse Residency Hotel,chasse-residency-hotel-amsterdam,9.8,189,568,84,251,56,available_both,https://boutiqo.co/stays/chasse-residency-hotel-amsterdam
-Lisbon,Portugal,Hotel Principe Avila,hotel-principe-avila-lisbon,10.0,165,496,78,234,53,available_both,https://boutiqo.co/stays/hotel-principe-avila-lisbon
-Paris,France,Hotel Square Louvois,hotel-square-louvois-paris,9.7,373,1120,270,811,28,available_both,https://boutiqo.co/stays/hotel-square-louvois-paris
-Prague,Czechia,THE MANES Boutique Hotel Prague,the-manes-boutique-hotel-prague-prague,10.0,,,114,342,,reopens_jan8,https://boutiqo.co/stays/the-manes-boutique-hotel-prague-prague
-Munich,Germany,Munich Rooms Hotel,munich-rooms-hotel-munich,10.0,,,120,361,,reopens_jan8,https://boutiqo.co/stays/munich-rooms-hotel-munich
-Vienna,Austria,Hotel Das Tyrol,hotel-das-tyrol-vienna,9.8,,,265,794,,reopens_jan8,https://boutiqo.co/stays/hotel-das-tyrol-vienna
-Vienna,Austria,Boutique Hotel Zur Wiener Staatsoper,boutique-hotel-zur-wiener-staatsoper-vienna,10.0,,,284,851,,reopens_jan8,https://boutiqo.co/stays/boutique-hotel-zur-wiener-staatsoper-vienna
-Zurich,Switzerland,B2 Hotel Zurich,b2-hotel-zurich-zurich,9.4,,,492,1475,,reopens_jan8,https://boutiqo.co/stays/b2-hotel-zurich-zurich
+Krakow,Poland,Hotel Krupnicza 30,hotel-krupnicza-30-krakow,9.8,,,,,,withdrawn_test_data,https://boutiqo.co/stays/hotel-krupnicza-30-krakow
+Salzburg,Austria,Das Edlinger,das-edlinger-salzburg,10.0,,,,,,withdrawn_test_data,https://boutiqo.co/stays/das-edlinger-salzburg
+Budapest,Hungary,Hotel Collect - Adults Only,hotel-collect-adults-only-budapest,9.8,,,,,,withdrawn_test_data,https://boutiqo.co/stays/hotel-collect-adults-only-budapest
+Florence,Italy,Ponte Vecchio Suites & Spa,ponte-vecchio-suites-spa-florence,10.0,,,,,,withdrawn_test_data,https://boutiqo.co/stays/ponte-vecchio-suites-spa-florence
+Amsterdam,Netherlands,Chasse Residency Hotel,chasse-residency-hotel-amsterdam,9.8,,,,,,withdrawn_test_data,https://boutiqo.co/stays/chasse-residency-hotel-amsterdam
+Lisbon,Portugal,Hotel Principe Avila,hotel-principe-avila-lisbon,10.0,,,,,,withdrawn_test_data,https://boutiqo.co/stays/hotel-principe-avila-lisbon
+Paris,France,Hotel Square Louvois,hotel-square-louvois-paris,9.7,,,,,,withdrawn_test_data,https://boutiqo.co/stays/hotel-square-louvois-paris
+Prague,Czechia,THE MANES Boutique Hotel Prague,the-manes-boutique-hotel-prague-prague,10.0,,,,,,withdrawn_test_data,https://boutiqo.co/stays/the-manes-boutique-hotel-prague-prague
+Munich,Germany,Munich Rooms Hotel,munich-rooms-hotel-munich,10.0,,,,,,withdrawn_test_data,https://boutiqo.co/stays/munich-rooms-hotel-munich
+Vienna,Austria,Hotel Das Tyrol,hotel-das-tyrol-vienna,9.8,,,,,,withdrawn_test_data,https://boutiqo.co/stays/hotel-das-tyrol-vienna
+Vienna,Austria,Boutique Hotel Zur Wiener Staatsoper,boutique-hotel-zur-wiener-staatsoper-vienna,10.0,,,,,,withdrawn_test_data,https://boutiqo.co/stays/boutique-hotel-zur-wiener-staatsoper-vienna
+Zurich,Switzerland,B2 Hotel Zurich,b2-hotel-zurich-zurich,9.4,,,,,,withdrawn_test_data,https://boutiqo.co/stays/b2-hotel-zurich-zurich
