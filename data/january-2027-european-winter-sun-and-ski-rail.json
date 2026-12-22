@@ -15,9 +15,9 @@
       "name": "January",
       "season": "Quiet Winter",
       "url": "https://boutiqo.co/seasons/january",
-      "summary": "January delivers Europe's sharpest independent boutique hotel value of the year, pairing mild Mediterranean winter sun in southern Iberia and Sicily with empty museum rooms, winter opera seasons, and quiet historic quarters in Paris, Vienna, Prague, and Rome.",
+      "summary": "January pairs mild Mediterranean winter sun in southern Iberia and Sicily with empty museum rooms, winter opera seasons, and quiet historic quarters in Paris, Vienna, Prague, and Rome.",
       "rateSignal": "Check current prices for your dates.",
-      "planningNote": "Lowest nightly rates outside New Year week; prioritize south-facing rooms in Lisbon, Seville, and Malaga or hearth-and-spa townhouses in central Europe."
+      "planningNote": "Prioritize south-facing rooms in Lisbon, Seville, and Malaga or hearth-and-spa townhouses in central Europe."
     },
     "cityCount": 18,
     "cities": [
@@ -27,7 +27,6 @@
         "country": "France",
         "url": "https://boutiqo.co/cities/paris",
         "hotelCount": 93,
-        "typicalBoutiqueAdrEur": "280 to 690",
         "quietestQuarter": "Saint-Germain-des-Pres",
         "primaryAirportIata": "CDG",
         "airportTaxiMin": 40,
@@ -39,7 +38,6 @@
         "country": "United Kingdom",
         "url": "https://boutiqo.co/cities/london",
         "hotelCount": 91,
-        "typicalBoutiqueAdrEur": "260 to 520",
         "quietestQuarter": "Marylebone",
         "primaryAirportIata": "LHR",
         "airportTaxiMin": 45,
@@ -51,7 +49,6 @@
         "country": "Italy",
         "url": "https://boutiqo.co/cities/rome",
         "hotelCount": 92,
-        "typicalBoutiqueAdrEur": "290 to 560",
         "quietestQuarter": "Campo Marzio & Popolo",
         "primaryAirportIata": "FCO",
         "airportTaxiMin": 40,
@@ -63,7 +60,6 @@
         "country": "Spain",
         "url": "https://boutiqo.co/cities/barcelona",
         "hotelCount": 86,
-        "typicalBoutiqueAdrEur": "250 to 440",
         "quietestQuarter": "Vila de Gracia",
         "primaryAirportIata": "BCN",
         "airportTaxiMin": 25,
@@ -75,7 +71,6 @@
         "country": "Portugal",
         "url": "https://boutiqo.co/cities/lisbon",
         "hotelCount": 89,
-        "typicalBoutiqueAdrEur": "245 to 580",
         "quietestQuarter": "Avenida da Liberdade & Torel",
         "primaryAirportIata": "LIS",
         "airportTaxiMin": 18,
@@ -87,7 +82,6 @@
         "country": "Spain",
         "url": "https://boutiqo.co/cities/madrid",
         "hotelCount": 44,
-        "typicalBoutiqueAdrEur": "260 to 590",
         "quietestQuarter": "Salamanca",
         "primaryAirportIata": "MAD",
         "airportTaxiMin": 24,
@@ -99,7 +93,6 @@
         "country": "Italy",
         "url": "https://boutiqo.co/cities/florence",
         "hotelCount": 85,
-        "typicalBoutiqueAdrEur": "285 to 680",
         "quietestQuarter": "San Marco & Accademia",
         "primaryAirportIata": "FLR",
         "airportTaxiMin": 18,
@@ -111,7 +104,6 @@
         "country": "Italy",
         "url": "https://boutiqo.co/cities/venice",
         "hotelCount": 89,
-        "typicalBoutiqueAdrEur": "310 to 820",
         "quietestQuarter": "Dorsoduro",
         "primaryAirportIata": "VCE",
         "airportTaxiMin": 22,
@@ -123,7 +115,6 @@
         "country": "Austria",
         "url": "https://boutiqo.co/cities/vienna",
         "hotelCount": 88,
-        "typicalBoutiqueAdrEur": "215 to 490",
         "quietestQuarter": "Innere Stadt (1st)",
         "primaryAirportIata": "VIE",
         "airportTaxiMin": 24,
@@ -135,7 +126,6 @@
         "country": "Czechia",
         "url": "https://boutiqo.co/cities/prague",
         "hotelCount": 84,
-        "typicalBoutiqueAdrEur": "185 to 420",
         "quietestQuarter": "Mala Strana",
         "primaryAirportIata": "PRG",
         "airportTaxiMin": 26,
@@ -147,7 +137,6 @@
         "country": "Greece",
         "url": "https://boutiqo.co/cities/athens",
         "hotelCount": 83,
-        "typicalBoutiqueAdrEur": "180 to 440",
         "quietestQuarter": "Kolonaki & Lycabettus",
         "primaryAirportIata": "ATH",
         "airportTaxiMin": 36,
@@ -159,7 +148,6 @@
         "country": "Hungary",
         "url": "https://boutiqo.co/cities/budapest",
         "hotelCount": 79,
-        "typicalBoutiqueAdrEur": "160 to 390",
         "quietestQuarter": "Buda Castle & Vizivaros (District I)",
         "primaryAirportIata": "BUD",
         "airportTaxiMin": 28,
@@ -171,7 +159,6 @@
         "country": "Spain",
         "url": "https://boutiqo.co/cities/seville",
         "hotelCount": 53,
-        "typicalBoutiqueAdrEur": "185 to 450",
         "quietestQuarter": "Santa Cruz",
         "primaryAirportIata": "SVQ",
         "airportTaxiMin": 20,
@@ -183,7 +170,6 @@
         "country": "Netherlands",
         "url": "https://boutiqo.co/cities/amsterdam",
         "hotelCount": 90,
-        "typicalBoutiqueAdrEur": "270 to 650",
         "quietestQuarter": "Canal Ring (Grachtengordel)",
         "primaryAirportIata": "AMS",
         "airportTaxiMin": 22,
@@ -195,7 +181,6 @@
         "country": "Austria",
         "url": "https://boutiqo.co/cities/salzburg",
         "hotelCount": 54,
-        "typicalBoutiqueAdrEur": "210 to 520",
         "quietestQuarter": "Altstadt (Left Bank)",
         "primaryAirportIata": "SZG",
         "airportTaxiMin": 14,
@@ -207,7 +192,6 @@
         "country": "Italy",
         "url": "https://boutiqo.co/cities/palermo",
         "hotelCount": 50,
-        "typicalBoutiqueAdrEur": "160 to 390",
         "quietestQuarter": "Politeama & Liberta",
         "primaryAirportIata": "PMO",
         "airportTaxiMin": 35,
@@ -219,7 +203,6 @@
         "country": "Spain",
         "url": "https://boutiqo.co/cities/malaga",
         "hotelCount": 24,
-        "typicalBoutiqueAdrEur": "180 to 420",
         "quietestQuarter": "Soho & Ensanche Centro",
         "primaryAirportIata": "AGP",
         "airportTaxiMin": 18,
@@ -231,7 +214,6 @@
         "country": "Iceland",
         "url": "https://boutiqo.co/cities/reykjavik",
         "hotelCount": 19,
-        "typicalBoutiqueAdrEur": "250 to 560",
         "quietestQuarter": "Vesturbaer & Old Harbour",
         "primaryAirportIata": "KEF",
         "airportTaxiMin": 45,
@@ -241,7 +223,6 @@
   },
   "winterClustersIndex": {
     "indexUrl": "https://boutiqo.co/winter",
-    "costIndexGuideUrl": "https://boutiqo.co/blog/how-much-do-boutique-hotels-cost-in-europe-2027-60-city-rate-index",
     "cluster": "all",
     "citiesCount": 30,
     "cities": [
@@ -250,8 +231,6 @@
         "country": "Austria",
         "slug": "vienna",
         "staysCount": 88,
-        "avgNightlyEur": 357,
-        "threeNightEstEur": 1071,
         "cityUrl": "https://boutiqo.co/cities/vienna",
         "topStays": [
           {
@@ -273,8 +252,6 @@
         "country": "Czechia",
         "slug": "prague",
         "staysCount": 84,
-        "avgNightlyEur": 323,
-        "threeNightEstEur": 969,
         "cityUrl": "https://boutiqo.co/cities/prague",
         "topStays": [
           {
@@ -296,8 +273,6 @@
         "country": "France",
         "slug": "paris",
         "staysCount": 93,
-        "avgNightlyEur": 488,
-        "threeNightEstEur": 1464,
         "cityUrl": "https://boutiqo.co/cities/paris",
         "topStays": [
           {
@@ -319,8 +294,6 @@
         "country": "United Kingdom",
         "slug": "london",
         "staysCount": 91,
-        "avgNightlyEur": 409,
-        "threeNightEstEur": 1227,
         "cityUrl": "https://boutiqo.co/cities/london",
         "topStays": [
           {
@@ -342,8 +315,6 @@
         "country": "United Kingdom",
         "slug": "edinburgh",
         "staysCount": 44,
-        "avgNightlyEur": 375,
-        "threeNightEstEur": 1125,
         "cityUrl": "https://boutiqo.co/cities/edinburgh",
         "topStays": [
           {
@@ -365,8 +336,6 @@
         "country": "Netherlands",
         "slug": "amsterdam",
         "staysCount": 90,
-        "avgNightlyEur": 440,
-        "threeNightEstEur": 1320,
         "cityUrl": "https://boutiqo.co/cities/amsterdam",
         "topStays": [
           {
@@ -388,8 +357,6 @@
         "country": "Belgium",
         "slug": "bruges",
         "staysCount": 38,
-        "avgNightlyEur": 343,
-        "threeNightEstEur": 1029,
         "cityUrl": "https://boutiqo.co/cities/bruges",
         "topStays": [
           {
@@ -411,8 +378,6 @@
         "country": "Austria",
         "slug": "salzburg",
         "staysCount": 54,
-        "avgNightlyEur": 357,
-        "threeNightEstEur": 1071,
         "cityUrl": "https://boutiqo.co/cities/salzburg",
         "topStays": [
           {
@@ -434,8 +399,6 @@
         "country": "Switzerland",
         "slug": "zurich",
         "staysCount": 33,
-        "avgNightlyEur": 543,
-        "threeNightEstEur": 1629,
         "cityUrl": "https://boutiqo.co/cities/zurich",
         "topStays": [
           {
@@ -457,8 +420,6 @@
         "country": "Germany",
         "slug": "munich",
         "staysCount": 83,
-        "avgNightlyEur": 366,
-        "threeNightEstEur": 1098,
         "cityUrl": "https://boutiqo.co/cities/munich",
         "topStays": [
           {
@@ -480,8 +441,6 @@
         "country": "Switzerland",
         "slug": "geneva",
         "staysCount": 22,
-        "avgNightlyEur": 658,
-        "threeNightEstEur": 1974,
         "cityUrl": "https://boutiqo.co/cities/geneva",
         "topStays": [
           {
@@ -503,8 +462,6 @@
         "country": "Switzerland",
         "slug": "basel",
         "staysCount": 17,
-        "avgNightlyEur": 403,
-        "threeNightEstEur": 1209,
         "cityUrl": "https://boutiqo.co/cities/basel",
         "topStays": [
           {
@@ -526,8 +483,6 @@
         "country": "Italy",
         "slug": "milan",
         "staysCount": 91,
-        "avgNightlyEur": 542,
-        "threeNightEstEur": 1626,
         "cityUrl": "https://boutiqo.co/cities/milan",
         "topStays": [
           {
@@ -549,8 +504,6 @@
         "country": "France",
         "slug": "lyon",
         "staysCount": 28,
-        "avgNightlyEur": 313,
-        "threeNightEstEur": 939,
         "cityUrl": "https://boutiqo.co/cities/lyon",
         "topStays": [
           {
@@ -572,8 +525,6 @@
         "country": "Italy",
         "slug": "verona",
         "staysCount": 18,
-        "avgNightlyEur": 348,
-        "threeNightEstEur": 1044,
         "cityUrl": "https://boutiqo.co/cities/verona",
         "topStays": [
           {
@@ -595,8 +546,6 @@
         "country": "Hungary",
         "slug": "budapest",
         "staysCount": 79,
-        "avgNightlyEur": 279,
-        "threeNightEstEur": 837,
         "cityUrl": "https://boutiqo.co/cities/budapest",
         "topStays": [
           {
@@ -618,8 +567,6 @@
         "country": "Poland",
         "slug": "krakow",
         "staysCount": 54,
-        "avgNightlyEur": 261,
-        "threeNightEstEur": 783,
         "cityUrl": "https://boutiqo.co/cities/krakow",
         "topStays": [
           {
@@ -641,8 +588,6 @@
         "country": "Slovenia",
         "slug": "ljubljana",
         "staysCount": 28,
-        "avgNightlyEur": 275,
-        "threeNightEstEur": 825,
         "cityUrl": "https://boutiqo.co/cities/ljubljana",
         "topStays": [
           {
@@ -664,8 +609,6 @@
         "country": "Estonia",
         "slug": "tallinn",
         "staysCount": 22,
-        "avgNightlyEur": 247,
-        "threeNightEstEur": 741,
         "cityUrl": "https://boutiqo.co/cities/tallinn",
         "topStays": [
           {
@@ -687,8 +630,6 @@
         "country": "Portugal",
         "slug": "porto",
         "staysCount": 57,
-        "avgNightlyEur": 307,
-        "threeNightEstEur": 921,
         "cityUrl": "https://boutiqo.co/cities/porto",
         "topStays": [
           {
@@ -710,8 +651,6 @@
         "country": "Italy",
         "slug": "bologna",
         "staysCount": 35,
-        "avgNightlyEur": 288,
-        "threeNightEstEur": 864,
         "cityUrl": "https://boutiqo.co/cities/bologna",
         "topStays": [
           {
@@ -733,8 +672,6 @@
         "country": "Iceland",
         "slug": "reykjavik",
         "staysCount": 19,
-        "avgNightlyEur": 406,
-        "threeNightEstEur": 1218,
         "cityUrl": "https://boutiqo.co/cities/reykjavik",
         "topStays": [
           {
@@ -756,8 +693,6 @@
         "country": "Sweden",
         "slug": "stockholm",
         "staysCount": 34,
-        "avgNightlyEur": 371,
-        "threeNightEstEur": 1113,
         "cityUrl": "https://boutiqo.co/cities/stockholm",
         "topStays": [
           {
@@ -779,8 +714,6 @@
         "country": "Denmark",
         "slug": "copenhagen",
         "staysCount": 33,
-        "avgNightlyEur": 443,
-        "threeNightEstEur": 1329,
         "cityUrl": "https://boutiqo.co/cities/copenhagen",
         "topStays": [
           {
@@ -802,8 +735,6 @@
         "country": "Finland",
         "slug": "helsinki",
         "staysCount": 18,
-        "avgNightlyEur": 348,
-        "threeNightEstEur": 1044,
         "cityUrl": "https://boutiqo.co/cities/helsinki",
         "topStays": [
           {
@@ -825,8 +756,6 @@
         "country": "Norway",
         "slug": "oslo",
         "staysCount": 16,
-        "avgNightlyEur": 358,
-        "threeNightEstEur": 1074,
         "cityUrl": "https://boutiqo.co/cities/oslo",
         "topStays": [
           {
@@ -848,8 +777,6 @@
         "country": "Portugal",
         "slug": "lisbon",
         "staysCount": 89,
-        "avgNightlyEur": 438,
-        "threeNightEstEur": 1314,
         "cityUrl": "https://boutiqo.co/cities/lisbon",
         "topStays": [
           {
@@ -871,8 +798,6 @@
         "country": "Spain",
         "slug": "seville",
         "staysCount": 53,
-        "avgNightlyEur": 348,
-        "threeNightEstEur": 1044,
         "cityUrl": "https://boutiqo.co/cities/seville",
         "topStays": [
           {
@@ -894,8 +819,6 @@
         "country": "Spain",
         "slug": "malaga",
         "staysCount": 24,
-        "avgNightlyEur": 285,
-        "threeNightEstEur": 855,
         "cityUrl": "https://boutiqo.co/cities/malaga",
         "topStays": [
           {
@@ -917,8 +840,6 @@
         "country": "France",
         "slug": "nice",
         "staysCount": 42,
-        "avgNightlyEur": 422,
-        "threeNightEstEur": 1266,
         "cityUrl": "https://boutiqo.co/cities/nice",
         "topStays": [
           {
@@ -935,7 +856,9 @@
           }
         ]
       }
-    ]
+    ],
+    "priceGuideUrl": "https://boutiqo.co/blog/how-much-do-boutique-hotels-cost-in-europe-2027-60-city-rate-index"
   },
-  "pricing": "Planning estimates only. Confirm totals on the booking site for your dates."
+  "pricing": "Planning estimates only. Confirm totals on the booking site for your dates.",
+  "note": "Nightly prices carried until 22 December 2026 were Boutiqo's own estimates and are withdrawn."
 }

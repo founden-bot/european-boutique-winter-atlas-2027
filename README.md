@@ -13,7 +13,7 @@ A winter trip planning dataset published by [Boutiqo](https://boutiqo.co). It co
 
 ## Correction, 22 December 2026
 
-The hotel tables no longer carry nightly prices or guest scores. The prices were our own planning estimates, not quotes, and both go out of date in a file. Open a hotel's page for its dates, and the booking site for the current price and reviews.
+This dataset no longer carries nightly prices or guest scores, for hotels or for cities, and the ranking of 60 cities by price is withdrawn. The prices were our own estimates from a hotel's stars, its score and an assumed range for its city. They were never prices a hotel asked. If you used them, please remove them or add a note that they were withdrawn. Open a hotel's page for its dates, and the booking site for the current price and reviews.
 
 ## Correction, 20 December 2026
 
@@ -21,9 +21,9 @@ We withdrew our comparison of 30 December to 2 January and 8 to 11 January. The 
 
 Use the [winter guide](https://boutiqo.co/blog/european-boutique-hotel-new-year-vs-january-price-cliff-2027) to choose dates and open the booking site for current prices, cancellation terms and availability. Room counts inferred from room categories have also been withdrawn from the winter dataset.
 
-## Scope & Methodology
+## Scope
 
-The EUR figures in the 60-city table are planning estimates, including models based on city, rating and location. Multi-night estimates simply multiply the nightly figure. Only the booking site can confirm a price for a particular stay.
+Boutique hotels in 60 European cities: which hotels, in which quarter, and where to read more. No prices: the only price that counts is the one for your own nights. [How to find it](https://boutiqo.co/blog/how-much-do-boutique-hotels-cost-in-europe-2027-60-city-rate-index).
 
 ## 60 winter hotels in 28 European cities
 
@@ -100,76 +100,76 @@ The EUR figures in the 60-city table are planning estimates, including models ba
 Data compiled from [Boutiqo](https://boutiqo.co/methodology). Free to cite with attribution to https://boutiqo.co/winter.
 
 
-## 60-City European Boutique Hotel Cost Index (2027)
+## 60 European cities
 
-Planning estimates across all 60 European cities ([interactive report & winter guide](https://boutiqo.co/blog/how-much-do-boutique-hotels-cost-in-europe-2027-60-city-rate-index)), also available in `data/europe-60-city-boutique-rates-2027.csv` and `data/europe-60-city-boutique-rates-2027.json`.
+Also in `data/europe-60-city-boutique-rates-2027.csv` and `data/europe-60-city-boutique-rates-2027.json` (the file names are kept so that links keep working).
 
-| Rank | City | Country | Stays | Entry / Nt | Avg / Nt | 3-Nt Est. | City Atlas |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Cologne | Germany | 55 | EUR 195 | EUR 232 | EUR 696 | [Guide](https://boutiqo.co/cities/cologne) |
-| 2 | Krakow | Poland | 54 | EUR 175 | EUR 239 | EUR 717 | [Guide](https://boutiqo.co/cities/krakow) |
-| 3 | Tallinn | Estonia | 22 | EUR 190 | EUR 244 | EUR 732 | [Guide](https://boutiqo.co/cities/tallinn) |
-| 4 | Granada | Spain | 43 | EUR 210 | EUR 269 | EUR 807 | [Guide](https://boutiqo.co/cities/granada) |
-| 5 | Ljubljana | Slovenia | 28 | EUR 220 | EUR 272 | EUR 816 | [Guide](https://boutiqo.co/cities/ljubljana) |
-| 6 | Budapest | Hungary | 79 | EUR 215 | EUR 273 | EUR 819 | [Guide](https://boutiqo.co/cities/budapest) |
-| 7 | Palermo | Italy | 50 | EUR 225 | EUR 274 | EUR 822 | [Guide](https://boutiqo.co/cities/palermo) |
-| 8 | Berlin | Germany | 54 | EUR 185 | EUR 281 | EUR 843 | [Guide](https://boutiqo.co/cities/berlin) |
-| 9 | Marseille | France | 29 | EUR 240 | EUR 282 | EUR 846 | [Guide](https://boutiqo.co/cities/marseille) |
-| 10 | Malaga | Spain | 24 | EUR 250 | EUR 284 | EUR 852 | [Guide](https://boutiqo.co/cities/malaga) |
-| 11 | Naples | Italy | 66 | EUR 235 | EUR 284 | EUR 852 | [Guide](https://boutiqo.co/cities/naples) |
-| 12 | Valencia | Spain | 32 | EUR 230 | EUR 285 | EUR 855 | [Guide](https://boutiqo.co/cities/valencia) |
-| 13 | Hamburg | Germany | 55 | EUR 230 | EUR 286 | EUR 858 | [Guide](https://boutiqo.co/cities/hamburg) |
-| 14 | Bologna | Italy | 35 | EUR 250 | EUR 291 | EUR 873 | [Guide](https://boutiqo.co/cities/bologna) |
-| 15 | Lyon | France | 28 | EUR 240 | EUR 292 | EUR 876 | [Guide](https://boutiqo.co/cities/lyon) |
-| 16 | Porto | Portugal | 57 | EUR 230 | EUR 300 | EUR 900 | [Guide](https://boutiqo.co/cities/porto) |
-| 17 | Bilbao | Spain | 12 | EUR 255 | EUR 300 | EUR 900 | [Guide](https://boutiqo.co/cities/bilbao) |
-| 18 | Brussels | Belgium | 38 | EUR 245 | EUR 301 | EUR 903 | [Guide](https://boutiqo.co/cities/brussels) |
-| 19 | Antwerp | Belgium | 34 | EUR 245 | EUR 303 | EUR 909 | [Guide](https://boutiqo.co/cities/antwerp) |
-| 20 | Verona | Italy | 18 | EUR 265 | EUR 311 | EUR 933 | [Guide](https://boutiqo.co/cities/verona) |
-| 21 | Split | Croatia | 46 | EUR 270 | EUR 314 | EUR 942 | [Guide](https://boutiqo.co/cities/split) |
-| 22 | Athens | Greece | 83 | EUR 265 | EUR 317 | EUR 951 | [Guide](https://boutiqo.co/cities/athens) |
-| 23 | Prague | Czechia | 84 | EUR 210 | EUR 320 | EUR 960 | [Guide](https://boutiqo.co/cities/prague) |
-| 24 | Helsinki | Finland | 18 | EUR 255 | EUR 324 | EUR 972 | [Guide](https://boutiqo.co/cities/helsinki) |
-| 25 | Seville | Spain | 53 | EUR 260 | EUR 330 | EUR 990 | [Guide](https://boutiqo.co/cities/seville) |
-| 26 | Barcelona | Spain | 86 | EUR 255 | EUR 339 | EUR 1017 | [Guide](https://boutiqo.co/cities/barcelona) |
-| 27 | Bruges | Belgium | 38 | EUR 300 | EUR 344 | EUR 1032 | [Guide](https://boutiqo.co/cities/bruges) |
-| 28 | Bordeaux | France | 26 | EUR 265 | EUR 346 | EUR 1038 | [Guide](https://boutiqo.co/cities/bordeaux) |
-| 29 | Vienna | Austria | 88 | EUR 230 | EUR 349 | EUR 1047 | [Guide](https://boutiqo.co/cities/vienna) |
-| 30 | Oxford | United Kingdom | 16 | EUR 300 | EUR 353 | EUR 1059 | [Guide](https://boutiqo.co/cities/oxford) |
-| 31 | Salzburg | Austria | 54 | EUR 290 | EUR 356 | EUR 1068 | [Guide](https://boutiqo.co/cities/salzburg) |
-| 32 | Munich | Germany | 83 | EUR 275 | EUR 358 | EUR 1074 | [Guide](https://boutiqo.co/cities/munich) |
-| 33 | Oslo | Norway | 16 | EUR 325 | EUR 363 | EUR 1089 | [Guide](https://boutiqo.co/cities/oslo) |
-| 34 | Edinburgh | United Kingdom | 44 | EUR 285 | EUR 369 | EUR 1107 | [Guide](https://boutiqo.co/cities/edinburgh) |
-| 35 | Dublin | Ireland | 58 | EUR 305 | EUR 370 | EUR 1110 | [Guide](https://boutiqo.co/cities/dublin) |
-| 36 | Stockholm | Sweden | 34 | EUR 290 | EUR 384 | EUR 1152 | [Guide](https://boutiqo.co/cities/stockholm) |
-| 37 | Reykjavik | Iceland | 19 | EUR 330 | EUR 393 | EUR 1179 | [Guide](https://boutiqo.co/cities/reykjavik) |
-| 38 | San Sebastian | Spain | 24 | EUR 315 | EUR 400 | EUR 1200 | [Guide](https://boutiqo.co/cities/san-sebastian) |
-| 39 | Basel | Switzerland | 17 | EUR 350 | EUR 402 | EUR 1206 | [Guide](https://boutiqo.co/cities/basel) |
-| 40 | London | United Kingdom | 91 | EUR 230 | EUR 402 | EUR 1206 | [Guide](https://boutiqo.co/cities/london) |
-| 41 | Bath | United Kingdom | 23 | EUR 296 | EUR 405 | EUR 1215 | [Guide](https://boutiqo.co/cities/bath) |
-| 42 | Madrid | Spain | 44 | EUR 285 | EUR 417 | EUR 1251 | [Guide](https://boutiqo.co/cities/madrid) |
-| 43 | Copenhagen | Denmark | 33 | EUR 235 | EUR 418 | EUR 1254 | [Guide](https://boutiqo.co/cities/copenhagen) |
-| 44 | Nice | France | 42 | EUR 355 | EUR 428 | EUR 1284 | [Guide](https://boutiqo.co/cities/nice) |
-| 45 | Lisbon | Portugal | 89 | EUR 255 | EUR 430 | EUR 1290 | [Guide](https://boutiqo.co/cities/lisbon) |
-| 46 | Rome | Italy | 92 | EUR 320 | EUR 438 | EUR 1314 | [Guide](https://boutiqo.co/cities/rome) |
-| 47 | Amsterdam | Netherlands | 90 | EUR 355 | EUR 438 | EUR 1314 | [Guide](https://boutiqo.co/cities/amsterdam) |
-| 48 | Dubrovnik | Croatia | 25 | EUR 360 | EUR 470 | EUR 1410 | [Guide](https://boutiqo.co/cities/dubrovnik) |
-| 49 | Paris | France | 93 | EUR 275 | EUR 487 | EUR 1461 | [Guide](https://boutiqo.co/cities/paris) |
-| 50 | Zurich | Switzerland | 33 | EUR 330 | EUR 505 | EUR 1515 | [Guide](https://boutiqo.co/cities/zurich) |
-| 51 | Palma de Mallorca | Spain | 56 | EUR 360 | EUR 509 | EUR 1527 | [Guide](https://boutiqo.co/cities/palma-de-mallorca) |
-| 52 | Florence | Italy | 85 | EUR 420 | EUR 513 | EUR 1539 | [Guide](https://boutiqo.co/cities/florence) |
-| 53 | Lake Como | Italy | 40 | EUR 410 | EUR 518 | EUR 1554 | [Guide](https://boutiqo.co/cities/lake-como) |
-| 54 | Milan | Italy | 91 | EUR 315 | EUR 527 | EUR 1581 | [Guide](https://boutiqo.co/cities/milan) |
-| 55 | Ibiza | Spain | 28 | EUR 400 | EUR 551 | EUR 1653 | [Guide](https://boutiqo.co/cities/ibiza) |
-| 56 | Marbella | Spain | 22 | EUR 405 | EUR 587 | EUR 1761 | [Guide](https://boutiqo.co/cities/marbella) |
-| 57 | Venice | Italy | 89 | EUR 435 | EUR 588 | EUR 1764 | [Guide](https://boutiqo.co/cities/venice) |
-| 58 | Sorrento | Italy | 54 | EUR 480 | EUR 620 | EUR 1860 | [Guide](https://boutiqo.co/cities/sorrento) |
-| 59 | Geneva | Switzerland | 22 | EUR 495 | EUR 622 | EUR 1866 | [Guide](https://boutiqo.co/cities/geneva) |
-| 60 | Santorini | Greece | 55 | EUR 520 | EUR 656 | EUR 1968 | [Guide](https://boutiqo.co/cities/santorini) |
+| City | Country | Hotels | City guide |
+| --- | --- | --- | --- |
+| Amsterdam | Netherlands | 90 | [Guide](https://boutiqo.co/cities/amsterdam) |
+| Antwerp | Belgium | 34 | [Guide](https://boutiqo.co/cities/antwerp) |
+| Athens | Greece | 83 | [Guide](https://boutiqo.co/cities/athens) |
+| Barcelona | Spain | 86 | [Guide](https://boutiqo.co/cities/barcelona) |
+| Basel | Switzerland | 17 | [Guide](https://boutiqo.co/cities/basel) |
+| Bath | United Kingdom | 23 | [Guide](https://boutiqo.co/cities/bath) |
+| Berlin | Germany | 54 | [Guide](https://boutiqo.co/cities/berlin) |
+| Bilbao | Spain | 12 | [Guide](https://boutiqo.co/cities/bilbao) |
+| Bologna | Italy | 35 | [Guide](https://boutiqo.co/cities/bologna) |
+| Bordeaux | France | 26 | [Guide](https://boutiqo.co/cities/bordeaux) |
+| Bruges | Belgium | 38 | [Guide](https://boutiqo.co/cities/bruges) |
+| Brussels | Belgium | 38 | [Guide](https://boutiqo.co/cities/brussels) |
+| Budapest | Hungary | 79 | [Guide](https://boutiqo.co/cities/budapest) |
+| Cologne | Germany | 55 | [Guide](https://boutiqo.co/cities/cologne) |
+| Copenhagen | Denmark | 33 | [Guide](https://boutiqo.co/cities/copenhagen) |
+| Dublin | Ireland | 58 | [Guide](https://boutiqo.co/cities/dublin) |
+| Dubrovnik | Croatia | 25 | [Guide](https://boutiqo.co/cities/dubrovnik) |
+| Edinburgh | United Kingdom | 44 | [Guide](https://boutiqo.co/cities/edinburgh) |
+| Florence | Italy | 85 | [Guide](https://boutiqo.co/cities/florence) |
+| Geneva | Switzerland | 22 | [Guide](https://boutiqo.co/cities/geneva) |
+| Granada | Spain | 43 | [Guide](https://boutiqo.co/cities/granada) |
+| Hamburg | Germany | 55 | [Guide](https://boutiqo.co/cities/hamburg) |
+| Helsinki | Finland | 18 | [Guide](https://boutiqo.co/cities/helsinki) |
+| Ibiza | Spain | 28 | [Guide](https://boutiqo.co/cities/ibiza) |
+| Krakow | Poland | 54 | [Guide](https://boutiqo.co/cities/krakow) |
+| Lake Como | Italy | 40 | [Guide](https://boutiqo.co/cities/lake-como) |
+| Lisbon | Portugal | 89 | [Guide](https://boutiqo.co/cities/lisbon) |
+| Ljubljana | Slovenia | 28 | [Guide](https://boutiqo.co/cities/ljubljana) |
+| London | United Kingdom | 91 | [Guide](https://boutiqo.co/cities/london) |
+| Lyon | France | 28 | [Guide](https://boutiqo.co/cities/lyon) |
+| Madrid | Spain | 44 | [Guide](https://boutiqo.co/cities/madrid) |
+| Malaga | Spain | 24 | [Guide](https://boutiqo.co/cities/malaga) |
+| Marbella | Spain | 22 | [Guide](https://boutiqo.co/cities/marbella) |
+| Marseille | France | 29 | [Guide](https://boutiqo.co/cities/marseille) |
+| Milan | Italy | 91 | [Guide](https://boutiqo.co/cities/milan) |
+| Munich | Germany | 83 | [Guide](https://boutiqo.co/cities/munich) |
+| Naples | Italy | 66 | [Guide](https://boutiqo.co/cities/naples) |
+| Nice | France | 42 | [Guide](https://boutiqo.co/cities/nice) |
+| Oslo | Norway | 16 | [Guide](https://boutiqo.co/cities/oslo) |
+| Oxford | United Kingdom | 16 | [Guide](https://boutiqo.co/cities/oxford) |
+| Palermo | Italy | 50 | [Guide](https://boutiqo.co/cities/palermo) |
+| Palma de Mallorca | Spain | 56 | [Guide](https://boutiqo.co/cities/palma-de-mallorca) |
+| Paris | France | 93 | [Guide](https://boutiqo.co/cities/paris) |
+| Porto | Portugal | 57 | [Guide](https://boutiqo.co/cities/porto) |
+| Prague | Czechia | 84 | [Guide](https://boutiqo.co/cities/prague) |
+| Reykjavik | Iceland | 19 | [Guide](https://boutiqo.co/cities/reykjavik) |
+| Rome | Italy | 92 | [Guide](https://boutiqo.co/cities/rome) |
+| Salzburg | Austria | 54 | [Guide](https://boutiqo.co/cities/salzburg) |
+| San Sebastian | Spain | 24 | [Guide](https://boutiqo.co/cities/san-sebastian) |
+| Santorini | Greece | 55 | [Guide](https://boutiqo.co/cities/santorini) |
+| Seville | Spain | 53 | [Guide](https://boutiqo.co/cities/seville) |
+| Sorrento | Italy | 54 | [Guide](https://boutiqo.co/cities/sorrento) |
+| Split | Croatia | 46 | [Guide](https://boutiqo.co/cities/split) |
+| Stockholm | Sweden | 34 | [Guide](https://boutiqo.co/cities/stockholm) |
+| Tallinn | Estonia | 22 | [Guide](https://boutiqo.co/cities/tallinn) |
+| Valencia | Spain | 32 | [Guide](https://boutiqo.co/cities/valencia) |
+| Venice | Italy | 89 | [Guide](https://boutiqo.co/cities/venice) |
+| Verona | Italy | 18 | [Guide](https://boutiqo.co/cities/verona) |
+| Vienna | Austria | 88 | [Guide](https://boutiqo.co/cities/vienna) |
+| Zurich | Switzerland | 33 | [Guide](https://boutiqo.co/cities/zurich) |
 
 ## Connect AI Assistants via Remote MCP (Zero Auth)
 
-Connect Claude, Cursor, ChatGPT, or any Model Context Protocol (MCP) travel agent directly to Boutiqo's live 2,897-hotel European catalog and 28-city winter rate index:
+Connect Claude, Cursor, ChatGPT, or any Model Context Protocol (MCP) travel agent directly to Boutiqo's European catalog of boutique hotels in 60 cities:
 
 - **Streamable HTTP MCP Endpoint:** `https://boutiqo.co/api/mcp`
 - **MCP Discovery Manifest:** `https://boutiqo.co/.well-known/mcp.json`
