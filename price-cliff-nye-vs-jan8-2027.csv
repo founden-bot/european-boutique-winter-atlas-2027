@@ -1,8 +1,8 @@
-city,country,hotel_name,neighborhood,guest_rating,nye_dec30_nightly_eur,jan8_nightly_eur,jan8_3night_total_eur,drop_percent,booking_dossier_url,status
-Krakow,Poland,Hotel Krupnicza 30,Stare Miasto (Old Town),9.8,,,,,https://boutiqo.co/stays/hotel-krupnicza-30-krakow,withdrawn_test_data
-Salzburg,Austria,Das Edlinger,Mulln & Monchsberg,10.0,,,,,https://boutiqo.co/stays/das-edlinger-salzburg,withdrawn_test_data
-Budapest,Hungary,Hotel Collect - Adults Only,Belvaros & Lipotvaros (District V),9.8,,,,,https://boutiqo.co/stays/hotel-collect-adults-only-budapest,withdrawn_test_data
-Florence,Italy,Ponte Vecchio Suites & Spa,Oltrarno & Santo Spirito,10.0,,,,,https://boutiqo.co/stays/ponte-vecchio-suites-spa-florence,withdrawn_test_data
-Amsterdam,Netherlands,Chasse Residency Hotel,De Pijp,9.8,,,,,https://boutiqo.co/stays/chasse-residency-hotel-amsterdam,withdrawn_test_data
-Lisbon,Portugal,Hotel Principe Avila,Avenida da Liberdade & Torel,10.0,,,,,https://boutiqo.co/stays/hotel-principe-avila-lisbon,withdrawn_test_data
-Paris,France,Hotel Square Louvois,2nd Arrondissement (Bourse),9.7,,,,,https://boutiqo.co/stays/hotel-square-louvois-paris,withdrawn_test_data
+city,country,hotel_name,neighborhood,nye_dec30_nightly_eur,jan8_nightly_eur,jan8_3night_total_eur,drop_percent,booking_dossier_url,status
+Krakow,Poland,Hotel Krupnicza 30,Stare Miasto (Old Town),,,,,https://boutiqo.co/stays/hotel-krupnicza-30-krakow,withdrawn_test_data
+Salzburg,Austria,Das Edlinger,Mulln & Monchsberg,,,,,https://boutiqo.co/stays/das-edlinger-salzburg,withdrawn_test_data
+Budapest,Hungary,Hotel Collect - Adults Only,Belvaros & Lipotvaros (District V),,,,,https://boutiqo.co/stays/hotel-collect-adults-only-budapest,withdrawn_test_data
+Florence,Italy,Ponte Vecchio Suites & Spa,Oltrarno & Santo Spirito,,,,,https://boutiqo.co/stays/ponte-vecchio-suites-spa-florence,withdrawn_test_data
+Amsterdam,Netherlands,Chasse Residency Hotel,De Pijp,,,,,https://boutiqo.co/stays/chasse-residency-hotel-amsterdam,withdrawn_test_data
+Lisbon,Portugal,Hotel Principe Avila,Avenida da Liberdade & Torel,,,,,https://boutiqo.co/stays/hotel-principe-avila-lisbon,withdrawn_test_data
+Paris,France,Hotel Square Louvois,2nd Arrondissement (Bourse),,,,,https://boutiqo.co/stays/hotel-square-louvois-paris,withdrawn_test_data

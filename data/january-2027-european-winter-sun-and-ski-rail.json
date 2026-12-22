@@ -6,7 +6,7 @@
   "mcpEndpoint": "https://boutiqo.co/api/mcp",
   "openApiSpec": "https://boutiqo.co/openapi.json",
   "scope": "Boutique hotels in Europe",
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-22",
   "januarySweetSpot": {
     "brand": "Boutiqo",
     "scope": "Boutique hotels in Europe",
@@ -258,16 +258,12 @@
             "name": "Hotel Sans Souci, Vienna",
             "slug": "hotel-sans-souci-vienna-vienna",
             "neighborhood": "Neubau (7th)",
-            "typicalNightlyEur": 460,
-            "guestRating": 9.8,
             "url": "https://boutiqo.co/stays/hotel-sans-souci-vienna-vienna"
           },
           {
             "name": "Hotel Kaiserhof Wien",
             "slug": "hotel-kaiserhof-wien-vienna",
             "neighborhood": "Wieden (4th)",
-            "typicalNightlyEur": 350,
-            "guestRating": 9.3,
             "url": "https://boutiqo.co/stays/hotel-kaiserhof-wien-vienna"
           }
         ]
@@ -285,16 +281,12 @@
             "name": "Unitas Hotel",
             "slug": "unitas-hotel-prague",
             "neighborhood": "Stare Mesto (Old Town)",
-            "typicalNightlyEur": 320,
-            "guestRating": 9.8,
             "url": "https://boutiqo.co/stays/unitas-hotel-prague"
           },
           {
             "name": "Hotel Golden Crown",
             "slug": "hotel-golden-crown-prague",
             "neighborhood": "Nove Mesto",
-            "typicalNightlyEur": 320,
-            "guestRating": 9.4,
             "url": "https://boutiqo.co/stays/hotel-golden-crown-prague"
           }
         ]
@@ -312,16 +304,12 @@
             "name": "Drawing Hôtel",
             "slug": "drawing-hotel-paris",
             "neighborhood": "Palais-Royal & Louvre",
-            "typicalNightlyEur": 510,
-            "guestRating": 9,
             "url": "https://boutiqo.co/stays/drawing-hotel-paris"
           },
           {
             "name": "Hôtel Napoleon Paris",
             "slug": "hotel-napoleon-paris-paris",
             "neighborhood": "South Pigalle (SoPi)",
-            "typicalNightlyEur": 525,
-            "guestRating": 8.7,
             "url": "https://boutiqo.co/stays/hotel-napoleon-paris-paris"
           }
         ]
@@ -339,16 +327,12 @@
             "name": "London Bridge Hotel",
             "slug": "london-bridge-hotel-london",
             "neighborhood": "Clerkenwell",
-            "typicalNightlyEur": 375,
-            "guestRating": 9,
             "url": "https://boutiqo.co/stays/london-bridge-hotel-london"
           },
           {
             "name": "Courthouse Hotel London",
             "slug": "courthouse-hotel-london-london",
             "neighborhood": "Soho & Covent Garden",
-            "typicalNightlyEur": 415,
-            "guestRating": 8,
             "url": "https://boutiqo.co/stays/courthouse-hotel-london-london"
           }
         ]
@@ -366,16 +350,12 @@
             "name": "The Pavilion at Lamb's House",
             "slug": "the-pavilion-at-lamb-s-house-edinburgh",
             "neighborhood": "Leith & The Shore",
-            "typicalNightlyEur": 330,
-            "guestRating": 9.2,
             "url": "https://boutiqo.co/stays/the-pavilion-at-lamb-s-house-edinburgh"
           },
           {
             "name": "Fingal - A Luxury Floating Hotel",
             "slug": "fingal-a-luxury-floating-hotel-edinburgh",
             "neighborhood": "Leith & The Shore",
-            "typicalNightlyEur": 435,
-            "guestRating": 9.8,
             "url": "https://boutiqo.co/stays/fingal-a-luxury-floating-hotel-edinburgh"
           }
         ]
@@ -393,16 +373,12 @@
             "name": "Munnik's Hof",
             "slug": "munnik-s-hof-amsterdam",
             "neighborhood": "Nine Streets & Centrum",
-            "typicalNightlyEur": 440,
-            "guestRating": 9.6,
             "url": "https://boutiqo.co/stays/munnik-s-hof-amsterdam"
           },
           {
             "name": "The New Lake Boathouse",
             "slug": "the-new-lake-boathouse-amsterdam",
             "neighborhood": "Oud-Zuid & Museum Quarter",
-            "typicalNightlyEur": 440,
-            "guestRating": 9.6,
             "url": "https://boutiqo.co/stays/the-new-lake-boathouse-amsterdam"
           }
         ]
@@ -420,16 +396,12 @@
             "name": "Dukes' Academie Brugge - by Dukes' Hotel Collection",
             "slug": "dukes-academie-brugge-by-dukes-hotel-collection-bruges",
             "neighborhood": "Minnewater & Begijnhof",
-            "typicalNightlyEur": 360,
-            "guestRating": 8.9,
             "url": "https://boutiqo.co/stays/dukes-academie-brugge-by-dukes-hotel-collection-bruges"
           },
           {
             "name": "Hotel Van Cleef",
             "slug": "hotel-van-cleef-bruges",
             "neighborhood": "Sint-Anna Quarter",
-            "typicalNightlyEur": 365,
-            "guestRating": 9.8,
             "url": "https://boutiqo.co/stays/hotel-van-cleef-bruges"
           }
         ]
@@ -447,16 +419,12 @@
             "name": "Garten - Hotel Sallerhof",
             "slug": "garten-hotel-sallerhof-salzburg",
             "neighborhood": "Nonntal",
-            "typicalNightlyEur": 330,
-            "guestRating": 9.2,
             "url": "https://boutiqo.co/stays/garten-hotel-sallerhof-salzburg"
           },
           {
             "name": "Hotel Villa Carlton - Adults Only",
             "slug": "hotel-villa-carlton-adults-only-salzburg",
             "neighborhood": "Neustadt & Mirabell (Right Bank)",
-            "typicalNightlyEur": 350,
-            "guestRating": 8.7,
             "url": "https://boutiqo.co/stays/hotel-villa-carlton-adults-only-salzburg"
           }
         ]
@@ -474,16 +442,12 @@
             "name": "Boutique Hotel Helmhaus Zürich",
             "slug": "boutique-hotel-helmhaus-zurich-zurich",
             "neighborhood": "Altstadt (Kreis 1)",
-            "typicalNightlyEur": 565,
-            "guestRating": 9.2,
             "url": "https://boutiqo.co/stays/boutique-hotel-helmhaus-zurich-zurich"
           },
           {
             "name": "La Réserve Eden au Lac Zurich",
             "slug": "la-reserve-eden-au-lac-zurich-zurich",
             "neighborhood": "Seefeld",
-            "typicalNightlyEur": 630,
-            "guestRating": 9.1,
             "url": "https://boutiqo.co/stays/la-reserve-eden-au-lac-zurich-zurich"
           }
         ]
@@ -501,16 +465,12 @@
             "name": "Eden Hotel Wolff",
             "slug": "eden-hotel-wolff-munich",
             "neighborhood": "Maxvorstadt",
-            "typicalNightlyEur": 360,
-            "guestRating": 8.5,
             "url": "https://boutiqo.co/stays/eden-hotel-wolff-munich"
           },
           {
             "name": "Cocoon München Sendlinger Tor",
             "slug": "cocoon-munchen-sendlinger-tor-munich",
             "neighborhood": "Glockenbachviertel",
-            "typicalNightlyEur": 325,
-            "guestRating": 8.5,
             "url": "https://boutiqo.co/stays/cocoon-munchen-sendlinger-tor-munich"
           }
         ]
@@ -528,16 +488,12 @@
             "name": "Hotel Montbrillant",
             "slug": "hotel-montbrillant-geneva",
             "neighborhood": "Vieille Ville (Old Town)",
-            "typicalNightlyEur": 635,
-            "guestRating": 10,
             "url": "https://boutiqo.co/stays/hotel-montbrillant-geneva"
           },
           {
             "name": "Hôtel Les Armures",
             "slug": "hotel-les-armures-geneva",
             "neighborhood": "Vieille Ville (Old Town)",
-            "typicalNightlyEur": 745,
-            "guestRating": 9.4,
             "url": "https://boutiqo.co/stays/hotel-les-armures-geneva"
           }
         ]
@@ -555,16 +511,12 @@
             "name": "Hotel D - Basel - Boutique Hotel",
             "slug": "hotel-d-basel-boutique-hotel-basel",
             "neighborhood": "Altstadt Grossbasel",
-            "typicalNightlyEur": 420,
-            "guestRating": 8.5,
             "url": "https://boutiqo.co/stays/hotel-d-basel-boutique-hotel-basel"
           },
           {
             "name": "Hotel Victoria",
             "slug": "hotel-victoria-basel",
             "neighborhood": "St. Alban",
-            "typicalNightlyEur": 385,
-            "guestRating": 8.8,
             "url": "https://boutiqo.co/stays/hotel-victoria-basel"
           }
         ]
@@ -582,16 +534,12 @@
             "name": "Hotel Berna",
             "slug": "hotel-berna-milan",
             "neighborhood": "Porta Venezia",
-            "typicalNightlyEur": 520,
-            "guestRating": 9.2,
             "url": "https://boutiqo.co/stays/hotel-berna-milan"
           },
           {
             "name": "Art Hotel Navigli",
             "slug": "art-hotel-navigli-milan",
             "neighborhood": "Navigli & Tortona",
-            "typicalNightlyEur": 455,
-            "guestRating": 8.6,
             "url": "https://boutiqo.co/stays/art-hotel-navigli-milan"
           }
         ]
@@ -609,16 +557,12 @@
             "name": "Hôtel Alexandra",
             "slug": "hotel-alexandra-lyon",
             "neighborhood": "Presqu'ile",
-            "typicalNightlyEur": 285,
-            "guestRating": 8.5,
             "url": "https://boutiqo.co/stays/hotel-alexandra-lyon"
           },
           {
             "name": "Villa Florentine, A Beauvallon Hotel & Spa",
             "slug": "villa-florentine-a-beauvallon-hotel-spa-lyon",
             "neighborhood": "Vieux Lyon",
-            "typicalNightlyEur": 370,
-            "guestRating": 9.4,
             "url": "https://boutiqo.co/stays/villa-florentine-a-beauvallon-hotel-spa-lyon"
           }
         ]
@@ -636,16 +580,12 @@
             "name": "Hotel San Marco Fitness Pool & Spa",
             "slug": "hotel-san-marco-fitness-pool-spa-verona",
             "neighborhood": "San Zeno",
-            "typicalNightlyEur": 265,
-            "guestRating": 8.1,
             "url": "https://boutiqo.co/stays/hotel-san-marco-fitness-pool-spa-verona"
           },
           {
             "name": "VISTA Verona",
             "slug": "vista-verona-verona",
             "neighborhood": "Citta Antica",
-            "typicalNightlyEur": 435,
-            "guestRating": 9.6,
             "url": "https://boutiqo.co/stays/vista-verona-verona"
           }
         ]
@@ -663,16 +603,12 @@
             "name": "Mera Hotel",
             "slug": "mera-hotel-budapest",
             "neighborhood": "Terezvaros & Andrassy (District VI)",
-            "typicalNightlyEur": 290,
-            "guestRating": 9.4,
             "url": "https://boutiqo.co/stays/mera-hotel-budapest"
           },
           {
             "name": "Rumor Rooms",
             "slug": "rumor-rooms-budapest",
             "neighborhood": "Terezvaros & Andrassy (District VI)",
-            "typicalNightlyEur": 280,
-            "guestRating": 9.1,
             "url": "https://boutiqo.co/stays/rumor-rooms-budapest"
           }
         ]
@@ -690,16 +626,12 @@
             "name": "1891 Garni Hotel",
             "slug": "1891-garni-hotel-krakow",
             "neighborhood": "Kazimierz",
-            "typicalNightlyEur": 235,
-            "guestRating": 9.5,
             "url": "https://boutiqo.co/stays/1891-garni-hotel-krakow"
           },
           {
             "name": "Hotel Stary",
             "slug": "hotel-stary-krakow",
             "neighborhood": "Stare Miasto (Old Town)",
-            "typicalNightlyEur": 300,
-            "guestRating": 9.2,
             "url": "https://boutiqo.co/stays/hotel-stary-krakow"
           }
         ]
@@ -717,16 +649,12 @@
             "name": "Janez Rooms",
             "slug": "janez-rooms-ljubljana",
             "neighborhood": "Old Town & Center",
-            "typicalNightlyEur": 265,
-            "guestRating": 8.8,
             "url": "https://boutiqo.co/stays/janez-rooms-ljubljana"
           },
           {
             "name": "ATIK ROOMS",
             "slug": "atik-rooms-ljubljana",
             "neighborhood": "Old Town & Center",
-            "typicalNightlyEur": 260,
-            "guestRating": 8.5,
             "url": "https://boutiqo.co/stays/atik-rooms-ljubljana"
           }
         ]
@@ -744,16 +672,12 @@
             "name": "Vomikay Villa",
             "slug": "vomikay-villa-tallinn",
             "neighborhood": "Rotermann & Sudalinn",
-            "typicalNightlyEur": 245,
-            "guestRating": 9.8,
             "url": "https://boutiqo.co/stays/vomikay-villa-tallinn"
           },
           {
             "name": "My City Hotel",
             "slug": "my-city-hotel-tallinn",
             "neighborhood": "Vanalinn (Old Town)",
-            "typicalNightlyEur": 260,
-            "guestRating": 9,
             "url": "https://boutiqo.co/stays/my-city-hotel-tallinn"
           }
         ]
@@ -771,16 +695,12 @@
             "name": "Casa do Barqueiro - Porto",
             "slug": "casa-do-barqueiro-porto-porto",
             "neighborhood": "Cedofeita & Arts District",
-            "typicalNightlyEur": 290,
-            "guestRating": 9,
             "url": "https://boutiqo.co/stays/casa-do-barqueiro-porto-porto"
           },
           {
             "name": "Dorma Essenzia Porto",
             "slug": "dorma-essenzia-porto-porto",
             "neighborhood": "Cedofeita & Arts District",
-            "typicalNightlyEur": 290,
-            "guestRating": 8.9,
             "url": "https://boutiqo.co/stays/dorma-essenzia-porto-porto"
           }
         ]
@@ -798,16 +718,12 @@
             "name": "Royal Hotel Carlton",
             "slug": "royal-hotel-carlton-bologna",
             "neighborhood": "Via del Pratello & Porto",
-            "typicalNightlyEur": 280,
-            "guestRating": 8.8,
             "url": "https://boutiqo.co/stays/royal-hotel-carlton-bologna"
           },
           {
             "name": "The Sydney Hotel",
             "slug": "the-sydney-hotel-bologna",
             "neighborhood": "University Quarter & Irnerio",
-            "typicalNightlyEur": 275,
-            "guestRating": 8.5,
             "url": "https://boutiqo.co/stays/the-sydney-hotel-bologna"
           }
         ]
@@ -825,16 +741,12 @@
             "name": "Reykjavik Marina - Berjaya Iceland Hotels",
             "slug": "reykjavik-marina-berjaya-iceland-hotels-reykjavik",
             "neighborhood": "Vesturbaer & Old Harbour",
-            "typicalNightlyEur": 375,
-            "guestRating": 8.6,
             "url": "https://boutiqo.co/stays/reykjavik-marina-berjaya-iceland-hotels-reykjavik"
           },
           {
             "name": "Hotel Reykjavik Centrum",
             "slug": "hotel-reykjavik-centrum-reykjavik",
             "neighborhood": "Midborg (101 Old Centre)",
-            "typicalNightlyEur": 430,
-            "guestRating": 9.4,
             "url": "https://boutiqo.co/stays/hotel-reykjavik-centrum-reykjavik"
           }
         ]
@@ -852,16 +764,12 @@
             "name": "At Six",
             "slug": "at-six-stockholm",
             "neighborhood": "Norrmalm & Blasieholmen",
-            "typicalNightlyEur": 455,
-            "guestRating": 8.8,
             "url": "https://boutiqo.co/stays/at-six-stockholm"
           },
           {
             "name": "Blique by Nobis, Stockholm, a Member of Design Hotels",
             "slug": "blique-by-nobis-stockholm-a-member-of-design-hotels-stockholm",
             "neighborhood": "Vasastan",
-            "typicalNightlyEur": 330,
-            "guestRating": 8.7,
             "url": "https://boutiqo.co/stays/blique-by-nobis-stockholm-a-member-of-design-hotels-stockholm"
           }
         ]
@@ -879,16 +787,12 @@
             "name": "Hotel Kong Arthur",
             "slug": "hotel-kong-arthur-copenhagen",
             "neighborhood": "Indre By",
-            "typicalNightlyEur": 450,
-            "guestRating": 8.9,
             "url": "https://boutiqo.co/stays/hotel-kong-arthur-copenhagen"
           },
           {
             "name": "Hotel Bella Grande",
             "slug": "hotel-bella-grande-copenhagen",
             "neighborhood": "Indre By",
-            "typicalNightlyEur": 435,
-            "guestRating": 8.5,
             "url": "https://boutiqo.co/stays/hotel-bella-grande-copenhagen"
           }
         ]
@@ -906,16 +810,12 @@
             "name": "Hobo Helsinki",
             "slug": "hobo-helsinki-helsinki",
             "neighborhood": "Kruununhaka & Katajanokka",
-            "typicalNightlyEur": 340,
-            "guestRating": 9.1,
             "url": "https://boutiqo.co/stays/hobo-helsinki-helsinki"
           },
           {
             "name": "Hotel Kämp",
             "slug": "hotel-kamp-helsinki",
             "neighborhood": "Kruununhaka & Katajanokka",
-            "typicalNightlyEur": 410,
-            "guestRating": 9.1,
             "url": "https://boutiqo.co/stays/hotel-kamp-helsinki"
           }
         ]
@@ -933,16 +833,12 @@
             "name": "Frogner House - Bogstadveien",
             "slug": "frogner-house-bogstadveien-oslo",
             "neighborhood": "Frogner & Majorstuen",
-            "typicalNightlyEur": 345,
-            "guestRating": 8.5,
             "url": "https://boutiqo.co/stays/frogner-house-bogstadveien-oslo"
           },
           {
             "name": "Hotel Filip",
             "slug": "hotel-filip-oslo",
             "neighborhood": "Frogner & Majorstuen",
-            "typicalNightlyEur": 345,
-            "guestRating": 8.4,
             "url": "https://boutiqo.co/stays/hotel-filip-oslo"
           }
         ]
@@ -960,16 +856,12 @@
             "name": "Golden Lisbon Hotel",
             "slug": "golden-lisbon-hotel-lisbon",
             "neighborhood": "Chiado & Baixa",
-            "typicalNightlyEur": 370,
-            "guestRating": 8.4,
             "url": "https://boutiqo.co/stays/golden-lisbon-hotel-lisbon"
           },
           {
             "name": "MASA Hotel & Spa Campo Grande Collection",
             "slug": "masa-hotel-spa-campo-grande-collection-lisbon",
             "neighborhood": "Avenida da Liberdade & Torel",
-            "typicalNightlyEur": 380,
-            "guestRating": 8.5,
             "url": "https://boutiqo.co/stays/masa-hotel-spa-campo-grande-collection-lisbon"
           }
         ]
@@ -987,16 +879,12 @@
             "name": "Casa Guadalupe",
             "slug": "casa-guadalupe-seville",
             "neighborhood": "Santa Cruz",
-            "typicalNightlyEur": 335,
-            "guestRating": 9.7,
             "url": "https://boutiqo.co/stays/casa-guadalupe-seville"
           },
           {
             "name": "Hotel Fernando III",
             "slug": "hotel-fernando-iii-seville",
             "neighborhood": "Santa Cruz",
-            "typicalNightlyEur": 320,
-            "guestRating": 9.4,
             "url": "https://boutiqo.co/stays/hotel-fernando-iii-seville"
           }
         ]
@@ -1014,16 +902,12 @@
             "name": "Hotel Guadalmedina",
             "slug": "hotel-guadalmedina-malaga",
             "neighborhood": "Soho & Ensanche Centro",
-            "typicalNightlyEur": 285,
-            "guestRating": 8.6,
             "url": "https://boutiqo.co/stays/hotel-guadalmedina-malaga"
           },
           {
             "name": "Anahita Boutique Hotel",
             "slug": "anahita-boutique-hotel-malaga",
             "neighborhood": "Centro Historico",
-            "typicalNightlyEur": 265,
-            "guestRating": 8.2,
             "url": "https://boutiqo.co/stays/anahita-boutique-hotel-malaga"
           }
         ]
@@ -1041,16 +925,12 @@
             "name": "b11 Hôtel",
             "slug": "b11-hotel-nice",
             "neighborhood": "Carre d'Or & Promenade",
-            "typicalNightlyEur": 450,
-            "guestRating": 9,
             "url": "https://boutiqo.co/stays/b11-hotel-nice"
           },
           {
             "name": "Hôtel Petit Palais",
             "slug": "hotel-petit-palais-nice",
             "neighborhood": "Vieux Nice",
-            "typicalNightlyEur": 420,
-            "guestRating": 9.2,
             "url": "https://boutiqo.co/stays/hotel-petit-palais-nice"
           }
         ]
