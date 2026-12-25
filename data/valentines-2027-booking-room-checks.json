@@ -1,0 +1,1264 @@
+{
+  "weekend": {
+    "checkin": "2027-02-12",
+    "checkout": "2027-02-14",
+    "extendedCheckout": "2027-02-15",
+    "valentinesDay": "2027-02-14"
+  },
+  "checks": [
+    {
+      "slug": "ars-magna-bleisure-hotel-palma-de-mallorca",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Deluxe Double Room"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "at-six-stockholm",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Presidential Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "athens-tiare-by-mage-hotels-athens",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Tiare Legacy Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "atlante-star-hotel-rome",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Standard Double Room"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "bastione-spasimo-boutique-hotel-palermo",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "King Room with Spa Bath",
+        "Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "beau-rivage-geneva-geneva",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite with Terrace",
+        "Junior Suite Lake Panorama",
+        "Penthouse Lake View",
+        "Lake View Heritage Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "4 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "berns-hotel-boutique-hotel-in-the-heart-of-stockholm-stockholm",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Balcony Suite",
+        "Super Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "centennial-nexus-hotel-tallinn-tallinn",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "ZEN Double or Twin Room with Spa Bath",
+        "Zen Deluxe Junior Suite with SPA Bath",
+        "Zen Suite with Spa Bath and Balcony"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "3 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "colors-hotel-athens-athens",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Deluxe Suite",
+        "The Penthouse Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "cram-hotel-barcelona",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Suite with Terrace"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "dimora-palanca-boutique-spa-florence",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Suite",
+        "Deluxe Suite",
+        "Junior Suite with Hot Tub"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "3 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "el-rey-moro-hotel-boutique-seville",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Suite with Spa Bath"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "electra-palace-athens-athens",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Presidential Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "elizabeth-unique-hotel-a-member-of-design-hotels-rome",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Suite with Sauna - Separate Building",
+        "Suite with Sauna"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "golden-tower-hotel-spa-florence",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite with Spa Bath"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "gran-hotel-guadalpin-banus-marbella",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite",
+        "Superior Junior Suite with View",
+        "Suite Banus with Sea View",
+        "Deluxe Junior Suite with Terrace, Hot Tub and Sea View"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "6 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "grand-hotel-majestic-gia-baglioni-bologna",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Presidential Suite",
+        "Royal Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "grand-hotel-wagner-palermo",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-barcelona-universal-barcelona",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite",
+        "Suite with City View"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-ca-alvise-venice",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Classic Double or Twin Room",
+        "Deluxe Double or Twin Room",
+        "Deluxe Double Room with Canal View",
+        "Junior Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "5 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-caravita-rome",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Suite with Spa Bath"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-castellino-roma-rome",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Deluxe Double Room with Bath",
+        "King Room with Spa Bath",
+        "Triple Room with Bath"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "3 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-cosmopolitan-bologna-bologna",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Superior Double or Twin Room",
+        "Junior Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-isla-mallorca-amp-spa-palma-de-mallorca",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite with Hot Tub",
+        "Junior Suite with View and Hot Tub"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-kamp-helsinki",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Executive Suite with spa access"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-la-maison-bord-eaux-bordeaux",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Deluxe Double Room Spa Bath and Terrace"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-liassidi-palace-venice",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Classic Double or Twin Room",
+        "Deluxe Double or Twin Room",
+        "Junior Suite - Split Level",
+        "Junior Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "10 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-lumen-paris-louvre-paris",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite Pyramides",
+        "Junior Suite Rivoli"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-metropole-venezia-venice",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite with Garden View",
+        "Exclusive Suite with Lateral Canal View",
+        "Suite with Terrace",
+        "Exclusive Suite with Lagoon View"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "4 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-nazionale-rome",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Suite with Terrace",
+        "Executive Double or Twin Room"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-opera-madrid",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Double Room with Terrace and Spa Bath"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-roger-de-lluria-barcelona",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Two-Bedroom Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-roma-bologna",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Queen Suite with Spa Bath"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-st-george-helsinki-helsinki",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "St. George Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-st-gotthard-zurich",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Senior Suite",
+        "Suite with Balcony"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-unico-madrid-madrid",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite",
+        "Luxury Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-vatel-bordeaux",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Deluxe Double Room"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "kreutzwald-hotel-tallinn-tallinn",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "ZEN Double or Twin Room with Spa Bath",
+        "Superior Double or Twin Room",
+        "Zen Deluxe Junior Suite with SPA Bath"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "3 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "l-empire-paris-louvre-paris",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Executive Suite with Balneotherapy Bath",
+        "Bonaparte Suite with Balneotherapy Bath"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "le-palais-gallien-hotel-spa-bordeaux",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Prestige Double Room with Jacuzzi",
+        "Suite Montaigne",
+        "Presidential Suite",
+        "Suite with Terrace and Jacuzzi"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "4 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "le-windsor-jungle-art-hotel-nice",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Premium Double Room with Spa Bath - Garden Side"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "lhp-hotel-river-spa-florence",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Superior Junior Suite - Arno View",
+        "Superior Suite with Spa Access",
+        "Deluxe Suite with Spa Access - Arno View"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "3 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "liassidi-wellness-suites-venice",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Queen Suite with City View and Turkish Bath",
+        "Queen Suite with Garden View and Turkish Bath",
+        "King Suite with canal view and spa"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "3 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "maison-albar-le-champs-elysees-paris",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Champs-Elysées Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "merchants-house-hotel-tallinn",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Presidential Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "olympic-hotel-amsterdam",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Deluxe Double Room"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "palazzo-alabardieri-naples",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite with jacuzzi"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "palazzo-cartari-palermo",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Suite with Sauna",
+        "Suite Deluxe",
+        "Executive Suite",
+        "Two-Bedroom Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "4 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "ponte-vecchio-suites-spa-florence",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Standard Studio",
+        "Deluxe Studio",
+        "Executive Suite",
+        "Premium Suite with Jacuzzi"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "4 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "pure-hotel-by-athens-prime-hotels-athens",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Deluxe Room"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "relais-chateaux-hotel-orfila-madrid",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "rio-real-golf-hotel-marbella",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Suite",
+        "Executive Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "royal-hotel-carlton-bologna",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Suite"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "smart-hotel-napoli-naples",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Double Room with Hot Tub with an internal view in the gallery",
+        "Junior Suite with Sauna and Hot Tub"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "2 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "solo-experience-hotel-florence",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite with Turkish Bath"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "the-dolder-grand-zurich",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Residence Suite Terrazza",
+        "Superior Junior Suite",
+        "Deluxe Junior Suite with Balcony and Lake View",
+        "Grand Junior Suite with Balcony and Panoramic View"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "10 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "the-toren-amsterdam-by-the-pavilions-amsterdam",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Standard Double Room Canal View with Spa Bath",
+        "Deluxe Room Garden View with Spa Bath",
+        "Deluxe Room Canal View with Spa Bath",
+        "Superior Deluxe Room Canal View with Spa Bath"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "10 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "the-von-stackelberg-hotel-tallinn-tallinn",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "ZEN Double or Twin Room with Spa Bath",
+        "Zen Deluxe Junior Suite with SPA Bath",
+        "Family Room"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "3 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "villa-elisio-hotel-spa-naples",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Suite with Sauna"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "villa-florentine-a-beauvallon-hotel-spa-lyon",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite Signature"
+      ],
+      "matchingTubRoomOpen": true,
+      "note": "1 private hot-tub/sauna/spa room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "100-princes-street-edinburgh",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available facing Edinburgh Castle"
+    },
+    {
+      "slug": "ambassade-hotel-amsterdam",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Canal-house rooms available for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "ava-hotel-and-suites-athens",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Standard Suite",
+        "Executive Suite",
+        "Exclusive Suite"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "4 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "boutique-hotel-t-fraeyhuis-bruges",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Adults-only (16+) rooms available"
+    },
+    {
+      "slug": "boutique-hotel-zur-wiener-staatsoper-vienna",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available walking distance from Vienna State Opera"
+    },
+    {
+      "slug": "boutiquehotel-le-foulage-adults-only-bruges",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Adults-only (16+) rooms available"
+    },
+    {
+      "slug": "ca-bonfadini-historic-experience-venice",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Palace rooms on Cannaregio Canal available"
+    },
+    {
+      "slug": "coolrooms-palacio-de-atocha-madrid",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Deluxe",
+        "Premium"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "2 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "corte-di-gabriela-venice",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Luxury Double Room with Canal View",
+        "Junior Suite with Balcony Canal View"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "2 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "dukes-bath-bath",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms for two available for Valentine's weekend"
+    },
+    {
+      "slug": "ett-hem-stockholm",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available; reserve dinner at booking"
+    },
+    {
+      "slug": "francisco-i-madrid",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Double or Twin Room",
+        "Premier Double Room",
+        "Superior Double or Twin Room"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "6 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "gioberti-art-hotel-rome",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Standard Double or Twin Room",
+        "Exclusive Double Room",
+        "Suite"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "3 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "golden-well-prague",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available below Prague Castle"
+    },
+    {
+      "slug": "grand-hotel-adriatico-florence",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Comfort Double or Twin Room"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "1 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-1898-barcelona",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Classic Double or Twin Room",
+        "Superior Double or Twin Room"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "2 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-adler-cavalieri-florence",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Double or Twin Room",
+        "Comfort Triple Room",
+        "Double or Twin Room with Balcony"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "5 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-artus-paris",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Superior Double Room",
+        "Deluxe Double or Twin Room"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "2 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-ca-dei-conti-venice",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Small Double Room - Annex",
+        "Classic Double or Twin Room",
+        "Comfort Double Room - Annex"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "6 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-d-angleterre-geneva",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Classic Queen Room",
+        "Premium King or Twin Room",
+        "Exclusive King Room with Lake View"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "6 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-de-londres-y-de-inglaterra-san-sebastian",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Grand City Room",
+        "Classic Double or Twin Room with Sea View",
+        "Attic with Terrace and Sea View"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "4 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-giardino-inglese-palermo",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Double or Twin Room",
+        "Superior Double or Twin Room with Garden View",
+        "Suite"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "4 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-locarno-rome",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available near Piazza del Popolo (Six Nations Italy v Ireland weekend)"
+    },
+    {
+      "slug": "hotel-louis-ii-paris",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available in Saint-Germain / Odeon"
+    },
+    {
+      "slug": "hotel-palazzina-sardi-venice",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Castello rooms available"
+    },
+    {
+      "slug": "hotel-palazzo-dal-borgo-florence",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite (2 Adults)",
+        "Triple Room",
+        "Single Room"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "3 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-pod-vezi-prague",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available beside Charles Bridge"
+    },
+    {
+      "slug": "hotel-regina-madrid",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Interior Superior Room",
+        "Exterior Superior Double or Twin Room Aduana Street",
+        "Interior Junior Suite"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "7 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-sanders-copenhagen",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available near Nyhavn"
+    },
+    {
+      "slug": "hotel-sans-souci-vienna-vienna",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available with 20m indoor pool and two saunas"
+    },
+    {
+      "slug": "hotel-square-louvois-paris",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available with vaulted indoor pool"
+    },
+    {
+      "slug": "hotel-van-cleef-bruges",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available; check room title for canal view"
+    },
+    {
+      "slug": "kozmo-hotel-suites-spa-small-luxury-hotels-of-the-world-budapest",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available with heated indoor pool and spa"
+    },
+    {
+      "slug": "les-bains-paris-paris",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Classic Double Room",
+        "Superior Double Room",
+        "Deluxe King Room"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "7 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "maison-mere-paris",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Standard Double Room",
+        "Superior Double Room",
+        "Superior Double Room with Balcony"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "9 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "mercer-sevilla-seville",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available in historic El Arenal mansion"
+    },
+    {
+      "slug": "met-hotel-amsterdam-amsterdam",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Queen Room without Window",
+        "Queen Room",
+        "Twin Room"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "5 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "mh-florence-hotel-spa-florence",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Double or Twin Room",
+        "Double Room - Disability Access",
+        "Family Room"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "6 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "one-aldwych-london",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available (note: Six Nations England v France on Sunday 14 Feb)"
+    },
+    {
+      "slug": "palais-segurane-nice-boutique-hotel-nice",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Junior Suite with Balcony",
+        "Suite Deluxe Balcon Vue Cour",
+        "Deluxe Suite"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "6 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "relais-chateaux-hotel-heritage-bruges",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Rooms available near the Markt"
+    },
+    {
+      "slug": "rome-life-hotel-rome",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Superior Double Room",
+        "Junior Suite"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "2 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "santiago-de-alfama-boutique-hotel-lisbon",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "19-room Alfama townhouse open for Valentine's weekend"
+    },
+    {
+      "slug": "terrass-hotel-paris",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Classic Room",
+        "Superior Room",
+        "Executive Double Room (Studio D'Artiste)"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "3 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "the-frame-hotel-florence",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Small Double Room",
+        "Superior Double or Twin Room",
+        "Deluxe Double or Twin Room"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "6 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "the-marbella-heights-boutique-hotel-marbella",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Comfort Double Room",
+        "Superior Double Room with Sea View",
+        "Superior Twin Room with Sea View"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "4 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "the-witchery-by-the-castle-edinburgh",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Suites available (note: Six Nations Scotland v Wales is same weekend)"
+    },
+    {
+      "slug": "vista-verona-verona",
+      "status": "open",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "Spa and rooftop bar suites open in Verona"
+    },
+    {
+      "slug": "xenodocheio-milos-athens",
+      "status": "open",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "openRooms": [
+        "Classic Room",
+        "Executive Room",
+        "Executive Room City View"
+      ],
+      "matchingTubRoomOpen": false,
+      "note": "10 room type(s) open on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "albergo-rossini-1936-bologna",
+      "status": "full",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "note": "No rooms available on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "el-palauet-modernist-suites-barcelona-barcelona",
+      "status": "full",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "note": "No rooms available on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "grand-hotel-villa-serbelloni-lake-como",
+      "status": "full",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "note": "No rooms available on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-burdigala-by-inwood-hotels-bordeaux",
+      "status": "full",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "note": "No rooms available on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-naples-naples",
+      "status": "full",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "note": "No rooms available on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-schloss-monchstein-salzburg",
+      "status": "full",
+      "checkedOn": "2026-12-23",
+      "source": "booking.com",
+      "note": "No rooms shown for Fri 12 to Sun 14 Feb 2027"
+    },
+    {
+      "slug": "hotel-twentyseven-amsterdam",
+      "status": "full",
+      "checkedOn": "2026-12-25",
+      "source": "booking.com",
+      "note": "No rooms available on Booking.com for Fri 12 to Sun 14 Feb 2027"
+    }
+  ]
+}
