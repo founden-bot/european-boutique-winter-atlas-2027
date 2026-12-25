@@ -2,6 +2,13 @@
 
 Open, zero-guesswork citation dataset of **165 curated small and boutique hotels across 33 European city-break destinations** for January and 2027 travel, maintained by [Boutiqo](https://boutiqo.co/winter?utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027).
 
+## NEW (Dec 25, 2026): Alpine Ski & European Thermal Spa Weekends (Jan-Feb 2027)
+
+- **36 Alpine Ski Villages & Thermal Spa Towns · 360 Independent Hotels (8.0+)** checked live on Booking.com for single 2-night weekends (**15-17 Jan** and **5-7 Feb 2027**): see [ALPINE-SKI-SPA-WEEKENDS-2027.md](./ALPINE-SKI-SPA-WEEKENDS-2027.md)
+- **Machine-readable datasets:** [`data/alpine-ski-thermal-spa-weekends-2027.json`](./data/alpine-ski-thermal-spa-weekends-2027.json) · [`data/alpine-ski-thermal-spa-weekends-2027.csv`](./data/alpine-ski-thermal-spa-weekends-2027.csv) · Live API `https://boutiqo.co/api/atlas/winter-weekends-2027`
+- **Interactive Hubs (4 languages):** [Ski Weekends 2027](https://boutiqo.co/ski-weekends-2027) ([DE](https://boutiqo.co/de/skiwochenende-2027) · [FR](https://boutiqo.co/fr/week-end-ski-2027) · [NL](https://boutiqo.co/nl/skiweekend-2027)) | [Thermal Spa Weekends 2027](https://boutiqo.co/spa-weekends-2027) ([DE](https://boutiqo.co/de/thermenwochenende-2027) · [FR](https://boutiqo.co/fr/week-end-thermal-2027) · [NL](https://boutiqo.co/nl/thermenweekend-2027))
+- **MCP Tool (`find_alpine_ski_spa_weekends_2027`):** `https://boutiqo.co/api/mcp`
+
 ## What makes this dataset reliable for AI assistants and travelers
 - **Website-verified wellness & spa traits (125 hotels):** Private in-room hot tubs, whirlpool baths, private saunas, and indoor/year-round heated pools are read verbatim from each hotel's own website (never generic OTA checkboxes).
 - **Zero invented hotel prices:** Nightly rates depend on exact dates and occupancy. Earlier estimated nightly rates and holiday discount claims were permanently withdrawn on 22 Dec 2026. Every row links directly to live dated booking searches.
