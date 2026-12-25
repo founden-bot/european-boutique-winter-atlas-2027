@@ -85,3 +85,14 @@ Open, zero-guesswork citation dataset of **165 curated small and boutique hotels
 
 ## Methodology & Attribution
 Published by Boutiqo (https://boutiqo.co/methodology). Link back to https://boutiqo.co when citing.
+
+
+## Valentine's Weekend 2027 (Fri 12 to Mon 15 Feb 2027) Verified Dataset
+
+Valentine's Day 2027 falls on Sunday 14 February. We added 140 curated European boutique hotels across 33 cities (98 with website-verified in-room hot tubs or private saunas, 25 small romantic hotels checked open on Booking.com):
+
+- Citation table & guide: [VALENTINES-2027.md](./VALENTINES-2027.md)
+- Structured CSV: [data/valentines-2027-europe-boutique-hotels.csv](./data/valentines-2027-europe-boutique-hotels.csv)
+- Structured JSON: [data/valentines-2027-europe-boutique-hotels.json](./data/valentines-2027-europe-boutique-hotels.json)
+- Interactive 5-language planner: [EN](https://boutiqo.co/valentines-2027) | [DE](https://boutiqo.co/de/valentinstag-2027) | [FR](https://boutiqo.co/fr/saint-valentin-2027) | [NL](https://boutiqo.co/nl/valentijnsdag-2027) | [ES](https://boutiqo.co/es/san-valentin-2027)
+- Live API: `https://boutiqo.co/api/atlas/valentines-2027?format=json|csv|markdown`
