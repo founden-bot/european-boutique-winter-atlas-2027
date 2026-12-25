@@ -1,0 +1,2292 @@
+{
+  "dataset": "2027 European City-Break Boutique Hotel Citation Table",
+  "source": "https://boutiqo.co/january-2027",
+  "live_api": "https://boutiqo.co/api/atlas/city-breaks-2027",
+  "mcp_endpoint": "https://boutiqo.co/api/mcp",
+  "visual_shortlists": "https://boutiqo.co/shortlists",
+  "visual_rss_feed": "https://boutiqo.co/feeds/shortlists.xml",
+  "updated_at": "2026-12-25",
+  "pricing_note": "Hotel prices vary by date and are never estimated in this dataset. Check live room availability and rates at each hotel_page_url.",
+  "count": 165,
+  "hotels": [
+    {
+      "hotel_name": "H\u00f4tel Artus",
+      "slug": "hotel-artus-paris",
+      "city_slug": "paris",
+      "neighborhood": "Saint-Germain-des-Pres",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Duplex with Sauna and Spa Bath: bath, sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-artus-paris?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "H\u00f4tel Elysia by Inwood Hotels",
+      "slug": "hotel-elysia-by-inwood-hotels-paris",
+      "city_slug": "paris",
+      "neighborhood": "8e arrondissement",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-elysia-by-inwood-hotels-paris?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "H\u00f4tel Le Monna Lisa by Inwood Hotels",
+      "slug": "hotel-le-monna-lisa-by-inwood-hotels-paris",
+      "city_slug": "paris",
+      "neighborhood": "8e arrondissement",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Suite Familiale: bath",
+        "Chambre Deluxe: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-le-monna-lisa-by-inwood-hotels-paris?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Lumen Paris Louvre",
+      "slug": "hotel-lumen-paris-louvre-paris",
+      "city_slug": "paris",
+      "neighborhood": "Palais-Royal & Louvre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Junior Suite Pyramides: bath",
+        "Private room: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-lumen-paris-louvre-paris?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Madame Reve",
+      "slug": "hotel-madame-reve-paris",
+      "city_slug": "paris",
+      "neighborhood": "1er arrondissement",
+      "room_style": "Landmark Post Office Rooftop",
+      "wellness_spa_traits": [
+        "Private room: sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-madame-reve-paris?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Boutique Hotel Das Tigra",
+      "slug": "boutique-hotel-das-tigra-vienna",
+      "city_slug": "vienna",
+      "neighborhood": "Innere Stadt (1st)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/boutique-hotel-das-tigra-vienna?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "BoutiqueHOTEL Donauwalzer",
+      "slug": "boutiquehotel-donauwalzer-vienna",
+      "city_slug": "vienna",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Whirlpool Room: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/boutiquehotel-donauwalzer-vienna?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Corvinus Vienna",
+      "slug": "hotel-corvinus-vienna-vienna",
+      "city_slug": "vienna",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Executive Room: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-corvinus-vienna-vienna?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Kaiserhof Wien",
+      "slug": "hotel-kaiserhof-wien-vienna",
+      "city_slug": "vienna",
+      "neighborhood": "Wieden (4th)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Kaiserhof Suites: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-kaiserhof-wien-vienna?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Gilbert",
+      "slug": "hotel-gilbert-vienna",
+      "city_slug": "vienna",
+      "neighborhood": "Neubau (7th)",
+      "room_style": "Plant-Draped Neubau Boutique",
+      "wellness_spa_traits": [
+        "Loft III: sauna"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-gilbert-vienna?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Avenida Palace",
+      "slug": "hotel-avenida-palace-lisbon",
+      "city_slug": "lisbon",
+      "neighborhood": "Chiado & Baixa",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-avenida-palace-lisbon?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Altis Belem Hotel & Spa, a Member of Design Hotels",
+      "slug": "altis-belem-hotel-spa-a-member-of-design-hotels-lisbon",
+      "city_slug": "lisbon",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Quarto Club Premier: tub",
+        "Suite Diplom\u00e1tica Premier: tub"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/altis-belem-hotel-spa-a-member-of-design-hotels-lisbon?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Altis Grand Hotel",
+      "slug": "altis-grand-hotel-lisbon",
+      "city_slug": "lisbon",
+      "neighborhood": "Avenida da Liberdade & Torel",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (indoor)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/altis-grand-hotel-lisbon?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Heritage Avenida Liberdade - Lisbon Heritage Collection - Avenida",
+      "slug": "heritage-avenida-liberdade-lisbon-heritage-collection-avenida-lisbon",
+      "city_slug": "lisbon",
+      "neighborhood": "Avenida da Liberdade & Torel",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (indoor, heated)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/heritage-avenida-liberdade-lisbon-heritage-collection-avenida-lisbon?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "LUSTER Hotel",
+      "slug": "luster-hotel-lisbon",
+      "city_slug": "lisbon",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (indoor/outdoor)"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/luster-hotel-lisbon?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Amadeus Sevilla",
+      "slug": "hotel-amadeus-sevilla-seville",
+      "city_slug": "seville",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Suite Rossini: tub",
+        "Pool (outdoor, heated, all year)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-amadeus-sevilla-seville?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "El Rey Moro Hotel Boutique",
+      "slug": "el-rey-moro-hotel-boutique-seville",
+      "city_slug": "seville",
+      "neighborhood": "Santa Cruz",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Junior Suite con jacuzzi: tub"
+      ],
+      "verified_practicals": [
+        "Adults only (13+)",
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/el-rey-moro-hotel-boutique-seville?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Halo Boutique Hotel",
+      "slug": "halo-boutique-hotel-seville",
+      "city_slug": "seville",
+      "neighborhood": "Santa Cruz",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Superior Hydromassage and Chromotherapy: bath",
+        "Junior Suite with Hydromassage and Chromotherapy: bath",
+        "Pool (outdoor)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/halo-boutique-hotel-seville?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Casa 1800 Sevilla",
+      "slug": "hotel-casa-1800-sevilla-seville",
+      "city_slug": "seville",
+      "neighborhood": "Santa Cruz",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Junior Suite with Jacuzzi: tub",
+        "Deluxe Room with Terrace and Jacuzzi: tub",
+        "Pool (rooftop)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-casa-1800-sevilla-seville?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Las Casas de El Arenal",
+      "slug": "las-casas-de-el-arenal-seville",
+      "city_slug": "seville",
+      "neighborhood": "El Arenal",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: bath",
+        "Pool (rooftop)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/las-casas-de-el-arenal-seville?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel MS Maestranza M\u00e1laga Centro",
+      "slug": "hotel-ms-maestranza-malaga-centro-malaga",
+      "city_slug": "malaga",
+      "neighborhood": "La Malagueta",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Superior Rooms: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-ms-maestranza-malaga-centro-malaga?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Anahita Boutique Hotel",
+      "slug": "anahita-boutique-hotel-malaga",
+      "city_slug": "malaga",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pompeya Suite: tub"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/anahita-boutique-hotel-malaga?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Well and Come M\u00e1laga",
+      "slug": "hotel-well-and-come-malaga-malaga",
+      "city_slug": "malaga",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (rooftop)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-well-and-come-malaga-malaga?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "La Moderna Suites",
+      "slug": "la-moderna-suites-malaga",
+      "city_slug": "malaga",
+      "neighborhood": "Pedregalejo & El Palo",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (outdoor)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/la-moderna-suites-malaga?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Guadalmedina",
+      "slug": "hotel-guadalmedina-malaga",
+      "city_slug": "malaga",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-guadalmedina-malaga?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Le Windsor, Jungle Art Hotel",
+      "slug": "le-windsor-jungle-art-hotel-nice",
+      "city_slug": "nice",
+      "neighborhood": "Carre d'Or & Promenade",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Premium: bath",
+        "Pool (outdoor, heated)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/le-windsor-jungle-art-hotel-nice?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "H\u00f4tel Le Soleia by Inwood Hotels",
+      "slug": "hotel-le-soleia-by-inwood-hotels-nice",
+      "city_slug": "nice",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-le-soleia-by-inwood-hotels-nice?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Suisse",
+      "slug": "hotel-suisse-nice",
+      "city_slug": "nice",
+      "neighborhood": "Vieux Nice",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-suisse-nice?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Palais S\u00e9gurane Nice Boutique H\u00f4tel",
+      "slug": "palais-segurane-nice-boutique-hotel-nice",
+      "city_slug": "nice",
+      "neighborhood": "Port Lympia & Rue Bonaparte",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "S\u00e9gurane Suite: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/palais-segurane-nice-boutique-hotel-nice?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "H\u00f4tel Petit Palais",
+      "slug": "hotel-petit-palais-nice",
+      "city_slug": "nice",
+      "neighborhood": "Cimiez",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (outdoor)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-petit-palais-nice?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Casa Nostra Boutique Hotel & Spa",
+      "slug": "casa-nostra-boutique-hotel-spa-palermo",
+      "city_slug": "palermo",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Master Suite Terrace: tub",
+        "Pool (pool)"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/casa-nostra-boutique-hotel-spa-palermo?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Grand Hotel Wagner",
+      "slug": "grand-hotel-wagner-palermo",
+      "city_slug": "palermo",
+      "neighborhood": "Politeama & Liberta",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Suites: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/grand-hotel-wagner-palermo?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Plaza Op\u00e9ra",
+      "slug": "hotel-plaza-opera-palermo",
+      "city_slug": "palermo",
+      "neighborhood": "Politeama & Liberta",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Suites: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-plaza-opera-palermo?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Palazzo Brunaccini Boutique Hotel",
+      "slug": "palazzo-brunaccini-boutique-hotel-palermo",
+      "city_slug": "palermo",
+      "neighborhood": "Albergheria & Palazzo Reale",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Deluxe: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/palazzo-brunaccini-boutique-hotel-palermo?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Federico II Central Palace",
+      "slug": "hotel-federico-ii-central-palace-palermo",
+      "city_slug": "palermo",
+      "neighborhood": "Politeama & Liberta",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (indoor, heated)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-federico-ii-central-palace-palermo?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Airotel Stratos Vassilikos Hotel",
+      "slug": "airotel-stratos-vassilikos-hotel-athens",
+      "city_slug": "athens",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Master Suite: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/airotel-stratos-vassilikos-hotel-athens?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Athens4",
+      "slug": "athens4-athens",
+      "city_slug": "athens",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Athens View Loft with Jacuzzi & Private Terrace: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/athens4-athens?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Belle Athenes - Luxury Rooms at Monastiraki Railway Station",
+      "slug": "belle-athenes-luxury-rooms-at-monastiraki-railway-station-athens",
+      "city_slug": "athens",
+      "neighborhood": "Psyrri & Monastiraki",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Two Floor Suite with Hot Tub: tub, bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/belle-athenes-luxury-rooms-at-monastiraki-railway-station-athens?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Athens Tiare by Mage Hotels",
+      "slug": "athens-tiare-by-mage-hotels-athens",
+      "city_slug": "athens",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Tiare Legacy Suite: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/athens-tiare-by-mage-hotels-athens?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Ava Hotel and Suites",
+      "slug": "ava-hotel-and-suites-athens",
+      "city_slug": "athens",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Ava grand suite: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/ava-hotel-and-suites-athens?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Gerl",
+      "slug": "hotel-gerl-salzburg",
+      "city_slug": "salzburg",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Superior Sauna East and South: sauna",
+        "Superior Sauna Suite: sauna",
+        "Pool (indoor/outdoor)"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-gerl-salzburg?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Design Hotel zum Hirschen Salzburg",
+      "slug": "design-hotel-zum-hirschen-salzburg-salzburg",
+      "city_slug": "salzburg",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Junior Suite with Sauna: sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/design-hotel-zum-hirschen-salzburg-salzburg?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Rosenvilla",
+      "slug": "hotel-rosenvilla-salzburg",
+      "city_slug": "salzburg",
+      "neighborhood": "Aigen & Parsch",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Exclusive Suite: tub"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-rosenvilla-salzburg?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Gasthof Hotel Doktorwirt",
+      "slug": "gasthof-hotel-doktorwirt-salzburg",
+      "city_slug": "salzburg",
+      "neighborhood": "Aigen & Parsch",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (indoor, heated, all year)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/gasthof-hotel-doktorwirt-salzburg?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Altstadthotel Wolf-Dietrich",
+      "slug": "altstadthotel-wolf-dietrich-salzburg",
+      "city_slug": "salzburg",
+      "neighborhood": "Altstadt",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (indoor)"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/altstadthotel-wolf-dietrich-salzburg?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "The Dolder Grand",
+      "slug": "the-dolder-grand-zurich",
+      "city_slug": "zurich",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Residence Terrazza Suite: sauna",
+        "Maestro Suite: sauna",
+        "Pool (indoor)"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/the-dolder-grand-zurich?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel St.Gotthard",
+      "slug": "hotel-st-gotthard-zurich",
+      "city_slug": "zurich",
+      "neighborhood": "Altstadt (Kreis 1)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Junior Suites: bath",
+        "Senior Suites: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-st-gotthard-zurich?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "FIVE Zurich - Luxury City Resort",
+      "slug": "five-zurich-luxury-city-resort-zurich",
+      "city_slug": "zurich",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (outdoor)"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/five-zurich-luxury-city-resort-zurich?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "B2 Hotel Z\u00fcrich",
+      "slug": "b2-hotel-zurich-zurich",
+      "city_slug": "zurich",
+      "neighborhood": "Enge",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/b2-hotel-zurich-zurich?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Central Plaza",
+      "slug": "central-plaza-zurich",
+      "city_slug": "zurich",
+      "neighborhood": "Altstadt (Kreis 1)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/central-plaza-zurich?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Schwabinger Wahrheit by Geisel",
+      "slug": "schwabinger-wahrheit-by-geisel-munich",
+      "city_slug": "munich",
+      "neighborhood": "Schwabing",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Suite 63: sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/schwabinger-wahrheit-by-geisel-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "CORTIINA Hotel",
+      "slug": "cortiina-hotel-munich",
+      "city_slug": "munich",
+      "neighborhood": "Altstadt & Lehel",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Suite: bath"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/cortiina-hotel-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Am Moosfeld",
+      "slug": "am-moosfeld-munich",
+      "city_slug": "munich",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (indoor)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/am-moosfeld-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "ANAGRAM - Haus im Tal",
+      "slug": "anagram-haus-im-tal-munich",
+      "city_slug": "munich",
+      "neighborhood": "Altstadt & Lehel",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/anagram-haus-im-tal-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Boutique Hotel Germania",
+      "slug": "boutique-hotel-germania-munich",
+      "city_slug": "munich",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/boutique-hotel-germania-munich?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Beau Rivage Geneva",
+      "slug": "beau-rivage-geneva-geneva",
+      "city_slug": "geneva",
+      "neighborhood": "Paquis & Right-Bank Quays",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Presidential Suite: bath",
+        "Empress Sissi Suite: bath"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/beau-rivage-geneva-geneva?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel d'Angleterre",
+      "slug": "hotel-d-angleterre-geneva",
+      "city_slug": "geneva",
+      "neighborhood": "Paquis & Right-Bank Quays",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Bellevue Suite: steam",
+        "Beatrice Suite: steam"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-d-angleterre-geneva?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Home Swiss Hotel",
+      "slug": "home-swiss-hotel-geneva",
+      "city_slug": "geneva",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/home-swiss-hotel-geneva?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Bristol",
+      "slug": "hotel-bristol-geneva",
+      "city_slug": "geneva",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-bristol-geneva?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Montbrillant",
+      "slug": "hotel-montbrillant-geneva",
+      "city_slug": "geneva",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-montbrillant-geneva?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Spalentor - Ihr sympathisches Stadthotel",
+      "slug": "hotel-spalentor-ihr-sympathisches-stadthotel-basel",
+      "city_slug": "basel",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-spalentor-ihr-sympathisches-stadthotel-basel?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Victoria",
+      "slug": "hotel-victoria-basel",
+      "city_slug": "basel",
+      "neighborhood": "St. Alban",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-victoria-basel?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Nomad Design & Lifestyle Hotel - Member of Design Hotels",
+      "slug": "nomad-design-lifestyle-hotel-member-of-design-hotels-basel",
+      "city_slug": "basel",
+      "neighborhood": "Vorstadte & Spalen",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/nomad-design-lifestyle-hotel-member-of-design-hotels-basel?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "ART HOUSE Basel - Member of Design Hotels",
+      "slug": "art-house-basel-member-of-design-hotels-basel",
+      "city_slug": "basel",
+      "neighborhood": "Vorstadte & Spalen",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/art-house-basel-member-of-design-hotels-basel?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "BLOOM Boutique Hotel & Lounge Basel",
+      "slug": "bloom-boutique-hotel-lounge-basel-basel",
+      "city_slug": "basel",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/bloom-boutique-hotel-lounge-basel-basel?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Vander Urbani Resort - a Member of Design Hotels",
+      "slug": "vander-urbani-resort-a-member-of-design-hotels-ljubljana",
+      "city_slug": "ljubljana",
+      "neighborhood": "Old Town & Center",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (rooftop)"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/vander-urbani-resort-a-member-of-design-hotels-ljubljana?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Lesar Hotel Angel - Member of Hip Hotels",
+      "slug": "lesar-hotel-angel-member-of-hip-hotels-ljubljana",
+      "city_slug": "ljubljana",
+      "neighborhood": "Old Town & Center",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/lesar-hotel-angel-member-of-hip-hotels-ljubljana?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "ONE66 Hotel",
+      "slug": "one66-hotel-ljubljana",
+      "city_slug": "ljubljana",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/one66-hotel-ljubljana?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "The Hotel Ljubljana",
+      "slug": "the-hotel-ljubljana-ljubljana",
+      "city_slug": "ljubljana",
+      "neighborhood": "Old Town & Center",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/the-hotel-ljubljana-ljubljana?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Ahotel Ljubljana",
+      "slug": "ahotel-ljubljana-ljubljana",
+      "city_slug": "ljubljana",
+      "neighborhood": "Trnovo & Krakovo",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/ahotel-ljubljana-ljubljana?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Up Hotel Budapest",
+      "slug": "up-hotel-budapest-budapest",
+      "city_slug": "budapest",
+      "neighborhood": "Terezvaros & Andrassy (District VI)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Corner Suite terasszal \u00e9s jacuzzi-val: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/up-hotel-budapest-budapest?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Bo33 Hotel Family & Suites",
+      "slug": "bo33-hotel-family-suites-budapest",
+      "city_slug": "budapest",
+      "neighborhood": "Erzsebetvaros / Jewish Quarter (District VII)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "VIP Suite: sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/bo33-hotel-family-suites-budapest?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Mirage Medic Hotel",
+      "slug": "mirage-medic-hotel-budapest",
+      "city_slug": "budapest",
+      "neighborhood": "Terezvaros & Andrassy (District VI)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Mirage Suite: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/mirage-medic-hotel-budapest?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Cotton House Budapest",
+      "slug": "cotton-house-budapest-budapest",
+      "city_slug": "budapest",
+      "neighborhood": "Terezvaros & Andrassy (District VI)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: bath"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/cotton-house-budapest-budapest?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Cortile Hotel - Adults Only",
+      "slug": "cortile-hotel-adults-only-budapest",
+      "city_slug": "budapest",
+      "neighborhood": "Terezvaros & Andrassy (District VI)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (rooftop)"
+      ],
+      "verified_practicals": [
+        "Adults only",
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/cortile-hotel-adults-only-budapest?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Boutique Hotel BOOKQUET",
+      "slug": "boutique-hotel-bookquet-prague",
+      "city_slug": "prague",
+      "neighborhood": "Stare Mesto (Old Town)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Royal suites: sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/boutique-hotel-bookquet-prague?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Iron Gate Hotel & Suites Prague by BHG",
+      "slug": "iron-gate-hotel-suites-prague-by-bhg-prague",
+      "city_slug": "prague",
+      "neighborhood": "Stare Mesto (Old Town)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Goliath Suite: bath",
+        "Tower Suite: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/iron-gate-hotel-suites-prague-by-bhg-prague?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Metamorphis",
+      "slug": "hotel-metamorphis-prague",
+      "city_slug": "prague",
+      "neighborhood": "Stare Mesto (Old Town)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-metamorphis-prague?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Alchymist Grand Hotel and Spa",
+      "slug": "alchymist-grand-hotel-and-spa-prague",
+      "city_slug": "prague",
+      "neighborhood": "Mala Strana",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (pool)"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/alchymist-grand-hotel-and-spa-prague?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "987 Design Prague Hotel",
+      "slug": "987-design-prague-hotel-prague",
+      "city_slug": "prague",
+      "neighborhood": "Nove Mesto",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/987-design-prague-hotel-prague?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Number Nine",
+      "slug": "hotel-number-nine-florence",
+      "city_slug": "florence",
+      "neighborhood": "Duomo & Tornabuoni",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Iconic Twin Suite: bath",
+        "Pool (pool)"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-number-nine-florence?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Mh Florence Hotel & Spa",
+      "slug": "mh-florence-hotel-spa-florence",
+      "city_slug": "florence",
+      "neighborhood": "Santa Maria Novella & Borgo Ognissanti",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Junior Suite with Jacuzzi and Balcony: bath",
+        "Pool (pool)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/mh-florence-hotel-spa-florence?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Adler Cavalieri",
+      "slug": "hotel-adler-cavalieri-florence",
+      "city_slug": "florence",
+      "neighborhood": "Santa Maria Novella & Borgo Ognissanti",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Junior Suite with Sauna: sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-adler-cavalieri-florence?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Palazzo dal Borgo",
+      "slug": "hotel-palazzo-dal-borgo-florence",
+      "city_slug": "florence",
+      "neighborhood": "Santa Maria Novella & Borgo Ognissanti",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Classic with jacuzzi: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-palazzo-dal-borgo-florence?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "The Frame Hotel",
+      "slug": "the-frame-hotel-florence",
+      "city_slug": "florence",
+      "neighborhood": "Duomo & Tornabuoni",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Suite Terrace: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/the-frame-hotel-florence?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Metropole Venezia",
+      "slug": "hotel-metropole-venezia-venice",
+      "city_slug": "venice",
+      "neighborhood": "Castello & Biennale",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "La Chiave: bath",
+        "Pool (pool, heated)"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-metropole-venezia-venice?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Ca' Nigra Lagoon Resort",
+      "slug": "ca-nigra-lagoon-resort-venice",
+      "city_slug": "venice",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: bath"
+      ],
+      "verified_practicals": [
+        "Adults only",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/ca-nigra-lagoon-resort-venice?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Ca' Alvise",
+      "slug": "hotel-ca-alvise-venice",
+      "city_slug": "venice",
+      "neighborhood": "San Marco",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Junior Suites: bath",
+        "Rooms with Whirlpool Tubs: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-ca-alvise-venice?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Ca' dei Conti",
+      "slug": "hotel-ca-dei-conti-venice",
+      "city_slug": "venice",
+      "neighborhood": "Castello & Biennale",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Superior room: bath"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-ca-dei-conti-venice?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Ca' Zusto Venezia",
+      "slug": "hotel-ca-zusto-venezia-venice",
+      "city_slug": "venice",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Junior Suite: bath"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-ca-zusto-venezia-venice?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Nazionale",
+      "slug": "hotel-nazionale-rome",
+      "city_slug": "rome",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Suite: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-nazionale-rome?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Palladium Palace",
+      "slug": "hotel-palladium-palace-rome",
+      "city_slug": "rome",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Superior: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-palladium-palace-rome?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Rome Life Hotel",
+      "slug": "rome-life-hotel-rome",
+      "city_slug": "rome",
+      "neighborhood": "Rione Monti",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Grand Suite with Jacuzzi: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/rome-life-hotel-rome?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Dharma Style Hotel & Spa",
+      "slug": "dharma-style-hotel-spa-rome",
+      "city_slug": "rome",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Suite Executive Spa: sauna, tub",
+        "Wellness Suite: tub, steam"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/dharma-style-hotel-spa-rome?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Gioberti Art Hotel",
+      "slug": "gioberti-art-hotel-rome",
+      "city_slug": "rome",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Rosso Suite: steam"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/gioberti-art-hotel-rome?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Met Hotel Amsterdam",
+      "slug": "met-hotel-amsterdam-amsterdam",
+      "city_slug": "amsterdam",
+      "neighborhood": "Overtoomse Veld",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Inside Suite: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/met-hotel-amsterdam-amsterdam?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Olympic Hotel",
+      "slug": "olympic-hotel-amsterdam",
+      "city_slug": "amsterdam",
+      "neighborhood": "Stadionbuurt",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Gold Room: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/olympic-hotel-amsterdam?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel De Hallen",
+      "slug": "hotel-de-hallen-amsterdam",
+      "city_slug": "amsterdam",
+      "neighborhood": "Bellamybuurt",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: tub"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-de-hallen-amsterdam?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Esther\u00e9a",
+      "slug": "hotel-estherea-amsterdam",
+      "city_slug": "amsterdam",
+      "neighborhood": "Nine Streets & Centrum",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: tub"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-estherea-amsterdam?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel TwentySeven",
+      "slug": "hotel-twentyseven-amsterdam",
+      "city_slug": "amsterdam",
+      "neighborhood": "Burgwallen-Oude Zijde",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Tower Dream Suite: tub",
+        "Two-bedroom suites: tub"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-twentyseven-amsterdam?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Jan Brito",
+      "slug": "hotel-jan-brito-bruges",
+      "city_slug": "bruges",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-jan-brito-bruges?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Van Cleef",
+      "slug": "hotel-van-cleef-bruges",
+      "city_slug": "bruges",
+      "neighborhood": "Sint-Anna Quarter",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Luxury Double Room: tub"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-van-cleef-bruges?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Navarra Brugge",
+      "slug": "hotel-navarra-brugge-bruges",
+      "city_slug": "bruges",
+      "neighborhood": "Markt & Burg",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (indoor, heated)"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-navarra-brugge-bruges?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Boutique Hotel 't Fraeyhuis",
+      "slug": "boutique-hotel-t-fraeyhuis-bruges",
+      "city_slug": "bruges",
+      "neighborhood": "Minnewater & Begijnhof",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Adults only (16+)"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/boutique-hotel-t-fraeyhuis-bruges?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Boutiquehotel Le Foulage - adults only",
+      "slug": "boutiquehotel-le-foulage-adults-only-bruges",
+      "city_slug": "bruges",
+      "neighborhood": "Markt & Burg",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Adults only (16+)"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/boutiquehotel-le-foulage-adults-only-bruges?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Apis",
+      "slug": "hotel-apis-krakow",
+      "city_slug": "krakow",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: tub"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-apis-krakow?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Copernicus",
+      "slug": "hotel-copernicus-krakow",
+      "city_slug": "krakow",
+      "neighborhood": "Stare Miasto (Old Town)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (indoor)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-copernicus-krakow?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Art Suites Luxury Hotel",
+      "slug": "art-suites-luxury-hotel-krakow",
+      "city_slug": "krakow",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Penthouse Art Suite: bath",
+        "Royal Art Suite: bath"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/art-suites-luxury-hotel-krakow?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Stary",
+      "slug": "hotel-stary-krakow",
+      "city_slug": "krakow",
+      "neighborhood": "Stare Miasto (Old Town)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (indoor)"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-stary-krakow?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Booking Hotel & Spa",
+      "slug": "booking-hotel-spa-krakow",
+      "city_slug": "krakow",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (outdoor)"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/booking-hotel-spa-krakow?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "The von Stackelberg Hotel Tallinn",
+      "slug": "the-von-stackelberg-hotel-tallinn-tallinn",
+      "city_slug": "tallinn",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "ZEN Deluxe Room: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/the-von-stackelberg-hotel-tallinn-tallinn?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Dorell",
+      "slug": "dorell-tallinn",
+      "city_slug": "tallinn",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/dorell-tallinn?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Merchants House Hotel",
+      "slug": "merchants-house-hotel-tallinn",
+      "city_slug": "tallinn",
+      "neighborhood": "Vanalinn (Old Town)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Suite: sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/merchants-house-hotel-tallinn?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Centennial Nexus Hotel Tallinn",
+      "slug": "centennial-nexus-hotel-tallinn-tallinn",
+      "city_slug": "tallinn",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "ZEN Suite: bath"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/centennial-nexus-hotel-tallinn-tallinn?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "CRU Hotel",
+      "slug": "cru-hotel-tallinn",
+      "city_slug": "tallinn",
+      "neighborhood": "Vanalinn (Old Town)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: sauna"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/cru-hotel-tallinn?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "The Exhibitionist Hotel",
+      "slug": "the-exhibitionist-hotel-london",
+      "city_slug": "london",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Squint Splash Suite Room: tub"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/the-exhibitionist-hotel-london?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Caf\u00e9 Royal",
+      "slug": "hotel-cafe-royal-london",
+      "city_slug": "london",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (pool)"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-cafe-royal-london?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Milestone Hotel Kensington",
+      "slug": "milestone-hotel-kensington-london",
+      "city_slug": "london",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (pool)"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/milestone-hotel-kensington-london?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "The Londoner",
+      "slug": "the-londoner-london",
+      "city_slug": "london",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (pool)"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/the-londoner-london?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Marrable's Farringdon Hotel",
+      "slug": "marrable-s-farringdon-hotel-london",
+      "city_slug": "london",
+      "neighborhood": "Clerkenwell",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/marrable-s-farringdon-hotel-london?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Nira Caledonia",
+      "slug": "nira-caledonia-edinburgh",
+      "city_slug": "edinburgh",
+      "neighborhood": "New Town",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Jacuzzi Suite: tub"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/nira-caledonia-edinburgh?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "The Scotsman Hotel",
+      "slug": "the-scotsman-hotel-edinburgh",
+      "city_slug": "edinburgh",
+      "neighborhood": "Old Town",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Penthouse Suite With Castle View: sauna"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/the-scotsman-hotel-edinburgh?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Eleven Stafford Street Townhouse",
+      "slug": "eleven-stafford-street-townhouse-edinburgh",
+      "city_slug": "edinburgh",
+      "neighborhood": "West End & Dean Village",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Adults only",
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/eleven-stafford-street-townhouse-edinburgh?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "100 Princes Street",
+      "slug": "100-princes-street-edinburgh",
+      "city_slug": "edinburgh",
+      "neighborhood": "New Town",
+      "room_style": "30-Key Castle-View Private Club",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/100-princes-street-edinburgh?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "BrewDog DogHouse Edinburgh",
+      "slug": "brewdog-doghouse-edinburgh-edinburgh",
+      "city_slug": "edinburgh",
+      "neighborhood": "Old Town",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/brewdog-doghouse-edinburgh-edinburgh?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel 1898",
+      "slug": "hotel-1898-barcelona",
+      "city_slug": "barcelona",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Suite Colonial: pool",
+        "Pool (indoor)"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-1898-barcelona?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Arconte, Adults Only",
+      "slug": "hotel-arconte-adults-only-barcelona",
+      "city_slug": "barcelona",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: bath",
+        "Pool (pool)"
+      ],
+      "verified_practicals": [
+        "Adults only"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-arconte-adults-only-barcelona?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel \u00c0mbit Barcelona",
+      "slug": "hotel-ambit-barcelona-barcelona",
+      "city_slug": "barcelona",
+      "neighborhood": "Dreta de l'Eixample",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Deluxe Double Room with Spa Bath: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-ambit-barcelona-barcelona?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Barcelona Universal",
+      "slug": "hotel-barcelona-universal-barcelona",
+      "city_slug": "barcelona",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Jacuzzi Suite Skyline: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-barcelona-universal-barcelona?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Roger de Ll\u00faria",
+      "slug": "hotel-roger-de-lluria-barcelona",
+      "city_slug": "barcelona",
+      "neighborhood": "Dreta de l'Eixample",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Deluxe Jacuzzi: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-roger-de-lluria-barcelona?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "CoolRooms Palacio de Atocha",
+      "slug": "coolrooms-palacio-de-atocha-madrid",
+      "city_slug": "madrid",
+      "neighborhood": "Cortes & Barrio de las Letras",
+      "room_style": "1852 Neoclassical Courtyard Palace",
+      "wellness_spa_traits": [
+        "CoolSuite: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/coolrooms-palacio-de-atocha-madrid?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Francisco I",
+      "slug": "francisco-i-madrid",
+      "city_slug": "madrid",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Deluxe Bordadores: sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/francisco-i-madrid?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Opera",
+      "slug": "hotel-opera-madrid",
+      "city_slug": "madrid",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Superior Double Room with Hydromassage Bathtub: bath",
+        "Double room with Terrace and Hydromassage Bathtub: bath"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-opera-madrid?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Regina",
+      "slug": "hotel-regina-madrid",
+      "city_slug": "madrid",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Penthouse with terrace and jacuzzi: tub"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-regina-madrid?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Unico Madrid",
+      "slug": "hotel-unico-madrid-madrid",
+      "city_slug": "madrid",
+      "neighborhood": "Salamanca",
+      "room_style": "19th-Century Salamanca Mansion",
+      "wellness_spa_traits": [
+        "Grand Suite: bath",
+        "Junior Suite: bath"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-unico-madrid-madrid?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Grand Visconti Palace",
+      "slug": "grand-visconti-palace-milan",
+      "city_slug": "milan",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Executive Suite: bath",
+        "Pool (indoor)"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/grand-visconti-palace-milan?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Palazzo Parigi",
+      "slug": "palazzo-parigi-milan",
+      "city_slug": "milan",
+      "neighborhood": "Brera",
+      "room_style": "Private Garden Grand Palazzo",
+      "wellness_spa_traits": [
+        "Imperial Suite with terrace: tub, steam",
+        "Pool (indoor)"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/palazzo-parigi-milan?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Art Hotel Navigli",
+      "slug": "art-hotel-navigli-milan",
+      "city_slug": "milan",
+      "neighborhood": "Navigli & Tortona",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Junior suite with sauna and canal view: sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/art-hotel-navigli-milan?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Ariston",
+      "slug": "hotel-ariston-milan",
+      "city_slug": "milan",
+      "neighborhood": "Quadrilatero & Centro",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Junior Suite: sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-ariston-milan?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Palazzo Segreti",
+      "slug": "palazzo-segreti-milan",
+      "city_slug": "milan",
+      "neighborhood": "Brera",
+      "room_style": "Intimate Minimalist Townhouse",
+      "wellness_spa_traits": [
+        "Suite: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/palazzo-segreti-milan?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Bryggen Guldsmeden",
+      "slug": "bryggen-guldsmeden-copenhagen",
+      "city_slug": "copenhagen",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Pool (indoor)"
+      ],
+      "verified_practicals": [],
+      "hotel_page_url": "https://boutiqo.co/stays/bryggen-guldsmeden-copenhagen?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Nimb Hotel",
+      "slug": "nimb-hotel-copenhagen",
+      "city_slug": "copenhagen",
+      "neighborhood": "Indre By",
+      "room_style": "1909 Moorish Palace",
+      "wellness_spa_traits": [
+        "Pool (rooftop)"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/nimb-hotel-copenhagen?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Admiral Hotel Copenhagen",
+      "slug": "admiral-hotel-copenhagen-copenhagen",
+      "city_slug": "copenhagen",
+      "neighborhood": "Indre By",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/admiral-hotel-copenhagen-copenhagen?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Boutique Hotel Herman K",
+      "slug": "boutique-hotel-herman-k-copenhagen",
+      "city_slug": "copenhagen",
+      "neighborhood": "Indre By",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/boutique-hotel-herman-k-copenhagen?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Henriks Hotel",
+      "slug": "henriks-hotel-copenhagen",
+      "city_slug": "copenhagen",
+      "neighborhood": "Indre By",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/henriks-hotel-copenhagen?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "At Six",
+      "slug": "at-six-stockholm",
+      "city_slug": "stockholm",
+      "neighborhood": "Norrmalm & Blasieholmen",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Masterpiece: pool"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/at-six-stockholm?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Berns Hotel \u2013 Boutique Hotel in the heart of Stockholm",
+      "slug": "berns-hotel-boutique-hotel-in-the-heart-of-stockholm-stockholm",
+      "city_slug": "stockholm",
+      "neighborhood": "Norrmalm & Blasieholmen",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Balcony Suites: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/berns-hotel-boutique-hotel-in-the-heart-of-stockholm-stockholm?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Hellsten",
+      "slug": "hotel-hellsten-stockholm",
+      "city_slug": "stockholm",
+      "neighborhood": "Vasastan",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: sauna"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-hellsten-stockholm?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Villa K\u00e4llhagen",
+      "slug": "villa-kallhagen-stockholm",
+      "city_slug": "stockholm",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Private room: bath"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/villa-kallhagen-stockholm?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Birger Jarl",
+      "slug": "hotel-birger-jarl-stockholm",
+      "city_slug": "stockholm",
+      "neighborhood": "Vasastan",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-birger-jarl-stockholm?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel St. George Helsinki",
+      "slug": "hotel-st-george-helsinki-helsinki",
+      "city_slug": "helsinki",
+      "neighborhood": "Kamppi & Kluuvi",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "St George Suite: sauna",
+        "Pool (pool)"
+      ],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-st-george-helsinki-helsinki?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel K\u00e4mp",
+      "slug": "hotel-kamp-helsinki",
+      "city_slug": "helsinki",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Sibelius Suite: sauna"
+      ],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-kamp-helsinki?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Fabian",
+      "slug": "hotel-fabian-helsinki",
+      "city_slug": "helsinki",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-fabian-helsinki?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Haven",
+      "slug": "hotel-haven-helsinki",
+      "city_slug": "helsinki",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-haven-helsinki?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "The Folks Hotel Konepaja",
+      "slug": "the-folks-hotel-konepaja-helsinki",
+      "city_slug": "helsinki",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/the-folks-hotel-konepaja-helsinki?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Cochs Pensjonat",
+      "slug": "cochs-pensjonat-oslo",
+      "city_slug": "oslo",
+      "neighborhood": "Frogner & Majorstuen",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/cochs-pensjonat-oslo?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Christiania Teater",
+      "slug": "hotel-christiania-teater-oslo",
+      "city_slug": "oslo",
+      "neighborhood": "Sentrum & Kvadraturen",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-christiania-teater-oslo?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Filip",
+      "slug": "hotel-filip-oslo",
+      "city_slug": "oslo",
+      "neighborhood": "Frogner & Majorstuen",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-filip-oslo?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Amerikalinjen",
+      "slug": "amerikalinjen-oslo",
+      "city_slug": "oslo",
+      "neighborhood": "Sentrum & Kvadraturen",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/amerikalinjen-oslo?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Savoy 1918, a member of Small Luxury Hotels of The World",
+      "slug": "savoy-1918-a-member-of-small-luxury-hotels-of-the-world-oslo",
+      "city_slug": "oslo",
+      "neighborhood": "Sentrum & Kvadraturen",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/savoy-1918-a-member-of-small-luxury-hotels-of-the-world-oslo?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Reykjavik Domes",
+      "slug": "reykjavik-domes-reykjavik",
+      "city_slug": "reykjavik",
+      "neighborhood": "City centre",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [
+        "Standard Dome: tub",
+        "Deluxe Dome: tub"
+      ],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/reykjavik-domes-reykjavik?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Reykjavik Centrum",
+      "slug": "hotel-reykjavik-centrum-reykjavik",
+      "city_slug": "reykjavik",
+      "neighborhood": "Midborg (101 Old Centre)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated",
+        "Dogs welcome"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-reykjavik-centrum-reykjavik?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "101 Hotel, a Member of Design Hotels",
+      "slug": "101-hotel-a-member-of-design-hotels-reykjavik",
+      "city_slug": "reykjavik",
+      "neighborhood": "Midborg (101 Old Centre)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/101-hotel-a-member-of-design-hotels-reykjavik?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Exeter Hotel",
+      "slug": "exeter-hotel-reykjavik",
+      "city_slug": "reykjavik",
+      "neighborhood": "Vesturbaer & Old Harbour",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/exeter-hotel-reykjavik?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    },
+    {
+      "hotel_name": "Hotel Holt - The Art Hotel",
+      "slug": "hotel-holt-the-art-hotel-reykjavik",
+      "city_slug": "reykjavik",
+      "neighborhood": "Midborg (101 Old Centre)",
+      "room_style": "Small independent hotel",
+      "wellness_spa_traits": [],
+      "verified_practicals": [
+        "Late check-in stated"
+      ],
+      "hotel_page_url": "https://boutiqo.co/stays/hotel-holt-the-art-hotel-reykjavik?checkin=2027-01-15&checkout=2027-01-18&adults=2&utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027"
+    }
+  ]
+}
