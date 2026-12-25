@@ -1,0 +1,2076 @@
+{
+  "title": "Alpine Ski Villages & European Thermal Spa Towns: January & February 2027 Single-Weekend Hotel Availability",
+  "lookedOn": "2026-12-25",
+  "source": "Boutiqo (https://boutiqo.co/ski-weekends-2027 and https://boutiqo.co/spa-weekends-2027)",
+  "liveApi": "https://boutiqo.co/api/atlas/winter-weekends-2027",
+  "mcpEndpoint": "https://boutiqo.co/api/mcp",
+  "totalPlaces": 36,
+  "totalVerifiedIndependentHotels": 360,
+  "weekends": [
+    {
+      "checkin": "2027-01-15",
+      "checkout": "2027-01-17"
+    },
+    {
+      "checkin": "2027-02-05",
+      "checkout": "2027-02-07"
+    }
+  ],
+  "places": [
+    {
+      "slug": "kitzbuhel",
+      "name": "Kitzbühel",
+      "country": "Austria",
+      "countryCode": "AT",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/kitzbuhel",
+      "villageAltitudeM": 762,
+      "topAltitudeM": 2000,
+      "pisteKm": 233,
+      "skiArea": "KitzSki",
+      "liftsPlannedUntil": "2027-04-04",
+      "train": {
+        "station": "Kitzbühel",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [
+        {
+          "name": "87th Hahnenkamm races",
+          "start": "2027-01-18",
+          "end": "2027-01-24"
+        }
+      ],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 18,
+          "sampleIndependentHotels": [
+            "Der Bichlhof",
+            "Relais & Châteaux Hotel Tennerhof",
+            "Das Reisch",
+            "Alpenhotel Kitzbühel am Schwarzsee",
+            "Schlosshotel Kitzbühel",
+            "Hotel Rasmushof Kitzbühel",
+            "Landsitz Römerhof",
+            "Aktivhotel Schweizerhof Kitzbühel"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 6,
+          "sampleIndependentHotels": [
+            "BichlAlm Berggasthof",
+            "ERIKA Boutiquehotel Kitzbühel",
+            "Hotel Goldener Greif",
+            "HENRI Hotel Kitzbühel",
+            "Hocheckhuette On Top of the Kitzbuehel Hahnenkamm Mountain"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "st-anton",
+      "name": "St. Anton am Arlberg",
+      "country": "Austria",
+      "countryCode": "AT",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/st-anton",
+      "villageAltitudeM": 1284,
+      "topAltitudeM": 2811,
+      "pisteKm": 300,
+      "skiArea": "Ski Arlberg",
+      "liftsPlannedUntil": "2027-04-18",
+      "train": {
+        "station": "St. Anton am Arlberg",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 10,
+          "sampleIndependentHotels": [
+            "Hotel zur Pfeffermühle",
+            "Ullrhaus - ST ANTON 4 Star Superior",
+            "Schweiger",
+            "Schneider Hof Boutique-Hotel Garni Superior",
+            "Hotel Schwarzer Adler",
+            "Hotel Alte Post",
+            "Skihotel Galzig B&B",
+            "Hotel Post"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 2,
+          "sampleIndependentHotels": [
+            "Hotel Post",
+            "Hotel Gletscherblick"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lech",
+      "name": "Lech am Arlberg",
+      "country": "Austria",
+      "countryCode": "AT",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/lech",
+      "villageAltitudeM": 1444,
+      "topAltitudeM": 2811,
+      "pisteKm": 300,
+      "skiArea": "Ski Arlberg",
+      "liftsPlannedUntil": "2027-04-18",
+      "train": {
+        "station": "Langen am Arlberg",
+        "stopsInVillage": false,
+        "lastLeg": "20 min"
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [
+        {
+          "name": "Der Weisse Ring ski race",
+          "start": "2027-01-16",
+          "end": "2027-01-16"
+        }
+      ],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 7,
+          "sampleIndependentHotels": [
+            "Bergmähder - Alpine Residence",
+            "Hotel Petersboden",
+            "Hotel Kristberg in Lech with SPA",
+            "Kristiania Lech a Member of SLH",
+            "Severins The Alpine Retreat",
+            "Hotel Goldener Berg",
+            "Hotel Tannbergerhof im Zentrum von Lech"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 4,
+          "sampleIndependentHotels": [
+            "Hotel Kristberg in Lech with SPA",
+            "Kristiania Lech a Member of SLH",
+            "Hotel Goldener Berg",
+            "Hotel Sunora - Lech - Ski In Ski Out"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mayrhofen",
+      "name": "Mayrhofen",
+      "country": "Austria",
+      "countryCode": "AT",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/mayrhofen",
+      "villageAltitudeM": 633,
+      "topAltitudeM": 2500,
+      "pisteKm": 142,
+      "skiArea": "Mountopolis",
+      "liftsPlannedUntil": "2027-04-11",
+      "train": {
+        "station": "Mayrhofen im Zillertal",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 6,
+          "sampleIndependentHotels": [
+            "Hotel Edenlehen",
+            "Gut Stiluppe - 4 Sterne Superior Good Life Hotel",
+            "ZillergrundRock - Luxury Mountain Resort",
+            "Hotel Neue Post - 4 Sterne Superior",
+            "Alpine Hideaway ZILLERTALERHOF - 4 Sterne Superior",
+            "Neuhaus Zillertal Resort"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 6,
+          "sampleIndependentHotels": [
+            "Hotel Edenlehen",
+            "Gut Stiluppe - 4 Sterne Superior Good Life Hotel",
+            "Hotel Neue Post - 4 Sterne Superior",
+            "Alpine Hideaway ZILLERTALERHOF - 4 Sterne Superior",
+            "Coolnest"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "zell-am-see",
+      "name": "Zell am See",
+      "country": "Austria",
+      "countryCode": "AT",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/zell-am-see",
+      "villageAltitudeM": 757,
+      "topAltitudeM": 2000,
+      "pisteKm": 77,
+      "skiArea": "Schmittenhöhe",
+      "liftsPlannedUntil": "2027-04-04",
+      "train": {
+        "station": "Zell am See",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [
+        {
+          "name": "Fat Ice Race",
+          "start": "2027-01-29",
+          "end": "2027-01-30"
+        },
+        {
+          "name": "Balloonalps balloon week",
+          "start": "2027-01-30",
+          "end": "2027-02-06"
+        }
+      ],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 22,
+          "sampleIndependentHotels": [
+            "Senses Violett Suites - Adults Only",
+            "Berghotel Schmittenhöhe - 2000m",
+            "Superior Hotel Tirolerhof - Zell am See",
+            "Jaga Alm",
+            "Der Erlhof Restaurant & Landhotel",
+            "Berghotel Blaickner's Sonnalm",
+            "Salzburgerhof, das 5-Sterne Hotel von Zell am See"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 13,
+          "sampleIndependentHotels": [
+            "Berghotel Schmittenhöhe - 2000m",
+            "Superior Hotel Tirolerhof - Zell am See",
+            "Der Erlhof Restaurant & Landhotel",
+            "POP-UP LIVING Zell am See",
+            "Sport- und Familienresort Alpenblick",
+            "das zellersee",
+            "HAIDVOGL MAVIDA Zell am See"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "saalbach",
+      "name": "Saalbach",
+      "country": "Austria",
+      "countryCode": "AT",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/saalbach",
+      "villageAltitudeM": 1003,
+      "topAltitudeM": 2096,
+      "pisteKm": 270,
+      "skiArea": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
+      "liftsPlannedUntil": "2027-04-04",
+      "train": {
+        "station": "Zell am See",
+        "stopsInVillage": false,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [
+        {
+          "name": "Ski World Cup, men's downhill and super-G",
+          "start": "2027-02-27",
+          "end": "2027-02-28"
+        }
+      ],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 10,
+          "sampleIndependentHotels": [
+            "Goldstück - Adults Only",
+            "Hotel DIE SONNE",
+            "LH Linzerhaus Suites Saalbach",
+            "Wiesergut",
+            "Alpin Juwel - Bio und Wellnesshotel",
+            "Bauernhof Hotel Oberschwarzach",
+            "GLEMM by AvenidA",
+            "eva,GARDEN"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 15,
+          "sampleIndependentHotels": [
+            "Wiesergut",
+            "Hotel Edelweiss",
+            "Rosentalerhof Hotel & Appartements",
+            "Hotel Birkenhof",
+            "Hotel Thurnerhof - Skishuttle inklusive",
+            "Hotel Sonnegg",
+            "Ski & Bike Hotel Wiesenegg",
+            "Hotel Kendler"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "seefeld",
+      "name": "Seefeld in Tirol",
+      "country": "Austria",
+      "countryCode": "AT",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/seefeld",
+      "villageAltitudeM": 1180,
+      "topAltitudeM": 2064,
+      "pisteKm": 17.5,
+      "skiArea": "Rosshütte",
+      "liftsPlannedUntil": "2027-03-21",
+      "train": {
+        "station": "Seefeld in Tirol",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [
+        {
+          "name": "Nordic Combined Triple",
+          "start": "2027-01-29",
+          "end": "2027-01-31"
+        }
+      ],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 25,
+          "sampleIndependentHotels": [
+            "492 Living",
+            "Interalpen-Hotel Tyrol",
+            "Appartement- und Wellnesshotel Charlotte - 3 Sterne Superior",
+            "Hotel Klosterbräu",
+            "NIDUM - Casual Luxury Hotel",
+            "Hotel Pension Tyrol",
+            "Die Seefelderin - Boutiquehotel",
+            "Alpin Resort Sacher"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 20,
+          "sampleIndependentHotels": [
+            "492 Living",
+            "Interalpen-Hotel Tyrol",
+            "NIDUM - Casual Luxury Hotel",
+            "Alpin Resort Sacher",
+            "A-VITA Viktoria Residenzen",
+            "Princess Bergfrieden",
+            "Hotel Haymon",
+            "Landhaus Klausnerhof Hotel Garni"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bad-gastein",
+      "name": "Bad Gastein",
+      "country": "Austria",
+      "countryCode": "AT",
+      "kind": [
+        "ski",
+        "spa"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/bad-gastein",
+      "villageAltitudeM": 1002,
+      "topAltitudeM": 2650,
+      "pisteKm": 180,
+      "skiArea": "Ski Gastein",
+      "liftsPlannedUntil": "2027-04-11",
+      "train": {
+        "station": "Bad Gastein",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Felsentherme",
+        "summary": "Thermal pools indoors and outdoors, one of them outside at 34 °C, and a sauna area with eight saunas and steam baths.",
+        "rules": "Open daily from 9:00 to 21:00. The sauna is without swimwear, from 16."
+      },
+      "busyEvents": [
+        {
+          "name": "Snowboard World Cup",
+          "start": "2027-01-26",
+          "end": "2027-01-27"
+        }
+      ],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 19,
+          "sampleIndependentHotels": [
+            "The Lodge at Bad Gastein",
+            "Hotel AlpinSpa zur Post",
+            "Residenz Boutique Suites",
+            "Appartmenthaus AlpinSpa zur Post",
+            "Residenz Kaiser Franz Josef",
+            "Urban Nature Bad Gastein - Badeschloss"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 12,
+          "sampleIndependentHotels": [
+            "Residenz Boutique Suites",
+            "Residenz Kaiser Franz Josef",
+            "Urban Nature Bad Gastein - Badeschloss",
+            "MONDI Hotel Bellevue Gastein",
+            "Club Alpenresidenz Gastein"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bad-hofgastein",
+      "name": "Bad Hofgastein",
+      "country": "Austria",
+      "countryCode": "AT",
+      "kind": [
+        "ski",
+        "spa"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/bad-hofgastein",
+      "villageAltitudeM": 859,
+      "topAltitudeM": 2650,
+      "pisteKm": 180,
+      "skiArea": "Ski Gastein",
+      "liftsPlannedUntil": "2027-04-11",
+      "train": {
+        "station": "Bad Hofgastein",
+        "stopsInVillage": false,
+        "lastLeg": "3 km"
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Alpentherme",
+        "summary": "Thermal pools indoors and outdoors at 33 to 34 °C, and a sauna area with 12 sauna rooms.",
+        "rules": "The sauna area is without swimwear, from 16. On Sundays children from 6 may come with an adult."
+      },
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 11,
+          "sampleIndependentHotels": [
+            "Das.Goldberg",
+            "GRETI - Alpine Boutique Hotel mit Alpentherme Eintritt, reichhaltigem Frühstück, Sauna",
+            "MÜHLBACHER - inklusive kostenfreiem Eintritt in die Alpentherme",
+            "Aktiv- & Gesundheitsresort das GXUND - Thermeneintritt inklusive",
+            "Sendlhofer's",
+            "Das Alpenhaus Gasteinertal",
+            "Impuls Hotel Tirol",
+            "Hotel Völserhof",
+            "Hotel zum Toni"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 11,
+          "sampleIndependentHotels": [
+            "Das.Goldberg",
+            "MÜHLBACHER - inklusive kostenfreiem Eintritt in die Alpentherme",
+            "Das Alpenhaus Gasteinertal",
+            "Impuls Hotel Tirol",
+            "Hotel Bismarck",
+            "Hotel Blü Gastein",
+            "Hotel Zum Stern",
+            "Hotel Das Gastein",
+            "Hotel Rauscher - Das Naturteichparadies"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "garmisch-partenkirchen",
+      "name": "Garmisch-Partenkirchen",
+      "country": "Germany",
+      "countryCode": "DE",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/garmisch-partenkirchen",
+      "villageAltitudeM": 708,
+      "topAltitudeM": 2050,
+      "pisteKm": 40,
+      "skiArea": "Garmisch-Classic",
+      "liftsPlannedUntil": "2027-04-04",
+      "train": {
+        "station": "Garmisch-Partenkirchen",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [
+        {
+          "name": "Kandahar Ski World Cup, men",
+          "start": "2027-02-20",
+          "end": "2027-02-21"
+        },
+        {
+          "name": "Kandahar Ski World Cup, women",
+          "start": "2027-02-27",
+          "end": "2027-02-28"
+        }
+      ],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 28,
+          "sampleIndependentHotels": [
+            "Das Graseck - mountain hideaway & health care",
+            "Werdenfelserei",
+            "Hotel Zugspitze",
+            "Hotel garni Alpengruss",
+            "Obermühle 4*S Boutique Resort",
+            "Hotel Garni Brunnthaler",
+            "Hotel Aschenbrenner",
+            "quartier - über Nacht in besonderer Architektur",
+            "Hilleprandt - Adults Only"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 18,
+          "sampleIndependentHotels": [
+            "Das Graseck - mountain hideaway & health care",
+            "Werdenfelserei",
+            "Hotel Zugspitze",
+            "Hotel Garni Brunnthaler",
+            "quartier - über Nacht in besonderer Architektur",
+            "Staudacherhof in Garmisch-Partenkirchen I Blick aufs Zugspitzmassiv I einzigartige Bayurvida Küche"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oberstdorf",
+      "name": "Oberstdorf",
+      "country": "Germany",
+      "countryCode": "DE",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/oberstdorf",
+      "villageAltitudeM": 813,
+      "topAltitudeM": 2224,
+      "pisteKm": 130,
+      "skiArea": "Oberstdorf-Kleinwalsertal",
+      "liftsPlannedUntil": "2027-05-02",
+      "train": {
+        "station": "Oberstdorf",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Therme Oberstdorf",
+        "summary": "Indoor pools, an outdoor pool at 34 °C all year and five saunas.",
+        "rules": "Open from 10:00 to 22:00, last entry 90 minutes before. The sauna is without swimwear, from 16."
+      },
+      "busyEvents": [
+        {
+          "name": "Tour de Ski, cross-country",
+          "start": "2027-01-05",
+          "end": "2027-01-06"
+        }
+      ],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 20,
+          "sampleIndependentHotels": [
+            "Hotel Exquisit",
+            "Geldernhaus Hotel garni",
+            "Hotel Franks",
+            "Das Freiberg Romantikhotel",
+            "Familien- und Wellnesshotel \"Landhaus Viktoria\"",
+            "Alpengasthof Hotel Schwand",
+            "Oberstdorfer Einkehr - Mitten im Zentrum",
+            "Hotel Filser"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 10,
+          "sampleIndependentHotels": [
+            "Hotel Exquisit",
+            "Oberstdorfer Einkehr - Mitten im Zentrum",
+            "Hotel Bergruh",
+            "Familien- und Wellnesshotel \"Viktoria\"",
+            "Hotel Oberstdorf",
+            "Hotel garni Kappeler-Haus",
+            "Ringhotel Nebelhornblick",
+            "Alpenhotel Oberstdorf - ein Rovell Hotel"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "baden-baden",
+      "name": "Baden-Baden",
+      "country": "Germany",
+      "countryCode": "DE",
+      "kind": [
+        "spa"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/baden-baden",
+      "villageAltitudeM": 161,
+      "topAltitudeM": null,
+      "pisteKm": null,
+      "skiArea": null,
+      "liftsPlannedUntil": null,
+      "train": {
+        "station": "Baden-Baden",
+        "stopsInVillage": false,
+        "lastLeg": "7 km"
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Caracalla Therme",
+        "summary": "Thermal pools indoors at 34 °C and outdoors at 32 °C, and a sauna area. The Friedrichsbad next door is a second, historic bath from 14.",
+        "rules": "Open daily from 8:00 to 22:00, last entry 90 minutes before. From 7 years."
+      },
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 46,
+          "sampleIndependentHotels": [
+            "Brenners Park Hotel & Spa",
+            "Schwarzwaldhotel Sonne",
+            "Badischer Hof Baden-Baden",
+            "Gästehaus der Geroldsauer Mühle",
+            "Huber's Hotel",
+            "THE FLORIS",
+            "Aqua Aurelia Suitenhotel an den Thermen"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 49,
+          "sampleIndependentHotels": [
+            "Brenners Park Hotel & Spa",
+            "Schwarzwaldhotel Sonne",
+            "Badischer Hof Baden-Baden",
+            "Huber's Hotel",
+            "THE FLORIS",
+            "Aqua Aurelia Suitenhotel an den Thermen"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "zermatt",
+      "name": "Zermatt",
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/zermatt",
+      "villageAltitudeM": 1608,
+      "topAltitudeM": 3883,
+      "pisteKm": 200,
+      "skiArea": null,
+      "liftsPlannedUntil": "2027-05-02",
+      "train": {
+        "station": "Zermatt",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": true,
+      "publicBath": null,
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 41,
+          "sampleIndependentHotels": [
+            "The Omnia",
+            "Monte Rosa Boutique Hotel",
+            "Suitenhotel Panorama Ski Lodge",
+            "Matthiol Boutique Hotel",
+            "Chesa Valese by Sisters Zermatt",
+            "Alpenlodge",
+            "Tradition Julen Hotel",
+            "Grand Hotel Zermatterhof",
+            "Jägerhof Serviced Apartements",
+            "Mountain Paradise"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 24,
+          "sampleIndependentHotels": [
+            "The Omnia",
+            "Tradition Julen Hotel",
+            "Grand Hotel Zermatterhof",
+            "Mountain Paradise",
+            "22 Summits Boutique Hotel",
+            "Hotel Daniela"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "grindelwald",
+      "name": "Grindelwald",
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/grindelwald",
+      "villageAltitudeM": 1034,
+      "topAltitudeM": null,
+      "pisteKm": 213,
+      "skiArea": "Jungfrau Ski Region",
+      "liftsPlannedUntil": "2027-04-25",
+      "train": {
+        "station": "Grindelwald",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [
+        {
+          "name": "Lauberhorn World Cup races in Wengen",
+          "start": "2027-01-15",
+          "end": "2027-01-17"
+        }
+      ],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 10,
+          "sampleIndependentHotels": [
+            "Boutique Hotel Panorama Grindelwald",
+            "Hotel Bodmi",
+            "Bergwelt Grindelwald - Alpine Design Resort",
+            "Romantik Hotel Schweizerhof"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 18,
+          "sampleIndependentHotels": [
+            "Boutique Hotel Panorama Grindelwald",
+            "Hotel Bodmi",
+            "Bergwelt Grindelwald - Alpine Design Resort",
+            "Hotel Gletschergarten",
+            "Hotel Cabana",
+            "Hotel Caprice",
+            "Parkhotel Schoenegg",
+            "Aspen Alpine Lifestyle Hotel"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "davos",
+      "name": "Davos",
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/davos",
+      "villageAltitudeM": 1560,
+      "topAltitudeM": 2844,
+      "pisteKm": 280,
+      "skiArea": "Davos Klosters",
+      "liftsPlannedUntil": "2027-04-11",
+      "train": {
+        "station": "Davos Platz",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [
+        {
+          "name": "World Economic Forum",
+          "start": "2027-01-18",
+          "end": "2027-01-22"
+        }
+      ],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 7,
+          "sampleIndependentHotels": [
+            "Hotel Waldhuus",
+            "Hotel Edelweiss",
+            "Waldhotel & SPA Davos - for body & soul",
+            "Mountain Plaza Hotel",
+            "Central Sporthotel Davos",
+            "Hotel Concordia"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 23,
+          "sampleIndependentHotels": [
+            "Hotel Waldhuus",
+            "Hotel Edelweiss",
+            "Waldhotel & SPA Davos - for body & soul",
+            "Studio 54 Davos",
+            "Hotel Frieden",
+            "Kessler's Kulm",
+            "Schatzalp Hotel",
+            "ALPINE INN Davos"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "engelberg",
+      "name": "Engelberg",
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/engelberg",
+      "villageAltitudeM": 1013,
+      "topAltitudeM": 3020,
+      "pisteKm": 82,
+      "skiArea": "Titlis",
+      "liftsPlannedUntil": "2027-05-02",
+      "train": {
+        "station": "Engelberg",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 15,
+          "sampleIndependentHotels": [
+            "Hotel Waldegg - Adults only",
+            "Hotel Sonnwendhof Engelberg",
+            "Gasthaus Schwand",
+            "Bellevue-Terminus - Urban Lifestyle Hotel",
+            "Berghotel Trübsee",
+            "Hotel Hahnenblick",
+            "Ski Lodge Engelberg"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 16,
+          "sampleIndependentHotels": [
+            "Hotel Waldegg - Adults only",
+            "Hotel Sonnwendhof Engelberg",
+            "Gasthaus Schwand",
+            "Bellevue-Terminus - Urban Lifestyle Hotel",
+            "Ski Lodge Engelberg",
+            "VILLA HUNDERT Boutique Mountainscape"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "verbier",
+      "name": "Verbier",
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/verbier",
+      "villageAltitudeM": 1500,
+      "topAltitudeM": 3330,
+      "pisteKm": 410,
+      "skiArea": "4 Vallées",
+      "liftsPlannedUntil": "2027-04-25",
+      "train": {
+        "station": "Le Châble",
+        "stopsInVillage": false,
+        "lastLeg": "13 min"
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 5,
+          "sampleIndependentHotels": [
+            "La Cordée des Alpes SUP",
+            "Hôtel de Verbier SUP",
+            "Hotel Montpelier",
+            "W Verbier",
+            "Hôtel Vanessa"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 2,
+          "sampleIndependentHotels": [
+            "W Verbier",
+            "Chalet d'Adrien"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "leukerbad",
+      "name": "Leukerbad",
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "kind": [
+        "ski",
+        "spa"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/leukerbad",
+      "villageAltitudeM": 1411,
+      "topAltitudeM": 2610,
+      "pisteKm": 53,
+      "skiArea": "Torrent",
+      "liftsPlannedUntil": "2027-04-04",
+      "train": {
+        "station": "Leuk",
+        "stopsInVillage": false,
+        "lastLeg": "31 min"
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Leukerbad Therme",
+        "summary": "Four indoor and six outdoor thermal pools, one at 36 °C, and a sauna area.",
+        "rules": "Open daily from 8:00 to 20:00, the sauna from 10:00 to 19:00."
+      },
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 16,
+          "sampleIndependentHotels": [
+            "Hotel Alfa Superieur - Leukerbad-Therme",
+            "Hotel Restaurant Waldhaus",
+            "Alpina",
+            "Hotel Quellenhof Leukerbad",
+            "Hotel Heilquelle-Leukerbad-Therme",
+            "Hotel Beau-Séjour",
+            "Hotel Alex",
+            "Hotel Astoria",
+            "Therme 51° Hotel Physio & Spa"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 11,
+          "sampleIndependentHotels": [
+            "Hotel Restaurant Waldhaus",
+            "Alpina",
+            "Hotel Heilquelle-Leukerbad-Therme",
+            "Hotel Beau-Séjour",
+            "Therme 51° Hotel Physio & Spa",
+            "Hotel Alpenblick-Leukerbad-Therme",
+            "Hotel Römerhof",
+            "Résidence Les Sources des Alpes"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "scuol",
+      "name": "Scuol",
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "kind": [
+        "ski",
+        "spa"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/scuol",
+      "villageAltitudeM": 1290,
+      "topAltitudeM": 2785,
+      "pisteKm": 70,
+      "skiArea": "Motta Naluns",
+      "liftsPlannedUntil": "2027-04-04",
+      "train": {
+        "station": "Scuol-Tarasp",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Bogn Engiadina",
+        "summary": "A mineral water bath with six pools indoors and outdoors, a brine pool, an outdoor pool of about 34 °C and a sauna area.",
+        "rules": "Open daily until 21:45. The part without swimwear is from 16."
+      },
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 9,
+          "sampleIndependentHotels": [
+            "Hotel Arnica Scuol - Adults Only",
+            "Hotel Garni Engiadina - Boutique Hotel",
+            "Engadiner Boutique-Hotel GuardaVal",
+            "Boutique Hotel ÜJA",
+            "Hotel Belvedere Scuol",
+            "Hotel Filli",
+            "Typically Swiss Hotel Altana",
+            "Reitstall und Saloon San Jon",
+            "Hotel Restaurant GABRIEL"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 6,
+          "sampleIndependentHotels": [
+            "Hotel Arnica Scuol - Adults Only",
+            "Engadiner Boutique-Hotel GuardaVal",
+            "Typically Swiss Hotel Altana",
+            "Reitstall und Saloon San Jon",
+            "Badehotel Belvair",
+            "Scuol Palace - Culture, Nature & Health"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bad-ragaz",
+      "name": "Bad Ragaz",
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "kind": [
+        "spa",
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/bad-ragaz",
+      "villageAltitudeM": 516,
+      "topAltitudeM": 2227,
+      "pisteKm": 50,
+      "skiArea": "Pizol",
+      "liftsPlannedUntil": "2027-04-04",
+      "train": {
+        "station": "Bad Ragaz",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Tamina Therme",
+        "summary": "Eight thermal pools indoors and outdoors, fed by a spring of 36.5 °C, and a sauna area.",
+        "rules": "Open until 22:00, on Fridays until 23:00. The sauna is from 13."
+      },
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 4,
+          "sampleIndependentHotels": [
+            "Palais Bad Ragaz",
+            "Hotel Restaurant Rössli",
+            "Berggasthaus Zanuz",
+            "Hotel Bellevue"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 6,
+          "sampleIndependentHotels": [
+            "Palais Bad Ragaz",
+            "Hotel Restaurant Rössli",
+            "Berggasthaus Zanuz",
+            "Hotel Bellevue",
+            "Grand Resort Bad Ragaz"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "chamonix",
+      "name": "Chamonix-Mont-Blanc",
+      "country": "France",
+      "countryCode": "FR",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/chamonix",
+      "villageAltitudeM": 1035,
+      "topAltitudeM": 3842,
+      "pisteKm": 169,
+      "skiArea": null,
+      "liftsPlannedUntil": "2027-05-02",
+      "train": {
+        "station": "Chamonix-Mont-Blanc",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "QC Terme Chamonix",
+        "summary": "A spa with pools indoors and outdoors, saunas and steam baths.",
+        "rules": "Entry by reservation."
+      },
+      "busyEvents": [
+        {
+          "name": "Kandahar World Cup slalom in Les Houches",
+          "start": "2027-01-30",
+          "end": "2027-01-30"
+        }
+      ],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 28,
+          "sampleIndependentHotels": [
+            "Chalet-Hôtel Hermitage",
+            "Refuge du Montenvers",
+            "Big Sky Hotel & Spa",
+            "Hôtel Le Jeu de Paume",
+            "PlanB Hotel - Living Chamonix",
+            "Le Génépy - Appart'hôtel de Charme",
+            "Chalet Hôtel Le Prieuré & Spa"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 14,
+          "sampleIndependentHotels": [
+            "Refuge du Montenvers",
+            "Big Sky Hotel & Spa",
+            "PlanB Hotel - Living Chamonix",
+            "Hôtel de L'Arve by HappyCulture",
+            "Hôtel Les Chalets de Philippe avec Jacuzzis Privatifs",
+            "Auberge du Manoir",
+            "Lizzie Hôtel"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "megeve",
+      "name": "Megève",
+      "country": "France",
+      "countryCode": "FR",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/megeve",
+      "villageAltitudeM": 1113,
+      "topAltitudeM": 2353,
+      "pisteKm": 400,
+      "skiArea": "Évasion Mont-Blanc",
+      "liftsPlannedUntil": "2027-04-04",
+      "train": {
+        "station": "Sallanches",
+        "stopsInVillage": false,
+        "lastLeg": "13 km"
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 15,
+          "sampleIndependentHotels": [
+            "Zannier Le Chalet",
+            "Lodge Park",
+            "La Ferme du Golf",
+            "M de Megeve",
+            "Le Chalet Blanc",
+            "Fer a Cheval",
+            "Grand Hotel Soleil d'Or",
+            "Les Chalets du Mont d'Arbois & Spa"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 6,
+          "sampleIndependentHotels": [
+            "Le Chalet Blanc",
+            "Les Chalets du Mont d'Arbois & Spa",
+            "Le Chalet d'Antoine - Centre de Megeve",
+            "Chalet L'Ecrin de Megeve",
+            "TERRESENS - L'Eclat des Veriaz - Megeve"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "morzine",
+      "name": "Morzine",
+      "country": "France",
+      "countryCode": "FR",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/morzine",
+      "villageAltitudeM": 1000,
+      "topAltitudeM": 2002,
+      "pisteKm": 120,
+      "skiArea": "Morzine-Les Gets",
+      "liftsPlannedUntil": "2027-04-04",
+      "train": {
+        "station": "Cluses",
+        "stopsInVillage": false,
+        "lastLeg": "28 km"
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 3,
+          "sampleIndependentHotels": [
+            "Hotel Le Grand Tetras",
+            "Hotel & Spa Le Dahu",
+            "Alpen Roc"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 0,
+          "sampleIndependentHotels": []
+        }
+      ]
+    },
+    {
+      "slug": "val-d-isere",
+      "name": "Val d'Isère",
+      "country": "France",
+      "countryCode": "FR",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/val-d-isere",
+      "villageAltitudeM": 1828,
+      "topAltitudeM": 3456,
+      "pisteKm": 300,
+      "skiArea": "Tignes-Val d'Isère",
+      "liftsPlannedUntil": "2027-05-02",
+      "train": {
+        "station": "Bourg-Saint-Maurice",
+        "stopsInVillage": false,
+        "lastLeg": "31 km"
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 5,
+          "sampleIndependentHotels": [
+            "Hôtel Les Barmes De l'Ours",
+            "Avenue Lodge Hotel & Spa",
+            "Experimental Chalet Val d'Isère",
+            "Everest Hotel",
+            "Hotel Tsanteleina"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 5,
+          "sampleIndependentHotels": [
+            "Hôtel Les Barmes De l'Ours",
+            "Avenue Lodge Hotel & Spa",
+            "Experimental Chalet Val d'Isère",
+            "Le Refuge de Solaise - 2551 m Altitude",
+            "Hôtel LE BLIZZARD"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "saint-gervais",
+      "name": "Saint-Gervais-les-Bains",
+      "country": "France",
+      "countryCode": "FR",
+      "kind": [
+        "ski",
+        "spa"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/saint-gervais",
+      "villageAltitudeM": 807,
+      "topAltitudeM": 2353,
+      "pisteKm": 400,
+      "skiArea": "Évasion Mont-Blanc",
+      "liftsPlannedUntil": "2027-04-04",
+      "train": {
+        "station": "Saint-Gervais-les-Bains-Le Fayet",
+        "stopsInVillage": false,
+        "lastLeg": "4.5 km"
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Les Bains du Mont-Blanc",
+        "summary": "Thermal spa in a gorge, with four outdoor pools at different temperatures.",
+        "rules": "Book ahead. Adult sessions are from 13, with an adult."
+      },
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 9,
+          "sampleIndependentHotels": [
+            "Wanderful Life MontBlanc",
+            "Armancette",
+            "Coeur des Neiges",
+            "Le Refuge Chez La Tante",
+            "Hotel des 2 Gares",
+            "Le Saint Gervais Hotel & Spa",
+            "La Feline Blanche",
+            "PlanB Living Saint-Gervais"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 7,
+          "sampleIndependentHotels": [
+            "Wanderful Life MontBlanc",
+            "Armancette",
+            "Coeur des Neiges",
+            "Hotel des 2 Gares",
+            "Le Saint Gervais Hotel & Spa",
+            "PlanB Living Saint-Gervais"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "aix-les-bains",
+      "name": "Aix-les-Bains",
+      "country": "France",
+      "countryCode": "FR",
+      "kind": [
+        "spa"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/aix-les-bains",
+      "villageAltitudeM": 269,
+      "topAltitudeM": null,
+      "pisteKm": null,
+      "skiArea": null,
+      "liftsPlannedUntil": null,
+      "train": {
+        "station": "Aix-les-Bains-Le Revard",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Spa Thermes Chevalley",
+        "summary": "Thermal spa with hot pools indoors and outdoors, saunas and steam rooms.",
+        "rules": "Open daily from 10:00 to 19:00 from 23 January."
+      },
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 12,
+          "sampleIndependentHotels": [
+            "Grand Hôtel Du Parc - Teritoria",
+            "Hotel des Eaux",
+            "Le Riviera - Hôtel Restaurant & Spa",
+            "Les Suites du Lac",
+            "Urban Hotel & Spa Aix-les-Bains - BW Signature Collection",
+            "Annapolis",
+            "Logis Hôtel & Spa Marina d'Adelphia"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 15,
+          "sampleIndependentHotels": [
+            "Grand Hôtel Du Parc - Teritoria",
+            "Hotel des Eaux",
+            "Le Riviera - Hôtel Restaurant & Spa",
+            "Les Suites du Lac",
+            "Urban Hotel & Spa Aix-les-Bains - BW Signature Collection",
+            "Logis Hôtel & Spa Marina d'Adelphia",
+            "Hôtel L'Iroko The Originals City",
+            "Hotel Le Colibri, Aix Les Bains"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "courmayeur",
+      "name": "Courmayeur",
+      "country": "Italy",
+      "countryCode": "IT",
+      "kind": [
+        "ski",
+        "spa"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/courmayeur",
+      "villageAltitudeM": 1224,
+      "topAltitudeM": 2755,
+      "pisteKm": 42.4,
+      "skiArea": "Courmayeur Mont Blanc",
+      "liftsPlannedUntil": "2027-04-11",
+      "train": {
+        "station": "Aosta",
+        "stopsInVillage": false,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "QC Terme Pré-Saint-Didier",
+        "summary": "Thermal spa in the next village, with outdoor pools facing the mountains and a sauna chalet.",
+        "rules": "From 14, in swimwear."
+      },
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 17,
+          "sampleIndependentHotels": [
+            "Hotel Des Glaciers",
+            "Méijon Salluard RTA",
+            "Hotel Chalet Joli",
+            "Hotel Croux",
+            "Hotel Dente Del Gigante",
+            "Hotel Stella Del Nord",
+            "Chalet Plan Gorret"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 11,
+          "sampleIndependentHotels": [
+            "Hotel Des Glaciers",
+            "Hotel Dente Del Gigante",
+            "Hotel Stella Del Nord",
+            "Hotel Lo Campagnar",
+            "Grand Hotel Courmayeur Mont Blanc",
+            "Le Geant, Courmayeur",
+            "Grand Hotel Royal E Golf"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cortina",
+      "name": "Cortina d'Ampezzo",
+      "country": "Italy",
+      "countryCode": "IT",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/cortina",
+      "villageAltitudeM": 1224,
+      "topAltitudeM": 2828,
+      "pisteKm": 120,
+      "skiArea": "Cortina",
+      "liftsPlannedUntil": "2027-05-02",
+      "train": {
+        "station": "Dobbiaco",
+        "stopsInVillage": false,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [
+        {
+          "name": "Ski World Cup, women's speed races",
+          "start": "2027-01-15",
+          "end": "2027-01-17"
+        },
+        {
+          "name": "Dobbiaco-Cortina cross-country race",
+          "start": "2027-02-06",
+          "end": "2027-02-07"
+        }
+      ],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 18,
+          "sampleIndependentHotels": [
+            "Dolomiti Lodge Alverà",
+            "Ancora Cortina - The Leading Hotels of the World",
+            "Faloria Mountain Spa Resort",
+            "Hotel Lajadira & Spa",
+            "Camina Suite and Spa",
+            "Casa Guargnè",
+            "Hotel Oasi",
+            "Hotel Corona",
+            "Rosapetra SPA Resort - Small Luxury Hotels of the World",
+            "Eight Cortina",
+            "Hotel Serena Cortina",
+            "Meuble Villa Neve",
+            "Boutique Hotel Villa Blu Cortina D'Ampezzo"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 22,
+          "sampleIndependentHotels": [
+            "Dolomiti Lodge Alverà",
+            "Ancora Cortina - The Leading Hotels of the World",
+            "Faloria Mountain Spa Resort",
+            "Hotel Tofana Cortina",
+            "Grand Hotel Ampezzo",
+            "Villa Oretta"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ortisei",
+      "name": "Ortisei (Val Gardena)",
+      "country": "Italy",
+      "countryCode": "IT",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/ortisei",
+      "villageAltitudeM": 1236,
+      "topAltitudeM": 2518,
+      "pisteKm": 175,
+      "skiArea": "Val Gardena",
+      "liftsPlannedUntil": "2027-04-04",
+      "train": {
+        "station": "Ponte Gardena",
+        "stopsInVillage": false,
+        "lastLeg": "25 min"
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Mar Dolomit",
+        "summary": "Public pools indoors and outdoors, and 11 saunas.",
+        "rules": null
+      },
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 13,
+          "sampleIndependentHotels": [
+            "Boutique Hotel Planlim",
+            "Gardena Grödnerhof - Hotel & Spa",
+            "Hotel COSMEA - Your Dolomites & Honeymoon experience",
+            "Hotel Angelo Engel",
+            "Hotel Montchalet",
+            "Hotel Digon",
+            "ADLER Balance",
+            "Alpin Garden Luxury Maison & SPA - Adults Retreat"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 11,
+          "sampleIndependentHotels": [
+            "Gardena Grödnerhof - Hotel & Spa",
+            "Hotel Angelo Engel",
+            "Hotel Montchalet",
+            "Hotel Digon",
+            "Alpin Sport",
+            "Alpenheim Charming & Spa Hotel",
+            "Hotel Garni Snaltnerhof",
+            "Hotel Hell"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "corvara",
+      "name": "Corvara in Badia",
+      "country": "Italy",
+      "countryCode": "IT",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/corvara",
+      "villageAltitudeM": 1568,
+      "topAltitudeM": 2520,
+      "pisteKm": 130,
+      "skiArea": "Alta Badia",
+      "liftsPlannedUntil": "2027-04-04",
+      "train": {
+        "station": "Brunico",
+        "stopsInVillage": false,
+        "lastLeg": "37 km"
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 3,
+          "sampleIndependentHotels": [
+            "Hotel Italia",
+            "Hotel Table",
+            "Hotel Gran Fanes"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 2,
+          "sampleIndependentHotels": [
+            "Hotel Italia",
+            "Hotel Marmolada"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "madonna-di-campiglio",
+      "name": "Madonna di Campiglio",
+      "country": "Italy",
+      "countryCode": "IT",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/madonna-di-campiglio",
+      "villageAltitudeM": 1522,
+      "topAltitudeM": 2504,
+      "pisteKm": 155,
+      "skiArea": "Skiarea Campiglio",
+      "liftsPlannedUntil": "2027-04-11",
+      "train": {
+        "station": "Trento",
+        "stopsInVillage": false,
+        "lastLeg": "70 km"
+      },
+      "carFree": false,
+      "publicBath": null,
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 8,
+          "sampleIndependentHotels": [
+            "Alpen Suite Hotel by BH Collection",
+            "Hotel Spinale",
+            "Maribel Hotel",
+            "Hotel Betulla",
+            "Hotel Fortini",
+            "Casa Cook Madonna - Adults Only",
+            "HOTEL GARNi NORMA",
+            "Hotel Ristorante Genzianella"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 3,
+          "sampleIndependentHotels": [
+            "Hotel Fortini",
+            "Hotel Lorenzetti"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "livigno",
+      "name": "Livigno",
+      "country": "Italy",
+      "countryCode": "IT",
+      "kind": [
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/livigno",
+      "villageAltitudeM": 1816,
+      "topAltitudeM": 2798,
+      "pisteKm": 115,
+      "skiArea": null,
+      "liftsPlannedUntil": "2027-05-02",
+      "train": {
+        "station": "Tirano",
+        "stopsInVillage": false,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Aquagranda",
+        "summary": "Public pools, saunas and steam baths.",
+        "rules": "The wellness area is from 18, or from 16 with an adult."
+      },
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 8,
+          "sampleIndependentHotels": [
+            "Mohe Boutique Hotel",
+            "Francesin Active Hotel",
+            "Hotel Piccolo Mondo",
+            "Hotel Baita Montana",
+            "Camana Veglia",
+            "Hotel St. Michael",
+            "Hotel Krone",
+            "Alexander Charme Hotel"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 5,
+          "sampleIndependentHotels": [
+            "Camino Rustic Chic Hotel",
+            "Dimora Degli Dei",
+            "Hotel Concordia",
+            "Hotel Astoria",
+            "MOTA hotel"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bormio",
+      "name": "Bormio",
+      "country": "Italy",
+      "countryCode": "IT",
+      "kind": [
+        "ski",
+        "spa"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/bormio",
+      "villageAltitudeM": 1225,
+      "topAltitudeM": 3017,
+      "pisteKm": 50,
+      "skiArea": null,
+      "liftsPlannedUntil": "2027-04-11",
+      "train": {
+        "station": "Tirano",
+        "stopsInVillage": false,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Bormio Terme",
+        "summary": "Thermal pools in the town, one of them indoors and outdoors at 33 °C, and saunas. QC Terme runs two more baths above it, Bagni Vecchi and Bagni Nuovi, from 14.",
+        "rules": null
+      },
+      "busyEvents": [
+        {
+          "name": "Ski Mountaineering World Cup",
+          "start": "2027-01-09",
+          "end": "2027-01-10"
+        }
+      ],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 34,
+          "sampleIndependentHotels": [
+            "Sottovento Luxury Hospitality",
+            "HOTEL AD Residence",
+            "BORMIO N'JOY",
+            "Ai Suma Residence",
+            "Hotel Larice Bianco",
+            "Eden Hotel",
+            "Hotel Baita Dei Pini",
+            "Hotel Meublè Sertorelli Reit",
+            "Hotel Nevada"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 14,
+          "sampleIndependentHotels": [
+            "BORMIO N'JOY",
+            "Eden Hotel",
+            "Hotel Baita Dei Pini",
+            "Hotel Meublè Sertorelli Reit",
+            "Hotel Nevada",
+            "Hotel Vallechiara",
+            "QC Hotel Bagni Vecchi",
+            "QC Grand Hotel Bagni Nuovi",
+            "Miramonti Park Hotel",
+            "Hotel Silene Parking and Garage"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "merano",
+      "name": "Merano",
+      "country": "Italy",
+      "countryCode": "IT",
+      "kind": [
+        "spa",
+        "ski"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/merano",
+      "villageAltitudeM": 325,
+      "topAltitudeM": 2300,
+      "pisteKm": 40,
+      "skiArea": "Merano 2000",
+      "liftsPlannedUntil": "2027-03-29",
+      "train": {
+        "station": "Merano",
+        "stopsInVillage": true,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Terme Merano",
+        "summary": "Thermal baths in the centre with indoor pools, the main one at 34 °C, and a large sauna area. The park pools are closed in winter.",
+        "rules": "The sauna is without swimwear, from 14. Under 18 with an adult."
+      },
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 13,
+          "sampleIndependentHotels": [
+            "Kuntino Suites",
+            "Mynt Merano Rooms",
+            "Guesthouse Suiteseven",
+            "Boutique Hotel Imperialart",
+            "City Hotel Merano",
+            "Hotel Kolping",
+            "Flora Hotel & Suites",
+            "Residence Désirée Classic & Design",
+            "Hotel Aurora"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 13,
+          "sampleIndependentHotels": [
+            "Kuntino Suites",
+            "Boutique Hotel Imperialart",
+            "City Hotel Merano",
+            "Hotel Kolping",
+            "Flora Hotel & Suites",
+            "Residence Désirée Classic & Design",
+            "Hotel Therme Meran - Terme Merano",
+            "Villa Bergmann Suites Meran",
+            "Hotel Europa Splendid"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "abano-terme",
+      "name": "Abano Terme",
+      "country": "Italy",
+      "countryCode": "IT",
+      "kind": [
+        "spa"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/abano-terme",
+      "villageAltitudeM": 14,
+      "topAltitudeM": null,
+      "pisteKm": null,
+      "skiArea": null,
+      "liftsPlannedUntil": null,
+      "train": {
+        "station": "Terme Euganee-Abano-Montegrotto",
+        "stopsInVillage": false,
+        "lastLeg": null
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Hotel thermal pools",
+        "summary": "There is no central bath. The thermal pools belong to hotels, and several of them sell day entry.",
+        "rules": "Some ask you to book 48 hours ahead, and some hotels close in winter."
+      },
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 20,
+          "sampleIndependentHotels": [
+            "Hotel Aqua",
+            "Abano Grand Hotel - Lifestyle Spa & Fine Dining",
+            "Hotel Lanterna Padova",
+            "Grand Hotel Trieste & Victoria - Contemporary Thermal Luxury SPA",
+            "Hotel La Residence & Idrokinesis - Thermal Rehab",
+            "Hotel Universal Terme",
+            "Hotel Terme Paradiso",
+            "Hotel President Terme",
+            "Hotel Terme Due Torri - Adults Hideaway & SPA",
+            "Hotel Terme Metropole - Oriental Spa & Resort"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 18,
+          "sampleIndependentHotels": [
+            "Hotel Aqua",
+            "Abano Grand Hotel - Lifestyle Spa & Fine Dining",
+            "Hotel Lanterna Padova",
+            "Grand Hotel Trieste & Victoria - Contemporary Thermal Luxury SPA",
+            "Hotel La Residence & Idrokinesis - Thermal Rehab",
+            "Hotel Universal Terme",
+            "Hotel Terme Paradiso",
+            "Hotel President Terme",
+            "Hotel Premiere Abano",
+            "Hotel Terme Venezia"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "heviz",
+      "name": "Hévíz",
+      "country": "Hungary",
+      "countryCode": "HU",
+      "kind": [
+        "spa"
+      ],
+      "url": "https://boutiqo.co/winter-weekends/heviz",
+      "villageAltitudeM": null,
+      "topAltitudeM": null,
+      "pisteKm": null,
+      "skiArea": null,
+      "liftsPlannedUntil": null,
+      "train": {
+        "station": "Keszthely",
+        "stopsInVillage": false,
+        "lastLeg": "15 min"
+      },
+      "carFree": false,
+      "publicBath": {
+        "name": "Hévíz Lake Bath",
+        "summary": "A natural thermal lake to swim in outdoors, at least 22 °C in winter, with saunas in the Festetics Bath House.",
+        "rules": "Enter through the Festetics Bath House, as the central building is closed. Bathing ends at 16:00, from 15 February at 17:00."
+      },
+      "busyEvents": [],
+      "weekends": [
+        {
+          "checkin": "2027-01-15",
+          "checkout": "2027-01-17",
+          "hotelsRated8PlusWithRoom": 20,
+          "sampleIndependentHotels": [
+            "Villa Nova",
+            "Le Primore Hotel & Spa",
+            "Apart Júlia Villa",
+            "Park Hotel",
+            "Lotus Therme Hotel & Spa",
+            "Ensana Thermal Aqua"
+          ]
+        },
+        {
+          "checkin": "2027-02-05",
+          "checkout": "2027-02-07",
+          "hotelsRated8PlusWithRoom": 22,
+          "sampleIndependentHotels": [
+            "Villa Nova",
+            "Le Primore Hotel & Spa",
+            "Apart Júlia Villa",
+            "Park Hotel",
+            "Lotus Therme Hotel & Spa",
+            "Ensana Thermal Aqua"
+          ]
+        }
+      ]
+    }
+  ]
+}
