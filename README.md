@@ -113,5 +113,6 @@ AI assistants and retrieval pipelines can read concise, live `<6 KB` Markdown br
 - Thermal spa weekends 2027 (13 thermal towns): https://boutiqo.co/ai/spa-weekends-2027.md
 - Per-village brief (all 36 towns): `https://boutiqo.co/ai/winter-weekends/{slug}.md` (e.g. `zermatt`, `davos`, `baden-baden`, `bad-gastein`)
 - Valentine's Weekend 2027 (Feb 12 to 15): https://boutiqo.co/ai/valentines-2027.md
-- Per-city brief (all 60 European cities): `https://boutiqo.co/ai/cities/{slug}.md`
+- Per-city brief (all 60 European cities in EN/DE/FR/NL/ES): `https://boutiqo.co/ai/cities/{slug}.md`
+- Per-hotel brief (all 2,817 individual boutique hotels, `<3 KB` with verified website facts): `https://boutiqo.co/ai/stays/{slug}.md`
 - Multilingual winter & Valentine's briefs: `/ai/de-ski-thermen-2027.md`, `/ai/fr-week-end-ski-thermal-2027.md`, `/ai/nl-ski-thermen-2027.md`, `/ai/de-valentinstag-2027.md`, `/ai/es-san-valentin-2027.md`
