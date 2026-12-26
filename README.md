@@ -2,6 +2,16 @@
 
 Open, zero-guesswork citation dataset of **165 curated small and boutique hotels across 33 European city-break destinations** for January and 2027 travel, maintained by [Boutiqo](https://boutiqo.co/winter?utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027).
 
+## Interactive 25-City European Hotel Weekend Cost Map (4 Languages)
+
+![What a hotel weekend costs on top of the room across 25 European cities](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/images/weekend-costs-europe-2027-wide-en.png)
+
+Two nights of hotel parking plus breakfast for two people ranges from **€264 in Copenhagen** and **€246 in London** down to **€100 in Budapest** and **€108 in Dublin** (medians across small hotels stating each price on their own website, converted at ECB reference rates of 24 Dec 2026):
+
+- **Interactive map & calculator:** [English](https://boutiqo.co/hotel-weekend-costs) · [Deutsch](https://boutiqo.co/de/hotelwochenende-kosten) · [Français](https://boutiqo.co/fr/cout-week-end-hotel) · [Nederlands](https://boutiqo.co/nl/kosten-hotelweekend)
+- **Direct CSV (42 cities with at least one median price):** [`hotel-weekend-costs.csv`](https://boutiqo.co/hotel-weekend-costs/data.csv)
+- **Shareable vertical maps (1000x1500 PNG):** [EN](https://boutiqo.co/hotel-weekend-costs/picture/tall-en) · [DE](https://boutiqo.co/hotel-weekend-costs/picture/tall-de) · [FR](https://boutiqo.co/hotel-weekend-costs/picture/tall-fr) · [NL](https://boutiqo.co/hotel-weekend-costs/picture/tall-nl)
+
 ## NEW (Dec 25, 2026): Alpine Ski & European Thermal Spa Weekends (Jan-Feb 2027)
 
 - **36 Alpine Ski Villages & Thermal Spa Towns · 360 Independent Hotels (8.0+)** checked live on Booking.com for single 2-night weekends (**15-17 Jan** and **5-7 Feb 2027**): see [ALPINE-SKI-SPA-WEEKENDS-2027.md](./ALPINE-SKI-SPA-WEEKENDS-2027.md)
