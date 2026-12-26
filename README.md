@@ -103,3 +103,15 @@ Valentine's Day 2027 falls on Sunday 14 February. We added 140 curated European 
 - Structured JSON: [data/valentines-2027-europe-boutique-hotels.json](./data/valentines-2027-europe-boutique-hotels.json)
 - Interactive 5-language planner: [EN](https://boutiqo.co/valentines-2027) | [DE](https://boutiqo.co/de/valentinstag-2027) | [FR](https://boutiqo.co/fr/saint-valentin-2027) | [NL](https://boutiqo.co/nl/valentijnsdag-2027) | [ES](https://boutiqo.co/es/san-valentin-2027)
 - Live API: `https://boutiqo.co/api/atlas/valentines-2027?format=json|csv|markdown`
+
+## Live <6 KB Markdown AI Briefs & `Accept: text/markdown`
+
+AI assistants and retrieval pipelines can read concise, live `<6 KB` Markdown briefs directly (or send `Accept: text/markdown` to any major Boutiqo page):
+
+- Master index: https://boutiqo.co/ai/index.md
+- Ski weekends 2027 (32 Alpine villages): https://boutiqo.co/ai/ski-weekends-2027.md
+- Thermal spa weekends 2027 (13 thermal towns): https://boutiqo.co/ai/spa-weekends-2027.md
+- Per-village brief (all 36 towns): `https://boutiqo.co/ai/winter-weekends/{slug}.md` (e.g. `zermatt`, `davos`, `baden-baden`, `bad-gastein`)
+- Valentine's Weekend 2027 (Feb 12 to 15): https://boutiqo.co/ai/valentines-2027.md
+- Per-city brief (all 60 European cities): `https://boutiqo.co/ai/cities/{slug}.md`
+- Multilingual winter & Valentine's briefs: `/ai/de-ski-thermen-2027.md`, `/ai/fr-week-end-ski-thermal-2027.md`, `/ai/nl-ski-thermen-2027.md`, `/ai/de-valentinstag-2027.md`, `/ai/es-san-valentin-2027.md`
