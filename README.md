@@ -2,6 +2,50 @@
 
 Open, zero-guesswork citation dataset of **165 curated small and boutique hotels across 33 European city-break destinations** for January and 2027 travel, maintained by [Boutiqo](https://boutiqo.co/winter?utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027).
 
+## Which European cities still have a hotel room under €150 on a January or Valentine's weekend 2027?
+
+Counted on Booking.com on **27 December 2026** in **30 cities**: hotels scored 8 or more by guests that had a room for two, and how many of those cost €150 a night or less. These are counts of hotels, never a price of one hotel. Rooms and prices change every day.
+
+- **22 to 24 January 2027, easiest at €150 or less:** Krakow 308 of 343, Nice 112 of 129, Porto 169 of 195, Prague 429 of 501, Budapest 236 of 295, Munich 238 of 299.
+- **22 to 24 January 2027, hardest:** Venice 11 of 161, Paris 115 of 1,201, Madrid 65 of 384, London 140 of 704.
+- **Valentine's weekend, 12 to 14 February 2027, easiest at €150 or less:** Krakow 276 of 321, Porto 161 of 192, Prague 413 of 504, Budapest 202 of 283, Athens 413 of 579, Brussels 98 of 143.
+- **Valentine's weekend, hardest:** Edinburgh 1 of 123, Barcelona 23 of 419, Paris 115 of 1,270, Venice 22 of 242.
+
+The same table with small hotels to check for those nights: [January 2027](https://boutiqo.co/january-2027#under-150) and [Valentine's weekend 2027](https://boutiqo.co/valentines-2027#under-150).
+
+| City | 22-24 Jan: hotels with a room | at €150 or less | 12-14 Feb: hotels with a room | at €150 or less |
+| --- | --- | --- | --- | --- |
+| Krakow | 343 | 308 | 321 | 276 |
+| Nice | 129 | 112 | 127 | 67 |
+| Porto | 195 | 169 | 192 | 161 |
+| Prague | 501 | 429 | 504 | 413 |
+| Budapest | 295 | 236 | 283 | 202 |
+| Munich | 299 | 238 | 268 | 180 |
+| Berlin | 386 | 306 | 364 | 237 |
+| Athens | 570 | 428 | 579 | 413 |
+| Granada | 117 | 87 | 112 | 46 |
+| Brussels | 142 | 104 | 143 | 98 |
+| Lisbon | 334 | 226 | 335 | 208 |
+| Stockholm | 124 | 83 | 129 | 83 |
+| Vienna | 350 | 234 | 352 | 239 |
+| Seville | 191 | 107 | 189 | 42 |
+| Florence | 332 | 183 | 315 | 108 |
+| Malaga | 113 | 61 | 112 | 43 |
+| Valencia | 151 | 69 | 154 | 60 |
+| Bruges | 60 | 27 | 73 | 10 |
+| Copenhagen | 101 | 44 | 101 | 45 |
+| Edinburgh | 134 | 58 | 123 | 1 |
+| Salzburg | 98 | 41 | 97 | 63 |
+| Rome | 660 | 260 | 587 | 126 |
+| Milan | 378 | 125 | 384 | 93 |
+| Barcelona | 432 | 138 | 419 | 23 |
+| Dublin | 132 | 40 | 137 | 20 |
+| Amsterdam | 263 | 72 | 269 | 60 |
+| London | 704 | 140 | 699 | 109 |
+| Madrid | 384 | 65 | 407 | 99 |
+| Paris | 1,201 | 115 | 1,270 | 115 |
+| Venice | 161 | 11 | 242 | 22 |
+
 ## Interactive 25-City European Hotel Weekend Cost Map (4 Languages)
 
 ![What a hotel weekend costs on top of the room across 25 European cities](https://raw.githubusercontent.com/founden-bot/small-hotels-europe-open-data/main/images/weekend-costs-europe-2027-wide-en.png)
