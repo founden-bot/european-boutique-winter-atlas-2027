@@ -1,0 +1,50 @@
+# Stedentrip in januari 2027: waar in Europa is een hotelkamer voor hoogstens € 150? (30 steden, 22 tot 24 januari)
+
+**Op 27 december 2026 telden we in 30 Europese steden hoeveel hotels van vrijdag 22 tot zondag 24 januari 2027 een kamer voor twee hebben, en hoeveel daarvan voor hoogstens € 150 per nacht.**
+
+- De meeste hotels met een vrije kamer: Parijs (1.201), Londen (704), Rome (660), Athene (570), Praag (501). De minste: Brugge (60), Salzburg (98), Kopenhagen (101), Málaga (113).
+- Voor hoogstens € 150 per nacht vind je het makkelijkst iets in: Krakau (308 van 343), Nice (112 van 129), Porto (169 van 195), Praag (429 van 501), Boedapest (236 van 295), München (238 van 299).
+- Voor € 150 is het het moeilijkst in: Venetië (11 van 161), Parijs (115 van 1.201), Madrid (65 van 384), Londen (140 van 704).
+
+Kleine hotels voor deze nachten, met een link naar de data (in het Engels): **https://boutiqo.co/january-2027**. In het Nederlands leidt elke stad in de tabel naar haar hotels.
+
+[English](https://github.com/founden-bot/european-boutique-winter-atlas-2027/releases/tag/v2027.01-january-weekend) | [Deutsch](JANUAR-2027.md) | [Español](ENERO-2027.md) | [Français](JANVIER-2027.md) | Nederlands
+
+| Stad | Hotels met een vrije kamer | Daarvan voor hoogstens € 150 per nacht | Wat er dat weekend nog meer is |
+|---|---:|---:|---|
+| [Krakau](https://boutiqo.co/nl/steden/krakau) | 343 | 308 |  |
+| [Nice](https://boutiqo.co/nl/steden/nice) | 129 | 112 |  |
+| [Porto](https://boutiqo.co/nl/steden/porto) | 195 | 169 |  |
+| [Praag](https://boutiqo.co/nl/steden/praag) | 501 | 429 |  |
+| [Boedapest](https://boutiqo.co/nl/steden/boedapest) | 295 | 236 |  |
+| [München](https://boutiqo.co/nl/steden/munchen) | 299 | 238 |  |
+| [Berlijn](https://boutiqo.co/nl/steden/berlijn) | 386 | 306 |  |
+| [Athene](https://boutiqo.co/nl/steden/athene) | 570 | 428 |  |
+| [Granada](https://boutiqo.co/nl/steden/granada) | 117 | 87 |  |
+| [Brussel](https://boutiqo.co/nl/steden/brussel) | 142 | 104 |  |
+| [Lissabon](https://boutiqo.co/nl/steden/lissabon) | 334 | 226 |  |
+| [Stockholm](https://boutiqo.co/nl/steden/stockholm) | 124 | 83 |  |
+| [Wenen](https://boutiqo.co/nl/steden/wenen) | 350 | 234 |  |
+| [Sevilla](https://boutiqo.co/nl/steden/sevilla) | 191 | 107 |  |
+| [Florence](https://boutiqo.co/nl/steden/florence) | 332 | 183 |  |
+| [Málaga](https://boutiqo.co/nl/steden/malaga) | 113 | 61 |  |
+| [Valencia](https://boutiqo.co/nl/steden/valencia) | 151 | 69 |  |
+| [Brugge](https://boutiqo.co/nl/steden/brugge) | 60 | 27 |  |
+| [Kopenhagen](https://boutiqo.co/nl/steden/kopenhagen) | 101 | 44 |  |
+| [Edinburgh](https://boutiqo.co/nl/steden/edinburgh) | 134 | 58 |  |
+| [Salzburg](https://boutiqo.co/nl/steden/salzburg) | 98 | 41 |  |
+| [Rome](https://boutiqo.co/nl/steden/rome) | 660 | 260 |  |
+| [Milaan](https://boutiqo.co/nl/steden/milaan) | 378 | 125 | Beurs Milano Home van 21 tot 24 januari |
+| [Barcelona](https://boutiqo.co/nl/steden/barcelona) | 432 | 138 |  |
+| [Dublin](https://boutiqo.co/nl/steden/dublin) | 132 | 40 |  |
+| [Amsterdam](https://boutiqo.co/nl/steden/amsterdam) | 263 | 72 |  |
+| [Londen](https://boutiqo.co/nl/steden/londen) | 704 | 140 |  |
+| [Madrid](https://boutiqo.co/nl/steden/madrid) | 384 | 65 | Reisbeurs FITUR van 20 tot 24 januari |
+| [Parijs](https://boutiqo.co/nl/steden/parijs) | 1.201 | 115 |  |
+| [Venetië](https://boutiqo.co/nl/steden/venetie) | 161 | 11 | Het carnaval van Venetië begint op zaterdag 23 januari |
+
+## Zo hebben we geteld
+
+Op 27 december 2026 openden we voor elke stad de resultaten van Booking.com: twee volwassenen, één kamer, 22 tot 24 januari 2027, alleen hotels, gastenscore 8 of hoger, één keer zonder grens en één keer met hoogstens € 150 per nacht. De aantallen zijn de totalen die daar stonden. Ze tellen hotels en noemen nooit de prijs van één hotel, en niets is geschat. Kamers en prijzen veranderen elke dag.
+
+Vrij te gebruiken met Boutiqo (https://boutiqo.co) als bron ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl)).
