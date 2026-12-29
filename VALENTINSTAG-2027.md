@@ -10,6 +10,8 @@ Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kl
 
 Kleine Hotels für diese Nächte, mit Link zu den Daten: **https://boutiqo.co/de/valentinstag-2027**. Zimmer mit eigenem Whirlpool oder eigener Sauna: https://boutiqo.co/de/hotels-mit-whirlpool-im-zimmer.
 
+**Zimmer und Preise von heute:** https://boutiqo.co/de/valentinstag-2027#prices zeigt auf einer Karte die Hotels, die für diese Nächte noch ein Zimmer haben, jeweils mit dem Preis von Booking.com. In der Tabelle hat jede Stadt ihren eigenen Link.
+
 [English](https://github.com/founden-bot/european-boutique-winter-atlas-2027/releases/tag/v2027.02-valentines) | Deutsch | [Español](SAN-VALENTIN-2027.md) | [Français](SAINT-VALENTIN-2027.md) | [Nederlands](VALENTIJNSDAG-2027.md)
 
 ## 119 Hotels, die am Valentinswochenende ein Zimmer frei hatten
@@ -51,38 +53,38 @@ Vom 23. bis 27. Dezember 2026 haben wir die Buchungsseiten von 127 Hotels für F
 - **[San Sebastián](https://boutiqo.co/de/staedte/san-sebastian):** [Hotel de Londres y de Inglaterra](https://boutiqo.co/de/hotels/hotel-de-londres-y-de-inglaterra-san-sebastian?checkin=2027-02-12&checkout=2027-02-14)
 - **[Verona](https://boutiqo.co/de/staedte/verona):** [VISTA Verona](https://boutiqo.co/de/hotels/vista-verona-verona?checkin=2027-02-12&checkout=2027-02-14)
 
-| Stadt | Hotels mit freiem Zimmer | Davon bis 150 € pro Nacht | Was an dem Wochenende noch los ist |
-|---|---:|---:|---|
-| [Krakau](https://boutiqo.co/de/staedte/krakau) | 321 | 276 |  |
-| [Porto](https://boutiqo.co/de/staedte/porto) | 192 | 161 |  |
-| [Prag](https://boutiqo.co/de/staedte/prag) | 504 | 413 |  |
-| [Budapest](https://boutiqo.co/de/staedte/budapest) | 283 | 202 |  |
-| [Athen](https://boutiqo.co/de/staedte/athen) | 579 | 413 |  |
-| [Brüssel](https://boutiqo.co/de/staedte/bruessel) | 143 | 98 |  |
-| [Wien](https://boutiqo.co/de/staedte/wien) | 352 | 239 |  |
-| [München](https://boutiqo.co/de/staedte/muenchen) | 268 | 180 |  |
-| [Berlin](https://boutiqo.co/de/staedte/berlin) | 364 | 237 |  |
-| [Salzburg](https://boutiqo.co/de/staedte/salzburg) | 97 | 63 |  |
-| [Stockholm](https://boutiqo.co/de/staedte/stockholm) | 129 | 83 |  |
-| [Lissabon](https://boutiqo.co/de/staedte/lissabon) | 335 | 208 |  |
-| [Nizza](https://boutiqo.co/de/staedte/nizza) | 127 | 67 | Karneval in Nizza vom 9. bis 28. Februar |
-| [Kopenhagen](https://boutiqo.co/de/staedte/kopenhagen) | 101 | 45 |  |
-| [Granada](https://boutiqo.co/de/staedte/granada) | 112 | 46 |  |
-| [Valencia](https://boutiqo.co/de/staedte/valencia) | 154 | 60 |  |
-| [Málaga](https://boutiqo.co/de/staedte/malaga) | 112 | 43 |  |
-| [Florenz](https://boutiqo.co/de/staedte/florenz) | 315 | 108 |  |
-| [Madrid](https://boutiqo.co/de/staedte/madrid) | 407 | 99 |  |
-| [Mailand](https://boutiqo.co/de/staedte/mailand) | 384 | 93 |  |
-| [Amsterdam](https://boutiqo.co/de/staedte/amsterdam) | 269 | 60 |  |
-| [Sevilla](https://boutiqo.co/de/staedte/sevilla) | 189 | 42 |  |
-| [Rom](https://boutiqo.co/de/staedte/rom) | 587 | 126 | Rugby: Italien gegen Irland am Samstag, 13. Februar |
-| [London](https://boutiqo.co/de/staedte/london) | 699 | 109 |  |
-| [Dublin](https://boutiqo.co/de/staedte/dublin) | 137 | 20 |  |
-| [Brügge](https://boutiqo.co/de/staedte/bruegge) | 73 | 10 |  |
-| [Venedig](https://boutiqo.co/de/staedte/venedig) | 242 | 22 |  |
-| [Paris](https://boutiqo.co/de/staedte/paris) | 1.270 | 115 |  |
-| [Barcelona](https://boutiqo.co/de/staedte/barcelona) | 419 | 23 | Halbmarathon von Barcelona am Sonntag, 14. Februar |
-| [Edinburgh](https://boutiqo.co/de/staedte/edinburgh) | 123 | 1 | Rugby: Schottland gegen Wales am Samstag, 13. Februar |
+| Stadt | Hotels mit freiem Zimmer | Davon bis 150 € pro Nacht | Was an dem Wochenende noch los ist | Heute |
+|---|---:|---:|---|---|
+| [Krakau](https://boutiqo.co/de/staedte/krakau) | 321 | 276 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-krakow) |
+| [Porto](https://boutiqo.co/de/staedte/porto) | 192 | 161 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-porto) |
+| [Prag](https://boutiqo.co/de/staedte/prag) | 504 | 413 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-prague) |
+| [Budapest](https://boutiqo.co/de/staedte/budapest) | 283 | 202 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-budapest) |
+| [Athen](https://boutiqo.co/de/staedte/athen) | 579 | 413 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-athens) |
+| [Brüssel](https://boutiqo.co/de/staedte/bruessel) | 143 | 98 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-brussels) |
+| [Wien](https://boutiqo.co/de/staedte/wien) | 352 | 239 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-vienna) |
+| [München](https://boutiqo.co/de/staedte/muenchen) | 268 | 180 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-munich) |
+| [Berlin](https://boutiqo.co/de/staedte/berlin) | 364 | 237 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-berlin) |
+| [Salzburg](https://boutiqo.co/de/staedte/salzburg) | 97 | 63 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-salzburg) |
+| [Stockholm](https://boutiqo.co/de/staedte/stockholm) | 129 | 83 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-stockholm) |
+| [Lissabon](https://boutiqo.co/de/staedte/lissabon) | 335 | 208 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-lisbon) |
+| [Nizza](https://boutiqo.co/de/staedte/nizza) | 127 | 67 | Karneval in Nizza vom 9. bis 28. Februar | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-nice) |
+| [Kopenhagen](https://boutiqo.co/de/staedte/kopenhagen) | 101 | 45 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-copenhagen) |
+| [Granada](https://boutiqo.co/de/staedte/granada) | 112 | 46 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-granada) |
+| [Valencia](https://boutiqo.co/de/staedte/valencia) | 154 | 60 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-valencia) |
+| [Málaga](https://boutiqo.co/de/staedte/malaga) | 112 | 43 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-malaga) |
+| [Florenz](https://boutiqo.co/de/staedte/florenz) | 315 | 108 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-florence) |
+| [Madrid](https://boutiqo.co/de/staedte/madrid) | 407 | 99 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-madrid) |
+| [Mailand](https://boutiqo.co/de/staedte/mailand) | 384 | 93 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-milan) |
+| [Amsterdam](https://boutiqo.co/de/staedte/amsterdam) | 269 | 60 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-amsterdam) |
+| [Sevilla](https://boutiqo.co/de/staedte/sevilla) | 189 | 42 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-seville) |
+| [Rom](https://boutiqo.co/de/staedte/rom) | 587 | 126 | Rugby: Italien gegen Irland am Samstag, 13. Februar | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-rome) |
+| [London](https://boutiqo.co/de/staedte/london) | 699 | 109 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-london) |
+| [Dublin](https://boutiqo.co/de/staedte/dublin) | 137 | 20 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-dublin) |
+| [Brügge](https://boutiqo.co/de/staedte/bruegge) | 73 | 10 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-bruges) |
+| [Venedig](https://boutiqo.co/de/staedte/venedig) | 242 | 22 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-venice) |
+| [Paris](https://boutiqo.co/de/staedte/paris) | 1.270 | 115 |  | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-paris) |
+| [Barcelona](https://boutiqo.co/de/staedte/barcelona) | 419 | 23 | Halbmarathon von Barcelona am Sonntag, 14. Februar | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-barcelona) |
+| [Edinburgh](https://boutiqo.co/de/staedte/edinburgh) | 123 | 1 | Rugby: Schottland gegen Wales am Samstag, 13. Februar | [Zimmer und Preise](https://boutiqo.co/de/valentinstag-2027#prices-edinburgh) |
 
 ## So haben wir gezählt
 
