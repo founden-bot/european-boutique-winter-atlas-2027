@@ -10,6 +10,8 @@ Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hot
 
 Kleine hotels voor deze nachten, met een link naar de data: **https://boutiqo.co/nl/valentijnsdag-2027**. Kamers met een eigen jacuzzi of sauna: https://boutiqo.co/nl/hotels-met-jacuzzi-op-de-kamer.
 
+**Kamers en prijzen van vandaag:** https://boutiqo.co/nl/valentijnsdag-2027#prices opent een kaart met de hotels die voor deze nachten nog een kamer hebben, elk met de prijs van Booking.com. In de tabel heeft elke stad een eigen link.
+
 [English](https://github.com/founden-bot/european-boutique-winter-atlas-2027/releases/tag/v2027.02-valentines) | [Deutsch](VALENTINSTAG-2027.md) | [Español](SAN-VALENTIN-2027.md) | [Français](SAINT-VALENTIN-2027.md) | Nederlands
 
 ## 119 hotels die in het valentijnsweekend een kamer vrij hadden
@@ -51,38 +53,38 @@ Van 23 tot en met 27 december 2026 openden we de boekingspagina's van 127 hotels
 - **[San Sebastián](https://boutiqo.co/nl/steden/san-sebastian):** [Hotel de Londres y de Inglaterra](https://boutiqo.co/nl/hotels/hotel-de-londres-y-de-inglaterra-san-sebastian?checkin=2027-02-12&checkout=2027-02-14)
 - **[Verona](https://boutiqo.co/nl/steden/verona):** [VISTA Verona](https://boutiqo.co/nl/hotels/vista-verona-verona?checkin=2027-02-12&checkout=2027-02-14)
 
-| Stad | Hotels met een vrije kamer | Daarvan voor hoogstens € 150 per nacht | Wat er dat weekend nog meer is |
-|---|---:|---:|---|
-| [Krakau](https://boutiqo.co/nl/steden/krakau) | 321 | 276 |  |
-| [Porto](https://boutiqo.co/nl/steden/porto) | 192 | 161 |  |
-| [Praag](https://boutiqo.co/nl/steden/praag) | 504 | 413 |  |
-| [Boedapest](https://boutiqo.co/nl/steden/boedapest) | 283 | 202 |  |
-| [Athene](https://boutiqo.co/nl/steden/athene) | 579 | 413 |  |
-| [Brussel](https://boutiqo.co/nl/steden/brussel) | 143 | 98 |  |
-| [Wenen](https://boutiqo.co/nl/steden/wenen) | 352 | 239 |  |
-| [München](https://boutiqo.co/nl/steden/munchen) | 268 | 180 |  |
-| [Berlijn](https://boutiqo.co/nl/steden/berlijn) | 364 | 237 |  |
-| [Salzburg](https://boutiqo.co/nl/steden/salzburg) | 97 | 63 |  |
-| [Stockholm](https://boutiqo.co/nl/steden/stockholm) | 129 | 83 |  |
-| [Lissabon](https://boutiqo.co/nl/steden/lissabon) | 335 | 208 |  |
-| [Nice](https://boutiqo.co/nl/steden/nice) | 127 | 67 | Carnaval van Nice, 9 tot 28 februari |
-| [Kopenhagen](https://boutiqo.co/nl/steden/kopenhagen) | 101 | 45 |  |
-| [Granada](https://boutiqo.co/nl/steden/granada) | 112 | 46 |  |
-| [Valencia](https://boutiqo.co/nl/steden/valencia) | 154 | 60 |  |
-| [Málaga](https://boutiqo.co/nl/steden/malaga) | 112 | 43 |  |
-| [Florence](https://boutiqo.co/nl/steden/florence) | 315 | 108 |  |
-| [Madrid](https://boutiqo.co/nl/steden/madrid) | 407 | 99 |  |
-| [Milaan](https://boutiqo.co/nl/steden/milaan) | 384 | 93 |  |
-| [Amsterdam](https://boutiqo.co/nl/steden/amsterdam) | 269 | 60 |  |
-| [Sevilla](https://boutiqo.co/nl/steden/sevilla) | 189 | 42 |  |
-| [Rome](https://boutiqo.co/nl/steden/rome) | 587 | 126 | Rugby: Italië tegen Ierland op zaterdag 13 februari |
-| [Londen](https://boutiqo.co/nl/steden/londen) | 699 | 109 |  |
-| [Dublin](https://boutiqo.co/nl/steden/dublin) | 137 | 20 |  |
-| [Brugge](https://boutiqo.co/nl/steden/brugge) | 73 | 10 |  |
-| [Venetië](https://boutiqo.co/nl/steden/venetie) | 242 | 22 |  |
-| [Parijs](https://boutiqo.co/nl/steden/parijs) | 1.270 | 115 |  |
-| [Barcelona](https://boutiqo.co/nl/steden/barcelona) | 419 | 23 | Halve marathon van Barcelona op zondag 14 februari |
-| [Edinburgh](https://boutiqo.co/nl/steden/edinburgh) | 123 | 1 | Rugby: Schotland tegen Wales op zaterdag 13 februari |
+| Stad | Hotels met een vrije kamer | Daarvan voor hoogstens € 150 per nacht | Wat er dat weekend nog meer is | Vandaag |
+|---|---:|---:|---|---|
+| [Krakau](https://boutiqo.co/nl/steden/krakau) | 321 | 276 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-krakow) |
+| [Porto](https://boutiqo.co/nl/steden/porto) | 192 | 161 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-porto) |
+| [Praag](https://boutiqo.co/nl/steden/praag) | 504 | 413 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-prague) |
+| [Boedapest](https://boutiqo.co/nl/steden/boedapest) | 283 | 202 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-budapest) |
+| [Athene](https://boutiqo.co/nl/steden/athene) | 579 | 413 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-athens) |
+| [Brussel](https://boutiqo.co/nl/steden/brussel) | 143 | 98 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-brussels) |
+| [Wenen](https://boutiqo.co/nl/steden/wenen) | 352 | 239 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-vienna) |
+| [München](https://boutiqo.co/nl/steden/munchen) | 268 | 180 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-munich) |
+| [Berlijn](https://boutiqo.co/nl/steden/berlijn) | 364 | 237 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-berlin) |
+| [Salzburg](https://boutiqo.co/nl/steden/salzburg) | 97 | 63 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-salzburg) |
+| [Stockholm](https://boutiqo.co/nl/steden/stockholm) | 129 | 83 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-stockholm) |
+| [Lissabon](https://boutiqo.co/nl/steden/lissabon) | 335 | 208 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-lisbon) |
+| [Nice](https://boutiqo.co/nl/steden/nice) | 127 | 67 | Carnaval van Nice, 9 tot 28 februari | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-nice) |
+| [Kopenhagen](https://boutiqo.co/nl/steden/kopenhagen) | 101 | 45 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-copenhagen) |
+| [Granada](https://boutiqo.co/nl/steden/granada) | 112 | 46 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-granada) |
+| [Valencia](https://boutiqo.co/nl/steden/valencia) | 154 | 60 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-valencia) |
+| [Málaga](https://boutiqo.co/nl/steden/malaga) | 112 | 43 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-malaga) |
+| [Florence](https://boutiqo.co/nl/steden/florence) | 315 | 108 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-florence) |
+| [Madrid](https://boutiqo.co/nl/steden/madrid) | 407 | 99 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-madrid) |
+| [Milaan](https://boutiqo.co/nl/steden/milaan) | 384 | 93 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-milan) |
+| [Amsterdam](https://boutiqo.co/nl/steden/amsterdam) | 269 | 60 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-amsterdam) |
+| [Sevilla](https://boutiqo.co/nl/steden/sevilla) | 189 | 42 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-seville) |
+| [Rome](https://boutiqo.co/nl/steden/rome) | 587 | 126 | Rugby: Italië tegen Ierland op zaterdag 13 februari | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-rome) |
+| [Londen](https://boutiqo.co/nl/steden/londen) | 699 | 109 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-london) |
+| [Dublin](https://boutiqo.co/nl/steden/dublin) | 137 | 20 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-dublin) |
+| [Brugge](https://boutiqo.co/nl/steden/brugge) | 73 | 10 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-bruges) |
+| [Venetië](https://boutiqo.co/nl/steden/venetie) | 242 | 22 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-venice) |
+| [Parijs](https://boutiqo.co/nl/steden/parijs) | 1.270 | 115 |  | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-paris) |
+| [Barcelona](https://boutiqo.co/nl/steden/barcelona) | 419 | 23 | Halve marathon van Barcelona op zondag 14 februari | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-barcelona) |
+| [Edinburgh](https://boutiqo.co/nl/steden/edinburgh) | 123 | 1 | Rugby: Schotland tegen Wales op zaterdag 13 februari | [kamers en prijzen](https://boutiqo.co/nl/valentijnsdag-2027#prices-edinburgh) |
 
 ## Zo hebben we geteld
 
