@@ -2,6 +2,8 @@
 
 **Le 25 décembre 2026, nous avons trouvé une chambre pour deux adultes du 15 au 17 janvier dans 32 des 32 stations étudiées.** Le tableau indique le nombre d’hôtels qui proposaient deux nuits. Vérifiez les disponibilités pour vos dates.
 
+Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
+
 - Le plus d'hôtels avec une chambre du 15 au 17 janvier : Zermatt (41), Bormio (34), Chamonix-Mont-Blanc (28), Garmisch-Partenkirchen (28), Seefeld in Tirol (25).
 - Du 5 au 7 février : Zermatt (24), Davos (23), Cortina d'Ampezzo (22), Seefeld in Tirol (20), Garmisch-Partenkirchen (18).
 - Le train s'arrête dans la station même : Zermatt, Chamonix-Mont-Blanc, Garmisch-Partenkirchen, Seefeld in Tirol, Zell am See, Oberstdorf, Bad Gastein, Kitzbühel.
