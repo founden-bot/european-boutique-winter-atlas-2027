@@ -2,6 +2,8 @@
 
 **Am 25. Dezember 2026 fanden wir in 32 von 32 Skiorten ein Zimmer für zwei Erwachsene vom 15. bis 17. Januar.** Die Tabelle zeigt, wie viele Hotels zwei Nächte anboten. Prüfen Sie die aktuelle Verfügbarkeit für Ihren Reisetermin.
 
+Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
+
 - Die meisten Hotels mit Zimmer für den 15. bis 17. Januar: Zermatt (41), Bormio (34), Chamonix-Mont-Blanc (28), Garmisch-Partenkirchen (28), Seefeld in Tirol (25).
 - Für den 5. bis 7. Februar: Zermatt (24), Davos (23), Cortina d'Ampezzo (22), Seefeld in Tirol (20), Garmisch-Partenkirchen (18).
 - Der Zug hält im Ort selbst in Zermatt, Chamonix-Mont-Blanc, Garmisch-Partenkirchen, Seefeld in Tirol, Zell am See, Oberstdorf, Bad Gastein, Kitzbühel.
