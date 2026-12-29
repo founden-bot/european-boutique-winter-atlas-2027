@@ -2,6 +2,8 @@
 
 **From 23 to 27 December 2026 we opened the booking pages of 127 hotels for Friday 12 to Sunday 14 February 2027, two adults and one room. 119 in 34 cities had a room, and in 46 of them a room with its own hot tub, sauna, steam bath or pool was open. The links open these dates.**
 
+Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Europe, from its own checks. How we checked is at the end.
+
 Compare them for your own dates: **https://boutiqo.co/valentines-2027** ([Deutsch](https://boutiqo.co/de/valentinstag-2027), [Français](https://boutiqo.co/fr/saint-valentin-2027), [Nederlands](https://boutiqo.co/nl/valentijnsdag-2027), [Español](https://boutiqo.co/es/san-valentin-2027)).
 
 ## Hotels that had a room, by city
