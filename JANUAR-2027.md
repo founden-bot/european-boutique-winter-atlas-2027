@@ -2,6 +2,8 @@
 
 **Am 27. Dezember 2026 haben wir in 30 europäischen Städten gezählt, wie viele Hotels von Freitag, 22., bis Sonntag, 24. Januar 2027 ein Zimmer für zwei haben, und wie viele davon höchstens 150 € pro Nacht kosten.**
 
+Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
+
 - Die meisten Hotels mit freiem Zimmer: Paris (1.201), London (704), Rom (660), Athen (570), Prag (501). Die wenigsten: Brügge (60), Salzburg (98), Kopenhagen (101), Málaga (113).
 - Für höchstens 150 € pro Nacht findet man am leichtesten etwas in: Krakau (308 von 343), Nizza (112 von 129), Porto (169 von 195), Prag (429 von 501), Budapest (236 von 295), München (238 von 299).
 - Am schwersten ist es für 150 € in: Venedig (11 von 161), Paris (115 von 1.201), Madrid (65 von 384), London (140 von 704).
