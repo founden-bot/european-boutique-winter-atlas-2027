@@ -2,6 +2,8 @@
 
 **Ja, es gibt noch Zimmer. Am 27. Dezember 2026 haben wir in 30 europäischen Städten gezählt, wie viele Hotels von Freitag, 12., bis Sonntag, 14. Februar 2027 noch ein Zimmer für zwei haben.**
 
+Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
+
 - Die meisten Hotels mit freiem Zimmer: Paris (1.270), London (699), Rom (587), Athen (579), Prag (504). Die wenigsten: Brügge (73), Salzburg (97), Kopenhagen (101), Málaga (112).
 - Für höchstens 150 € pro Nacht findet man am leichtesten etwas in: Krakau (276 von 321), Porto (161 von 192), Prag (413 von 504), Budapest (202 von 283), Athen (413 von 579), Brüssel (98 von 143).
 - Am schwersten ist es für 150 € in: Edinburgh (1 von 123), Barcelona (23 von 419), Paris (115 von 1.270), Venedig (22 von 242).
