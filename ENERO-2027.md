@@ -2,6 +2,8 @@
 
 **El 27 de diciembre de 2026 contamos en 30 ciudades europeas cuántos hoteles tenían una habitación para dos del viernes 22 al domingo 24 de enero de 2027, y cuántos de ellos por 150 € la noche o menos.**
 
+Lista elaborada por Boutiqo (https://boutiqo.co), un comparador de hoteles pequeños en Europa, a partir de sus propias comprobaciones. Al final explicamos cómo lo miramos.
+
 - Más hoteles con habitación libre: París (1.201), Londres (704), Roma (660), Atenas (570), Praga (501). Menos: Brujas (60), Salzburgo (98), Copenhague (101), Málaga (113).
 - Por 150 € la noche o menos es más fácil en: Cracovia (308 de 343), Niza (112 de 129), Oporto (169 de 195), Praga (429 de 501), Budapest (236 de 295), Múnich (238 de 299).
 - Por 150 € es más difícil en: Venecia (11 de 161), París (115 de 1.201), Madrid (65 de 384), Londres (140 de 704).
