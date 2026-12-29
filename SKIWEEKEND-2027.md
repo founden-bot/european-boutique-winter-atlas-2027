@@ -2,6 +2,8 @@
 
 **Op 25 december 2026 vonden we in 32 van de 32 skidorpen een kamer voor twee volwassenen van 15 tot 17 januari.** De tabel toont hoeveel hotels een verblijf van twee nachten aanboden. Controleer de beschikbaarheid voor uw reisdata.
 
+Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hotels in Europa, op basis van eigen controles. Hoe we hebben gekeken, staat onderaan.
+
 - De meeste hotels met een kamer voor 15 tot 17 januari: Zermatt (41), Bormio (34), Chamonix-Mont-Blanc (28), Garmisch-Partenkirchen (28), Seefeld in Tirol (25).
 - Voor 5 tot 7 februari: Zermatt (24), Davos (23), Cortina d'Ampezzo (22), Seefeld in Tirol (20), Garmisch-Partenkirchen (18).
 - De trein stopt in het dorp zelf in Zermatt, Chamonix-Mont-Blanc, Garmisch-Partenkirchen, Seefeld in Tirol, Zell am See, Oberstdorf, Bad Gastein, Kitzbühel.
