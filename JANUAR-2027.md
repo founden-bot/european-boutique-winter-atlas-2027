@@ -10,40 +10,42 @@ Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kl
 
 Kleine Hotels für diese Nächte, mit Link zu den Daten (auf Englisch): **https://boutiqo.co/january-2027**. Auf Deutsch führt jede Stadt in der Tabelle zu ihren Hotels.
 
+**Zimmer und Preise von heute:** https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices (auf Englisch) zeigt auf einer Karte die Hotels, die für diese Nächte noch ein Zimmer haben, jeweils mit dem Preis von Booking.com. In der Tabelle hat jede Stadt ihren eigenen Link.
+
 [English](https://github.com/founden-bot/european-boutique-winter-atlas-2027/releases/tag/v2027.01-january-weekend) | Deutsch | [Español](ENERO-2027.md) | [Français](JANVIER-2027.md) | [Nederlands](JANUARI-2027.md)
 
-| Stadt | Hotels mit freiem Zimmer | Davon bis 150 € pro Nacht | Was an dem Wochenende noch los ist |
-|---|---:|---:|---|
-| [Krakau](https://boutiqo.co/de/staedte/krakau) | 343 | 308 |  |
-| [Nizza](https://boutiqo.co/de/staedte/nizza) | 129 | 112 |  |
-| [Porto](https://boutiqo.co/de/staedte/porto) | 195 | 169 |  |
-| [Prag](https://boutiqo.co/de/staedte/prag) | 501 | 429 |  |
-| [Budapest](https://boutiqo.co/de/staedte/budapest) | 295 | 236 |  |
-| [München](https://boutiqo.co/de/staedte/muenchen) | 299 | 238 |  |
-| [Berlin](https://boutiqo.co/de/staedte/berlin) | 386 | 306 |  |
-| [Athen](https://boutiqo.co/de/staedte/athen) | 570 | 428 |  |
-| [Granada](https://boutiqo.co/de/staedte/granada) | 117 | 87 |  |
-| [Brüssel](https://boutiqo.co/de/staedte/bruessel) | 142 | 104 |  |
-| [Lissabon](https://boutiqo.co/de/staedte/lissabon) | 334 | 226 |  |
-| [Stockholm](https://boutiqo.co/de/staedte/stockholm) | 124 | 83 |  |
-| [Wien](https://boutiqo.co/de/staedte/wien) | 350 | 234 |  |
-| [Sevilla](https://boutiqo.co/de/staedte/sevilla) | 191 | 107 |  |
-| [Florenz](https://boutiqo.co/de/staedte/florenz) | 332 | 183 |  |
-| [Málaga](https://boutiqo.co/de/staedte/malaga) | 113 | 61 |  |
-| [Valencia](https://boutiqo.co/de/staedte/valencia) | 151 | 69 |  |
-| [Brügge](https://boutiqo.co/de/staedte/bruegge) | 60 | 27 |  |
-| [Kopenhagen](https://boutiqo.co/de/staedte/kopenhagen) | 101 | 44 |  |
-| [Edinburgh](https://boutiqo.co/de/staedte/edinburgh) | 134 | 58 |  |
-| [Salzburg](https://boutiqo.co/de/staedte/salzburg) | 98 | 41 |  |
-| [Rom](https://boutiqo.co/de/staedte/rom) | 660 | 260 |  |
-| [Mailand](https://boutiqo.co/de/staedte/mailand) | 378 | 125 | Messe Milano Home vom 21. bis 24. Januar |
-| [Barcelona](https://boutiqo.co/de/staedte/barcelona) | 432 | 138 |  |
-| [Dublin](https://boutiqo.co/de/staedte/dublin) | 132 | 40 |  |
-| [Amsterdam](https://boutiqo.co/de/staedte/amsterdam) | 263 | 72 |  |
-| [London](https://boutiqo.co/de/staedte/london) | 704 | 140 |  |
-| [Madrid](https://boutiqo.co/de/staedte/madrid) | 384 | 65 | Reisemesse FITUR vom 20. bis 24. Januar |
-| [Paris](https://boutiqo.co/de/staedte/paris) | 1.201 | 115 |  |
-| [Venedig](https://boutiqo.co/de/staedte/venedig) | 161 | 11 | Der Karneval in Venedig beginnt am Samstag, 23. Januar |
+| Stadt | Hotels mit freiem Zimmer | Davon bis 150 € pro Nacht | Was an dem Wochenende noch los ist | Heute (auf Englisch) |
+|---|---:|---:|---|---|
+| [Krakau](https://boutiqo.co/de/staedte/krakau) | 343 | 308 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-krakow) |
+| [Nizza](https://boutiqo.co/de/staedte/nizza) | 129 | 112 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-nice) |
+| [Porto](https://boutiqo.co/de/staedte/porto) | 195 | 169 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-porto) |
+| [Prag](https://boutiqo.co/de/staedte/prag) | 501 | 429 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-prague) |
+| [Budapest](https://boutiqo.co/de/staedte/budapest) | 295 | 236 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-budapest) |
+| [München](https://boutiqo.co/de/staedte/muenchen) | 299 | 238 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-munich) |
+| [Berlin](https://boutiqo.co/de/staedte/berlin) | 386 | 306 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-berlin) |
+| [Athen](https://boutiqo.co/de/staedte/athen) | 570 | 428 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-athens) |
+| [Granada](https://boutiqo.co/de/staedte/granada) | 117 | 87 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-granada) |
+| [Brüssel](https://boutiqo.co/de/staedte/bruessel) | 142 | 104 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-brussels) |
+| [Lissabon](https://boutiqo.co/de/staedte/lissabon) | 334 | 226 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-lisbon) |
+| [Stockholm](https://boutiqo.co/de/staedte/stockholm) | 124 | 83 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-stockholm) |
+| [Wien](https://boutiqo.co/de/staedte/wien) | 350 | 234 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-vienna) |
+| [Sevilla](https://boutiqo.co/de/staedte/sevilla) | 191 | 107 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-seville) |
+| [Florenz](https://boutiqo.co/de/staedte/florenz) | 332 | 183 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-florence) |
+| [Málaga](https://boutiqo.co/de/staedte/malaga) | 113 | 61 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-malaga) |
+| [Valencia](https://boutiqo.co/de/staedte/valencia) | 151 | 69 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-valencia) |
+| [Brügge](https://boutiqo.co/de/staedte/bruegge) | 60 | 27 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-bruges) |
+| [Kopenhagen](https://boutiqo.co/de/staedte/kopenhagen) | 101 | 44 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-copenhagen) |
+| [Edinburgh](https://boutiqo.co/de/staedte/edinburgh) | 134 | 58 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-edinburgh) |
+| [Salzburg](https://boutiqo.co/de/staedte/salzburg) | 98 | 41 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-salzburg) |
+| [Rom](https://boutiqo.co/de/staedte/rom) | 660 | 260 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-rome) |
+| [Mailand](https://boutiqo.co/de/staedte/mailand) | 378 | 125 | Messe Milano Home vom 21. bis 24. Januar | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-milan) |
+| [Barcelona](https://boutiqo.co/de/staedte/barcelona) | 432 | 138 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-barcelona) |
+| [Dublin](https://boutiqo.co/de/staedte/dublin) | 132 | 40 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-dublin) |
+| [Amsterdam](https://boutiqo.co/de/staedte/amsterdam) | 263 | 72 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-amsterdam) |
+| [London](https://boutiqo.co/de/staedte/london) | 704 | 140 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-london) |
+| [Madrid](https://boutiqo.co/de/staedte/madrid) | 384 | 65 | Reisemesse FITUR vom 20. bis 24. Januar | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-madrid) |
+| [Paris](https://boutiqo.co/de/staedte/paris) | 1.201 | 115 |  | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-paris) |
+| [Venedig](https://boutiqo.co/de/staedte/venedig) | 161 | 11 | Der Karneval in Venedig beginnt am Samstag, 23. Januar | [Zimmer und Preise](https://boutiqo.co/january-2027?checkin=2027-01-22&checkout=2027-01-24#prices-venice) |
 
 ## So haben wir gezählt
 
