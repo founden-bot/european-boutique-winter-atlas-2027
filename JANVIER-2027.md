@@ -2,6 +2,8 @@
 
 **Le 27 décembre 2026, nous avons compté dans 30 villes d'Europe les hôtels qui avaient une chambre pour deux du vendredi 22 au dimanche 24 janvier 2027, et ceux qui en proposaient une à 150 € la nuit ou moins.**
 
+Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
+
 - Le plus d'hôtels avec une chambre libre : Paris (1 201), Londres (704), Rome (660), Athènes (570), Prague (501). Le moins : Bruges (60), Salzbourg (98), Copenhague (101), Málaga (113).
 - À 150 € la nuit ou moins, c'est plus facile à : Cracovie (308 sur 343), Nice (112 sur 129), Porto (169 sur 195), Prague (429 sur 501), Budapest (236 sur 295), Munich (238 sur 299).
 - À 150 €, c'est plus difficile à : Venise (11 sur 161), Paris (115 sur 1 201), Madrid (65 sur 384), Londres (140 sur 704).
