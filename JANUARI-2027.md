@@ -2,6 +2,8 @@
 
 **Op 27 december 2026 telden we in 30 Europese steden hoeveel hotels van vrijdag 22 tot zondag 24 januari 2027 een kamer voor twee hebben, en hoeveel daarvan voor hoogstens € 150 per nacht.**
 
+Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hotels in Europa, op basis van eigen controles. Hoe we hebben gekeken, staat onderaan.
+
 - De meeste hotels met een vrije kamer: Parijs (1.201), Londen (704), Rome (660), Athene (570), Praag (501). De minste: Brugge (60), Salzburg (98), Kopenhagen (101), Málaga (113).
 - Voor hoogstens € 150 per nacht vind je het makkelijkst iets in: Krakau (308 van 343), Nice (112 van 129), Porto (169 van 195), Praag (429 van 501), Boedapest (236 van 295), München (238 van 299).
 - Voor € 150 is het het moeilijkst in: Venetië (11 van 161), Parijs (115 van 1.201), Madrid (65 van 384), Londen (140 van 704).
