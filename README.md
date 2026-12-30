@@ -2,6 +2,8 @@
 
 Open, zero-guesswork citation dataset of **165 curated small and boutique hotels across 33 European city-break destinations** for January and 2027 travel, maintained by [Boutiqo](https://boutiqo.co/winter?utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027).
 
+- [JAN-FEB-2027-EVENTS.md](./JAN-FEB-2027-EVENTS.md) : 18 Jan-Feb 2027 European conferences, design weeks, fashion weeks & festivals (Maison&Objet, Pitti Uomo, Venice Carnival, Berlinale, ISE Barcelona, FOSDEM, Stockholm Furniture Fair, Wine Paris, FITUR) with live boutique hotel transit maps
+
 ## New Jan-Mar 2027 Live-Verified Decision Datasets (30 December 2026)
 
 - **Ski-City Stopovers 2027 (6 Alpine Rail Gateways):** 30 verified open station-side boutique hotels near Zürich HB, Genève-Cornavin, München Hbf, Salzburg Hbf, Milano Centrale, and Lyon Part-Dieu ([data table](https://github.com/founden-bot/european-boutique-winter-atlas-2027/blob/main/SKI-STOPOVERS-2027.md) | [EN](https://boutiqo.co/ski-stopovers-2027) | [DE](https://boutiqo.co/de/ski-zwischenstopp-2027) | [FR](https://boutiqo.co/fr/escale-ski-2027) | [NL](https://boutiqo.co/nl/ski-tussenstop-2027))
