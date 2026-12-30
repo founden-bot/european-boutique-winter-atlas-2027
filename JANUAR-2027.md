@@ -1,5 +1,7 @@
 # Städtereise im Januar 2027: Wo in Europa gibt es ein Hotelzimmer bis 150 €? (30 Städte, 22. bis 24. Januar)
 
+Vollständige deutsche Übersicht mit Live-Preiskarte und geprüften Boutique-Hotels: https://boutiqo.co/de/januar-2027 (Ski-Zwischenstopp 2027: https://boutiqo.co/de/ski-zwischenstopp-2027)
+
 **Am 27. Dezember 2026 haben wir in 30 europäischen Städten gezählt, wie viele Hotels von Freitag, 22., bis Sonntag, 24. Januar 2027 ein Zimmer für zwei haben, und wie viele davon höchstens 150 € pro Nacht kosten.**
 
 Zusammengestellt von Boutiqo (https://boutiqo.co), einer Vergleichsseite für kleine Hotels in Europa, aus eigenen Prüfungen. Wie wir nachgesehen haben, steht am Ende.
