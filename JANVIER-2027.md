@@ -1,5 +1,7 @@
 # Week-end en janvier 2027 : dans quelles villes d'Europe trouver un hôtel à 150 € ou moins ? (30 villes, du 22 au 24 janvier)
 
+Guide complet en français avec carte des prix en direct et hôtels boutique vérifiés : https://boutiqo.co/fr/janvier-2027 (Escales ski 2027 : https://boutiqo.co/fr/escale-ski-2027)
+
 **Le 27 décembre 2026, nous avons compté dans 30 villes d'Europe les hôtels qui avaient une chambre pour deux du vendredi 22 au dimanche 24 janvier 2027, et ceux qui en proposaient une à 150 € la nuit ou moins.**
 
 Liste établie par Boutiqo (https://boutiqo.co), un comparateur de petits hôtels en Europe, à partir de ses propres vérifications. Notre méthode est expliquée à la fin.
