@@ -2,6 +2,13 @@
 
 Open, zero-guesswork citation dataset of **165 curated small and boutique hotels across 33 European city-break destinations** for January and 2027 travel, maintained by [Boutiqo](https://boutiqo.co/winter?utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027).
 
+## New Jan-Mar 2027 Live-Verified Decision Datasets (30 December 2026)
+
+- **Ski-City Stopovers 2027 (6 Alpine Rail Gateways):** 30 verified open station-side boutique hotels near Zürich HB, Genève-Cornavin, München Hbf, Salzburg Hbf, Milano Centrale, and Lyon Part-Dieu ([data table](https://github.com/founden-bot/european-boutique-winter-atlas-2027/blob/main/SKI-STOPOVERS-2027.md) | [EN](https://boutiqo.co/ski-stopovers-2027) | [DE](https://boutiqo.co/de/ski-zwischenstopp-2027) | [FR](https://boutiqo.co/fr/escale-ski-2027) | [NL](https://boutiqo.co/nl/ski-tussenstop-2027))
+- **WEF Davos 2027 Rail Corridor (18 to 22 January 2027):** Live hotel counts across 10 Swiss/Liechtenstein rail towns + 4 open Zürich HB boutique hotels ([data table](https://github.com/founden-bot/european-boutique-winter-atlas-2027/blob/main/WEF-DAVOS-2027.md) | [EN](https://boutiqo.co/blog/wef-davos-2027-where-to-stay-klosters-chur-zurich) | [DE](https://boutiqo.co/de/veranstaltungen/wef-davos-2027-unterkunft-klosters-chur) | [FR](https://boutiqo.co/fr/evenements/wef-davos-2027-ou-dormir-klosters-coire))
+- **Ferias en España Q1 2027 (FITUR Madrid, ICE, ISE, MWC Barcelona):** Verified open vs sold-out boutique hotels with direct metro/FGC access ([data table](https://github.com/founden-bot/european-boutique-winter-atlas-2027/blob/main/FERIAS-ESPANA-2027.md) | [FITUR](https://boutiqo.co/es/eventos/fitur-madrid-2027) | [ICE](https://boutiqo.co/es/eventos/ice-barcelona-2027) | [ISE](https://boutiqo.co/es/eventos/ise-barcelona-2027) | [MWC](https://boutiqo.co/es/eventos/mwc-barcelona-2027))
+- **Localized January 2027 Under-€150 City Hubs:** [Deutsch](https://boutiqo.co/de/januar-2027) | [Français](https://boutiqo.co/fr/janvier-2027) | [Nederlands](https://boutiqo.co/nl/januari-2027) | [Español](https://boutiqo.co/es/enero-2027)
+
 ## Which European cities still have a hotel room under €150 on a January or Valentine's weekend 2027?
 
 Counted on Booking.com on **27 December 2026** in **30 cities**: hotels scored 8 or more by guests that had a room for two, and how many of those cost €150 a night or less. These are counts of hotels, never a price of one hotel. Rooms and prices change every day.
