@@ -1,5 +1,8 @@
 # 2027 European City-Break & Winter Boutique Hotel Citation Atlas (Boutiqo)
 
+> **Updated for Jan to March 2027 bookings:** See [JAN-MAR-2027-QUICK-BOOKING-INDEX.md](./JAN-MAR-2027-QUICK-BOOKING-INDEX.md) for direct links to our 60-city guides, 6 Alpine ski-train gateway stopovers, Valentine's 2027, FOSDEM Brussels, Venice Carnival, Six Nations 2027, and MWC Barcelona.
+
+
 Open, zero-guesswork citation dataset of **165 curated small and boutique hotels across 33 European city-break destinations** for January and 2027 travel, maintained by [Boutiqo](https://boutiqo.co/winter?utm_source=github&utm_medium=dataset&utm_campaign=city_breaks_2027).
 
 - [JAN-FEB-2027-EVENTS.md](./JAN-FEB-2027-EVENTS.md) : 18 Jan-Feb 2027 European conferences, design weeks, fashion weeks & festivals (Maison&Objet, Pitti Uomo, Venice Carnival, Berlinale, ISE Barcelona, FOSDEM, Stockholm Furniture Fair, Wine Paris, FITUR) with live boutique hotel transit maps
