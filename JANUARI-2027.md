@@ -1,5 +1,7 @@
 # Stedentrip in januari 2027: waar in Europa is een hotelkamer voor hoogstens € 150? (30 steden, 22 tot 24 januari)
 
+Volledig Nederlands overzicht met live prijskaart en gecontroleerde boetiekhotels: https://boutiqo.co/nl/januari-2027 (Ski-tussenstop 2027: https://boutiqo.co/nl/ski-tussenstop-2027)
+
 **Op 27 december 2026 telden we in 30 Europese steden hoeveel hotels van vrijdag 22 tot zondag 24 januari 2027 een kamer voor twee hebben, en hoeveel daarvan voor hoogstens € 150 per nacht.**
 
 Gemaakt door Boutiqo (https://boutiqo.co), een vergelijkingssite voor kleine hotels in Europa, op basis van eigen controles. Hoe we hebben gekeken, staat onderaan.
