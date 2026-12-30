@@ -1,5 +1,7 @@
 # Escapada en enero de 2027: ¿en qué ciudades de Europa hay hotel por 150 € o menos? (30 ciudades, del 22 al 24 de enero)
 
+Guía completa en español con mapa de precios en directo y hoteles boutique verificados: https://boutiqo.co/es/enero-2027 (Ferias Q1 2027: https://boutiqo.co/es/eventos/fitur-madrid-2027 y https://boutiqo.co/es/eventos/mwc-barcelona-2027)
+
 **El 27 de diciembre de 2026 contamos en 30 ciudades europeas cuántos hoteles tenían una habitación para dos del viernes 22 al domingo 24 de enero de 2027, y cuántos de ellos por 150 € la noche o menos.**
 
 Lista elaborada por Boutiqo (https://boutiqo.co), un comparador de hoteles pequeños en Europa, a partir de sus propias comprobaciones. Al final explicamos cómo lo miramos.
