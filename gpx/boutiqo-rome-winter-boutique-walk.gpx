@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Boutiqo Europe (https://boutiqo.co)" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Rome Winter Boutique Hotel Walk: Piazza del Popolo to Palatine</name><desc>Walkable independent boutique hotel quarter route in Rome from Piazza del Popolo to the Roman Forum. Full 99-hotel map and live January/Valentine's 2027 rates at https://boutiqo.co/cities/rome</desc><link href="https://boutiqo.co"><text>Boutiqo</text></link></metadata>
+  <wpt lat="41.90940" lon="12.47570"><name>Hotel Locarno (Piazza del Popolo)</name><desc>Art Deco Roman classic verified open for Jan 15-17 2027: https://boutiqo.co/january-2027</desc></wpt>
+  <wpt lat="41.90719" lon="12.47720"><name>Elizabeth Unique Hotel (Via del Corso)</name><desc>Verified open for Valentine's Feb 12-14 2027 with in-room private sauna suites: https://boutiqo.co/valentines-2027</desc></wpt>
+  <wpt lat="41.88994" lon="12.48102"><name>47 Boutique Hotel (Circo Massimo)</name><desc>Independent design hotel facing the Temple of Hercules Victor: https://boutiqo.co/cities/rome</desc></wpt>
+  <wpt lat="41.89007" lon="12.48386"><name>Kolbe Hotel Rome (Via di San Teodoro)</name><desc>Restored historic building beside the Roman Forum: https://boutiqo.co/cities/rome</desc></wpt>
+  <trk><name>Rome Winter Boutique Hotel Walk: Piazza del Popolo to Palatine</name><trkseg>
+    <trkpt lat="41.90940" lon="12.47570"></trkpt>
+    <trkpt lat="41.90719" lon="12.47720"></trkpt>
+    <trkpt lat="41.88994" lon="12.48102"></trkpt>
+    <trkpt lat="41.89007" lon="12.48386"></trkpt>
+  </trkseg></trk>
+</gpx>
