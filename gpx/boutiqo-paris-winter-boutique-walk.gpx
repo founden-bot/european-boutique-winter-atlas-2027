@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Boutiqo Europe (https://boutiqo.co)" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Paris Winter Boutique Hotel Walk: Le Marais, Louvre and 8e</name><desc>Walkable independent boutique hotel quarter route in Paris linking Le Marais, Louvre, and Triangle d'Or. Full 101-hotel map and live January/Valentine's 2027 rates at https://boutiqo.co/cities/paris</desc><link href="https://boutiqo.co"><text>Boutiqo</text></link></metadata>
+  <wpt lat="48.85680" lon="2.36530"><name>Pavillon de la Reine (Le Marais)</name><desc>Place des Vosges independent boutique hotel in Le Marais: https://boutiqo.co/cities/paris</desc></wpt>
+  <wpt lat="48.85590" lon="2.36620"><name>Cour des Vosges (Le Marais)</name><desc>Historic 17th-century Place des Vosges stay: https://boutiqo.co/cities/paris</desc></wpt>
+  <wpt lat="48.86410" lon="2.34350"><name>Hotel Madame Reve (Louvre)</name><desc>Restored Louvre post-office boutique hotel: https://boutiqo.co/cities/paris</desc></wpt>
+  <wpt lat="48.86064" lon="2.34243"><name>L'Empire Paris Louvre</name><desc>Verified open for Valentine's Feb 12-14 2027 with Balneotherapy Bath suites: https://boutiqo.co/valentines-2027</desc></wpt>
+  <wpt lat="48.86645" lon="2.30853"><name>Hotel San Regis (8e)</name><desc>Verified open for Jan 15-17 2027 winter weekend: https://boutiqo.co/january-2027</desc></wpt>
+  <trk><name>Paris Winter Boutique Hotel Walk: Le Marais, Louvre and 8e</name><trkseg>
+    <trkpt lat="48.85680" lon="2.36530"></trkpt>
+    <trkpt lat="48.85590" lon="2.36620"></trkpt>
+    <trkpt lat="48.86410" lon="2.34350"></trkpt>
+    <trkpt lat="48.86064" lon="2.34243"></trkpt>
+    <trkpt lat="48.86645" lon="2.30853"></trkpt>
+  </trkseg></trk>
+</gpx>
