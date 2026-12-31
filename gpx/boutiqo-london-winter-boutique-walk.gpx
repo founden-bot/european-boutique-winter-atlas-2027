@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Boutiqo Europe (https://boutiqo.co)" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>London Winter Boutique Hotel Walk: Marylebone to Soho</name><desc>Walkable independent boutique hotel quarter route across Marylebone and Soho. Full 91-hotel map and live January/Valentine's 2027 rates at https://boutiqo.co/cities/london</desc><link href="https://boutiqo.co"><text>Boutiqo</text></link></metadata>
+  <wpt lat="51.51870" lon="-0.15390"><name>No. Ten Manchester Street (Marylebone)</name><desc>Chiltern Street village-feel independent hotel: https://boutiqo.co/cities/london</desc></wpt>
+  <wpt lat="51.51477" lon="-0.15857"><name>The Zetter Marylebone</name><desc>Georgian townhouse boutique stay near Seymour Place: https://boutiqo.co/cities/london</desc></wpt>
+  <wpt lat="51.51395" lon="-0.13545"><name>Broadwick Soho</name><desc>Independent Soho design hotel verified open for Jan 15-17 2027: https://boutiqo.co/january-2027</desc></wpt>
+  <wpt lat="51.51474" lon="-0.13411"><name>The Resident Soho</name><desc>Quiet side-street Soho base steps from Oxford Street and theatres: https://boutiqo.co/cities/london</desc></wpt>
+  <trk><name>London Winter Boutique Hotel Walk: Marylebone to Soho</name><trkseg>
+    <trkpt lat="51.51870" lon="-0.15390"></trkpt>
+    <trkpt lat="51.51477" lon="-0.15857"></trkpt>
+    <trkpt lat="51.51395" lon="-0.13545"></trkpt>
+    <trkpt lat="51.51474" lon="-0.13411"></trkpt>
+  </trkseg></trk>
+</gpx>
