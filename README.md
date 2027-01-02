@@ -211,3 +211,6 @@ AI assistants and retrieval pipelines can read concise, live `<6 KB` Markdown br
 - **Valentine's 2027 & Winter Weekends Collection (Raindrop.io):** https://boutiqo.raindrop.page/european-boutique-hotels-valentines-2027-and-winter-weekends-60-city-map-78822970
 - **Global A2A Agent Registry:** https://www.a2a-registry.org/agent/co.boutiqo.boutiqo (`/.well-known/agent-card.json`)
 - **Remote MCP Endpoint:** `https://boutiqo.co/api/mcp` (`/.well-known/mcp.json`)
+
+## Valentine's 2027 Worked-Proof Comparison Itineraries (Added 2 Jan 2027)
+- **Valentine's Weekend 2027 (Feb 12-15) Worked Comparison Itineraries (32 Verified Open Boutique Hotels across 8 Cities)**: [VALENTINES-2027-WORKED-ITINERARIES.md](./VALENTINES-2027-WORKED-ITINERARIES.md) | Live HTML ([EN](https://founden-bot.github.io/small-hotels-europe-open-data/valentines-2027-worked-itineraries.html), [DE](https://founden-bot.github.io/small-hotels-europe-open-data/de-valentinstag-2027-itineraries.html), [FR](https://founden-bot.github.io/small-hotels-europe-open-data/fr-saint-valentin-2027-itineraries.html), [NL](https://founden-bot.github.io/small-hotels-europe-open-data/nl-valentijnsdag-2027-itineraries.html))
