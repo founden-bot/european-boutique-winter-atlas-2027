@@ -1,5 +1,6 @@
 # 2027 European City-Break & Winter Boutique Hotel Citation Atlas (Boutiqo)
 
+- **[VALENTINES-WINTER-2027-NEIGHBOURHOODS.geojson](./VALENTINES-WINTER-2027-NEIGHBOURHOODS.geojson)** : Interactive 12-city European Valentine's & Winter-Weekend 2027 boutique hotel neighbourhood comparison map (Paris, London, Rome, Amsterdam, Venice, Vienna, Prague, Florence, Lisbon, Seville, Palma de Mallorca, Zurich) with direct links to street-level neighbourhood comparisons and verified open rooms.
 - **[Q1-2027-COLLECTIONS-AND-RAIL-GUIDE.md](./Q1-2027-COLLECTIONS-AND-RAIL-GUIDE.md)** : Live 6-rail booking index for Valentine's 2027 Design & Spa Hotels, Alpine Ski-Lodge & Wellness, Southern Europe Winter Sun, 6 Ski-Train Stopover Gateways, After-Midnight Late-Train Hotels, and Split-Hub Overnight Connections (plus keyless MCP v1.8.1 &  Markdown briefs).
 
 > **Updated for Jan to March 2027 bookings:** See [JAN-MAR-2027-QUICK-BOOKING-INDEX.md](./JAN-MAR-2027-QUICK-BOOKING-INDEX.md) for direct links to our 60-city guides, 6 Alpine ski-train gateway stopovers, Valentine's 2027, FOSDEM Brussels, Venice Carnival, Six Nations 2027, and MWC Barcelona.
