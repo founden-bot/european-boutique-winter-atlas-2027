@@ -204,3 +204,10 @@ AI assistants and retrieval pipelines can read concise, live `<6 KB` Markdown br
   - [Paris: Le Marais, Louvre and 8e](https://github.com/founden-bot/european-boutique-winter-atlas-2027/blob/main/gpx/boutiqo-paris-winter-boutique-walk.gpx) ([Komoot route](https://www.komoot.com/tour/3443518513)) -> [boutiqo.co/cities/paris](https://boutiqo.co/cities/paris)
   - [London: Marylebone to Soho](https://github.com/founden-bot/european-boutique-winter-atlas-2027/blob/main/gpx/boutiqo-london-winter-boutique-walk.gpx) ([Komoot route](https://www.komoot.com/tour/3443521516)) -> [boutiqo.co/cities/london](https://boutiqo.co/cities/london)
   - [Rome: Piazza del Popolo to Palatine](https://github.com/founden-bot/european-boutique-winter-atlas-2027/blob/main/gpx/boutiqo-rome-winter-boutique-walk.gpx) ([Komoot route](https://www.komoot.com/tour/3443524984)) -> [boutiqo.co/cities/rome](https://boutiqo.co/cities/rome)
+
+## Interactive Maps, Curated Collections & AI Agent Endpoints (Jan 2027)
+
+- **Interactive Europe Map (Padlet):** https://padlet.com/hello_wxcd/european-boutique-hotels-map-valentine-s-2027-winter-city-br-s126ykp872bfo5oadgjt
+- **Valentine's 2027 & Winter Weekends Collection (Raindrop.io):** https://boutiqo.raindrop.page/european-boutique-hotels-valentines-2027-and-winter-weekends-60-city-map-78822970
+- **Global A2A Agent Registry:** https://www.a2a-registry.org/agent/co.boutiqo.boutiqo (`/.well-known/agent-card.json`)
+- **Remote MCP Endpoint:** `https://boutiqo.co/api/mcp` (`/.well-known/mcp.json`)
