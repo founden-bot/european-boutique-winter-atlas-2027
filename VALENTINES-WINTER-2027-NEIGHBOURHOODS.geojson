@@ -1,0 +1,221 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3622,
+          48.8566
+        ]
+      },
+      "properties": {
+        "name": "Paris: Le Marais vs Saint-Germain vs Palais-Royal",
+        "city": "Paris",
+        "season": "Jan-Mar & Valentine's 2027",
+        "summary": "Courtyard townhouses in Le Marais, quiet Left Bank lanes in Saint-Germain, and verified Valentine's whirlpool suites near the Louvre.",
+        "guide_url": "https://boutiqo.co/blog/paris-le-marais-vs-saint-germain-january-valentines-2027",
+        "city_atlas_url": "https://boutiqo.co/cities/paris/le-marais"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.151,
+          51.5225
+        ]
+      },
+      "properties": {
+        "name": "London: Marylebone vs Shoreditch vs Soho",
+        "city": "London",
+        "season": "Jan-Mar & Valentine's 2027",
+        "summary": "Georgian townhouses, zero London hotel tax, and Six Nations Sunday 14 Feb crowd notes.",
+        "guide_url": "https://boutiqo.co/blog/london-shoreditch-vs-marylebone-vs-soho-january-valentines-2027",
+        "city_atlas_url": "https://boutiqo.co/cities/london/marylebone"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4922,
+          41.8947
+        ]
+      },
+      "properties": {
+        "name": "Rome: Rione Monti vs Trastevere vs Campo Marzio",
+        "city": "Rome",
+        "season": "Jan-Mar & Valentine's 2027",
+        "summary": "Walkable Termini rail stays in Monti and quiet Botanical Garden retreats in Trastevere (Six Nations 13 Feb alert).",
+        "guide_url": "https://boutiqo.co/blog/rome-monti-vs-trastevere-january-valentines-2027",
+        "city_atlas_url": "https://boutiqo.co/cities/rome/rione-monti"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8839,
+          52.3712
+        ]
+      },
+      "properties": {
+        "name": "Amsterdam: Nine Streets & Jordaan Canal Ring",
+        "city": "Amsterdam",
+        "season": "Jan-Mar & Valentine's 2027",
+        "summary": "Canal-house boutique hotels compared street by street with evening noise levels and Centraal tram times.",
+        "guide_url": "https://boutiqo.co/cities/amsterdam",
+        "city_atlas_url": "https://boutiqo.co/cities/amsterdam/jordaan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.327,
+          45.4326
+        ]
+      },
+      "properties": {
+        "name": "Venice: Dorsoduro & Cannaregio (Post-Carnival)",
+        "city": "Venice",
+        "season": "Valentine's 2027 (from 12 Feb)",
+        "summary": "Venice Carnival ends Tuesday 9 Feb 2027, making Friday 12 to 15 Feb calmer and easier to book in Dorsoduro.",
+        "guide_url": "https://boutiqo.co/cities/venice",
+        "city_atlas_url": "https://boutiqo.co/cities/venice/dorsoduro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.37,
+          48.2082
+        ]
+      },
+      "properties": {
+        "name": "Vienna: Innere Stadt & Neubau",
+        "city": "Vienna",
+        "season": "Jan-Mar 2027 Ball Season",
+        "summary": "Quiet courtyard townhouses near coffeehouses and Wien Hbf rail links.",
+        "guide_url": "https://boutiqo.co/cities/vienna",
+        "city_atlas_url": "https://boutiqo.co/cities/vienna/neubau"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4044,
+          50.088
+        ]
+      },
+      "properties": {
+        "name": "Prague: Mala Strana & Old Town",
+        "city": "Prague",
+        "season": "Jan-Mar & Valentine's 2027",
+        "summary": "Castle-hillside quiet streets and boutique spa suites under EUR 200/night.",
+        "guide_url": "https://boutiqo.co/cities/prague",
+        "city_atlas_url": "https://boutiqo.co/cities/prague/mala-strana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2486,
+          43.7676
+        ]
+      },
+      "properties": {
+        "name": "Florence: Oltrarno & Santo Spirito",
+        "city": "Florence",
+        "season": "Jan-Mar & Valentine's 2027",
+        "summary": "Artisan Left Bank palazzos across the Arno from the Duomo crowds.",
+        "guide_url": "https://boutiqo.co/cities/florence",
+        "city_atlas_url": "https://boutiqo.co/cities/florence/oltrarno"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.1427,
+          38.7117
+        ]
+      },
+      "properties": {
+        "name": "Lisbon: Principe Real & Chiado (Winter Sun)",
+        "city": "Lisbon",
+        "season": "Jan-Mar 2027 Winter Sun",
+        "summary": "Mild Atlantic winter temperatures and quiet ridge-top boutique townhouses.",
+        "guide_url": "https://boutiqo.co/winter-sun-2027",
+        "city_atlas_url": "https://boutiqo.co/cities/lisbon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.9913,
+          37.3861
+        ]
+      },
+      "properties": {
+        "name": "Seville: Santa Cruz & Triana (Winter Sun)",
+        "city": "Seville",
+        "season": "Jan-Mar 2027 Winter Sun",
+        "summary": "Orange-tree courtyard mansions in 18C February sunshine.",
+        "guide_url": "https://boutiqo.co/winter-sun-2027",
+        "city_atlas_url": "https://boutiqo.co/cities/seville"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.6502,
+          39.5696
+        ]
+      },
+      "properties": {
+        "name": "Palma de Mallorca: Old Town & Santa Catalina",
+        "city": "Palma de Mallorca",
+        "season": "Jan-Mar 2027 Winter Sun",
+        "summary": "Quiet 16th-century patio palaces during almond-blossom season.",
+        "guide_url": "https://boutiqo.co/blog/where-to-stay-in-palma-de-mallorca-neighborhood-guide",
+        "city_atlas_url": "https://boutiqo.co/cities/palma-de-mallorca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5417,
+          47.3769
+        ]
+      },
+      "properties": {
+        "name": "Zurich & Alpine Ski-City Stopovers 2027",
+        "city": "Zurich",
+        "season": "Jan-Mar 2027 Ski Weekends",
+        "summary": "Rail-connected boutique city stopovers pairing Zurich, Munich, Innsbruck, Milan, or Geneva with Alpine ski weekends.",
+        "guide_url": "https://boutiqo.co/ski-stopovers-2027",
+        "city_atlas_url": "https://boutiqo.co/cities/zurich"
+      }
+    }
+  ]
+}
